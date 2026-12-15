@@ -1,0 +1,70 @@
+/* Story Lab: the SUBJECT PACK (runtime part). Everything subject-dependent that the engine needs lives here.
+   The engine files (core, brain, engine, art, sfx, simlib, toykit) must never name a subject, a cast member or a world.
+   Full format: references/pack-format.md in the story-lab skill. Subject: Pakistan Studies (history first, then geography).
+   Planning notes (outside git): pakistan-studies-notes/PACK.md and PLAN.md. */
+window.PACK={
+  /* ---- identity ---- */
+  subject:'Pakistan Studies',
+  syllabus:'Cambridge IGCSE Pakistan Studies 0448 / O Level 2059 (2028-2030), a story-led first look from the basics',
+  title:'Pakistan Studies Lab',                /* browser tab + og title (index.html <title> must match) */
+  sign:['Lantern House','Pakistan Studies Lab'], /* the wooden sign on the home screen: small line, big line */
+  keyPrefix:'pkStudies_',               /* NEVER change after publishing */
+  voiceLang:'en-GB',
+  wordsLabel:'Pakistan words',
+  openWorlds:true,                      /* every world's first chapter is open from the start */
+
+  /* ---- the cast (Lantern House, a small museum in Qandeelpur, a made-up Punjab town).
+     areeba, barkat and sherbaz are GUESTS: not on PACK.stage, they join chapters via episode.guest / beat who.
+     Real historical people are never cast: they appear as name cards, quotes (under 15 words) or silhouettes only. ---- */
+  cast:{
+    gul:{name:'Bibi Gul',art:'gul',color:'#bfe3c8',voice:[170,.3],hold:'lantern'},
+    danyal:{name:'Danyal',art:'danyal',color:'#ffc98a',voice:[300,.4]},
+    zoya:{name:'Zoya',art:'zoya',color:'#a8e3dc',voice:[280,.35],hold:'riddle'},
+    mithu:{name:'Mithu',art:'mithu',color:'#c9efb4',voice:[620,.3],small:true,sfx:'coo'},
+    areeba:{name:'Dr Areeba',art:'areeba',color:'#efdcae',voice:[230,.35],hold:'brush'},
+    barkat:{name:'Master Barkat',art:'barkat',color:'#ead9c0',voice:[160,.35],hold:'magnifier'},
+    sherbaz:{name:'Sherbaz',art:'sherbaz',color:'#f3b8b0',voice:[190,.4],hold:'binoculars'},
+    narrator:{name:'The story',color:'#e8dcc8',voice:[230,.2]}
+  },
+  roles:{teacher:'gul',asker:'danyal',pupil:'mithu',riddler:'zoya'},
+  avatars:['danyal','zoya','mithu'],    /* buddies on the "Who is exploring?" screen */
+  stage:{people:{danyal:[290,.86],gul:[395,.98],zoya:[500,.86]},small:{mithu:[558,332,.45]}},   /* all inside x 226..574: that is all a tall phone shows */
+  scene:'lanternHouse',                 /* the home scene; chapters and beats move elsewhere with scene:'ruins' etc. */
+
+  /* ---- worlds: one crate each on the bench. Stage 1 is three worlds; later worlds are added, never renumbered. ---- */
+  worlds:[
+    {id:'w1',name:'Bricks and Gardens',prop:'unicorn-seal',serial:'The Case of the Unicorn Seal'},
+    {id:'w2',name:'Letters on the Long Road',prop:'torn-letters',serial:'The Case of the Torn Letters'},
+    {id:'w3',name:'Peaks, Rivers and People',prop:'postcards',serial:'The Case of the Washed-Out Postcards'}
+  ],
+
+  /* ---- words the engine says (in the cast's voice) ---- */
+  text:{
+    greets:['Welcome back, {name}! Mind the parakeet.','Ah, {name}! Chai is brewing and there is a mystery on the takht.','Mithu has already counted the lanterns. Pick a crate!'],
+    soon:['That crate is still tied up with string.','Not ready yet. Mithu is sitting on the plans.'],
+    riddleCrate:'Zoya’s Riddles',
+    riddleIntro:['Zoya blocks the arch with her plait over one shoulder. Riddle first. Story after.','Zoya taps the doorframe. “Answer me, and then you may pass.”'],
+    riddleOpen:'Zoya grins. Riddle time!',
+    riddleDone:'Zoya bows like a museum guide. “Thank you, thank you.”',
+    riddleStep:'Zoya steps aside. The story can begin!',
+    confHint:'Good detectives always say how sure they are.',
+    turnIntro:'Your Turn to Play! Choose, then tell me how sure you are.',
+    gadgetTitle:'A new find for the museum shelf!',
+    gadgetBtn:'Put it on the shelf ➤',
+    askWho:'a grown-up'
+  },
+
+  /* ---- the home-language helper on word cards (Urdu, right to left) ---- */
+  helper:{label:'Urdu',dir:'rtl',note:'Urdu helper words were written by AI and have not been checked by a native speaker.'},
+
+  /* ---- the grown-ups page ---- */
+  grownups:{note:'Pakistan Studies Lab is a story-led first look at the ideas behind Cambridge IGCSE Pakistan Studies (0448) and O Level (2059): history first, then the land and its people. It is an overview to build understanding and curiosity, not full exam coverage and not exam practice, and it does not replace the syllabus, past papers or a teacher. The first worlds stay with the earlier history, the road to 1947 and the land; the harder and more sensitive topics (partition violence, Kashmir, 1971, the wars) are kept for later, with more than one account shown where accounts differ. Urdu helper words were written by AI and have not been checked by a native speaker.',links:[]},
+
+  /* ---- the ready check before a 12+ chapter (optional; a chapter can set its own `ready`, or ready:false). Stage 1 has no 12+ chapter. Never saved ---- */
+  ready:{skill:'subtracting years',qs:[
+    {type:'num',q:'How many years are there from 1900 to 1947?',a:47,unit:'years',min:0,max:100,step:1,hint:'Count up from 1900 to 1940 first (40 years), then add 7 more.',why:'1947 − 1900 = 47 years.'},
+    {type:'num',q:'A school started in 1875 is how old in 1900?',a:25,unit:'years',min:0,max:100,step:1,hint:'Count up from 1875 to 1900 in tens: 1885, 1895, then 5 more.',why:'1900 − 1875 = 25 years.'}]},
+
+  /* ---- toy types this subject uses (the checker fails an episode that uses another one) ---- */
+  toyTypes:['canvas','sort']
+};

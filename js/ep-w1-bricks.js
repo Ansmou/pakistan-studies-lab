@@ -27,7 +27,7 @@ NEXT.episode({
     {who:'mithu',face:'smug',say:'Mithu knows! 1979!'},
     {who:'gul',face:'happy',holds:{gul:'lantern'},say:'Not 1979, Mithu. The real seal is much older. More than 4,000 years. I will write a new label: THE PARAKEET IS NOT A DETECTIVE.'},
     {who:'areeba',face:'happy',say:'A detective must know her seal. Come to Mohenjo-daro with me. I dig there this week.'},
-    {who:'narrator',scene:'ruins',say:'Mohenjo-daro, in Sindh. Walls of baked brick, brick hardened in a fire, stand in the gold light. The streets run perfectly straight, and narrow drains, which carry used water away, lie under brick lids.'},
+    {who:'narrator',scene:'ruins',say:'Mohenjo-daro, in Sindh. Walls of baked brick, brick hardened in a fire, stand in the gold light. The main streets run straight, and narrow drains, which carry used water away, lie under brick lids.'},
     {who:'danyal',face:'think',say:'Why would people so long ago build straight streets and covered drains?'}
   ],
   predict:{q:'Rain pours on two pretend towns. Which stays dry?',c:'indus-planned',truth:'grid',opts:[
@@ -151,7 +151,7 @@ NEXT.episode({
     {who:'gul',face:'think',say:'The straight streets let the water run along. The covered drains carried it away to the river. Each one alone was not enough.'},
     {who:'areeba',face:'happy',holds:{areeba:'brush'},say:'Now something real. Hold still, Danyal, I am brushing dust off your hat. This drain cover is from Mohenjo-daro. Mohenjo-daro had covered drains more than 4,000 years ago.'},
     {who:'danyal',face:'wow',say:'They planned their drains. I cannot even plan my second samosa.'},
-    {who:'areeba',face:'smug',say:'Their bricks were baked, and each had the same shape, so walls fitted together. Builders in many places followed one plan.'},
+    {who:'areeba',face:'smug',say:'Their bricks were baked, and each had the same shape, so walls fitted together. Builders in different Indus cities used the same brick shape.'},
     {who:'areeba',face:'think',say:'These people lived beside the Indus river. Mohenjo-daro is in Sindh. Harappa, another big Indus city, is in Punjab. Mohenjo-daro even had a Great Bath, a brick pool about 12 metres long and 7 metres wide.'},
     {who:'gul',face:'happy',say:'A big, organised way of living, with planned cities, is a {{civilisation}}. People who dig up the past, like Dr Areeba, are {{archaeologist|archaeologists}}.'},
     {who:'gul',face:'cheer',say:'So now we can say it. Long ago, people by the Indus built neat cities with straight streets and drains.'}

@@ -23,7 +23,7 @@ NEXT.episode({
     {who:'danyal',face:'wow',say:'In the corner it says Debal, 712. Is Debal a person? And what happened in 712?'},
     {who:'mithu',face:'smug',say:'Mithu knows! 721!'},
     {who:'zoya',face:'smug',say:'712, Mithu. You swapped the digits again. Next you will say 217.'},
-    {who:'gul',face:'think',say:'Debal was an old port, a harbour town, in Sindh near today\'s Karachi. Dhows came and went there for a very long time.'},
+    {who:'gul',face:'think',say:'Debal was an old port, a harbour town, in Sindh near today\'s Karachi. Nobody is sure exactly where it stood. Dhows came and went there for a very long time.'},
     {who:'narrator',scene:'sea',say:'The chart seems to move. A wooden dhow rocks on warm waves, and a small port waits on the shore. How did Islam first reach this coast?'}
   ],
   predict:{q:'How did Islam FIRST reach Sindh\'s coast?',c:'sindh-traders',truth:'sea',opts:[
@@ -33,7 +33,7 @@ NEXT.episode({
   toyTip:'Press Set sail and watch the boats cross to Debal. Then flip the wind and try again.',
   toy:function(api){
     var S=api.state;
-    var LABEL=['Long ago: traders (spices, cloth, dates)','600s and 700s: Muslim traders','712: Muhammad bin Qasim reaches Debal'];
+    var LABEL=['Long ago: traders (spices, cloth, dates)','600s and 700s: Muslim traders','712: ships carry supplies to Debal'];
     var TLAB=['Long ago','600s-700s','712'];
     var PX=[92,260,428],PCOL=['#c9622b','#4f7bc4','#2e8b57'];
     var CARGO=[['#c9622b','#4f7bc4','#6b3b22'],['#4f7bc4','#c9622b'],[]],FLAG=['#d9a43a','#2e8b57','#24407a'];
@@ -63,7 +63,7 @@ NEXT.episode({
         if(S.vi>=3){
           S.run=false;S.done=true;S.vi=2;S.x=X1;
           api.ran({voyages:3,year:712,traderVoyages:2});
-          api.say('Two boats of traders came first. The boat of 712 came third.','gul');
+          api.say('Two boats of traders came first. Then, in 712, ships brought supplies, and Muhammad bin Qasim reached Debal.','gul');
         }
       }
     });
@@ -82,7 +82,7 @@ NEXT.episode({
     function caption(){
       if(S.run&&!S.back)return LABEL[S.vi];
       if(S.run&&S.back)return S.turned?'Wrong wind! The dhow turns round':'Setting sail...';
-      if(S.done)return 'Two boats of traders, then the boat of 712';
+      if(S.done)return '712: Muhammad bin Qasim reaches Debal';
       if(S.waited)return 'No wind to Sindh: wait for another season';
       return 'Press Set sail to see who comes to Debal';
     }
@@ -132,7 +132,7 @@ NEXT.episode({
       var fleet=(S.run&&!S.back&&S.vi===2)||S.done;
       if(fleet){
         var p=S.done?1:ease(clamp(S.t/TRAVEL,0,1)),ends=[385,342,302],ys=[192,160,140],ss=[1,.74,.56];
-        for(var j=2;j>=0;j--)dhow(X0+(ends[j]-X0)*p,ys[j],ss[j],1,null,FLAG[2]);
+        for(var j=2;j>=0;j--)dhow(X0+(ends[j]-X0)*p,ys[j],ss[j],1,['#6b3b22','#8a6a3a'],FLAG[2]);
       }else{
         var v=(S.run&&!S.back)?S.vi:0;
         dhow(S.x,192,1,S.dir,CARGO[v],FLAG[v]);
@@ -148,15 +148,16 @@ NEXT.episode({
   reveal:[
     {who:'gul',face:'happy',scene:'lanternHouse',say:function(E){
       var t=['zero','one','two','three','four'][(E.last&&E.last.traderVoyages)||2];
-      if(E.pred==='sea')return 'You said by sea, with traders. Yes! Look at the timeline: the first '+t+' boats carried traders, and they came before the boat of 712.';
-      if(E.pred==='army')return 'You said only with an army in 712. Look at the timeline again: '+t+' boats of traders came before the boat of 712.';
+      if(E.pred==='sea')return 'You said by sea, with traders. Yes! Look at the timeline: the first '+t+' boats carried traders, and they came before the ships of 712.';
+      if(E.pred==='army')return 'You said only with an army in 712. A fair guess! But look at the timeline again: '+t+' boats of traders came before 712.';
       return 'You said over the northern mountains. Look at the chart: on this coast the first boats came across the sea.';
     }},
     {who:'gul',face:'smug',say:'Traders from Arabia sailed to Sindh\'s coast long before 712. They came to {{trade}}, which means buying, selling or swapping goods, like spices, cloth and dates.'},
     {who:'gul',face:'happy',say:'Islam began in Arabia in the 600s CE. Muslim traders soon sailed to Sindh\'s coast too. People there learned about their faith as they traded and talked.'},
-    {who:'danyal',face:'wow',say:'So the traders came first, and the boat of 712 was the third boat!'},
-    {who:'gul',face:'happy',say:'In 712, Muhammad bin Qasim reached Debal. His army took Debal and then Sindh, and Sindh came under the rule of faraway Arab rulers.'},
-    {who:'gul',face:'think',say:'Books tell his story in more than one way. Some call him a conqueror, a leader who takes over lands. Others remember him as the man who brought Islam to Sindh. Historians disagree.'},
+    {who:'danyal',face:'wow',say:'So the traders came first, and the ships of 712 came third!'},
+    {who:'gul',face:'happy',say:'In 712, Muhammad bin Qasim reached Debal. Many books say his army came over land, and ships brought supplies by sea.'},
+    {who:'gul',face:'think',say:'His army took Debal and then Sindh. Sindh came under the rule of faraway Arab rulers.'},
+    {who:'gul',face:'think',say:'Books tell his story in more than one way. Some call him a conqueror, a leader who takes over lands. Others remember him as the man who brought Islam to Sindh, though traders came first. Historians disagree.'},
     {who:'gul',face:'think',say:'Why 712 happened is told two ways as well. An old story says sea raiders near Debal took ships carrying travellers and gifts. Sindh\'s ruler, Raja Dahir, said he could not stop them.'},
     {who:'gul',face:'happy',say:'Other historians say the faraway rulers wanted more lands and safe trade. Nobody can say for sure.'},
     {who:'zoya',face:'think',say:'Then did everyone in Sindh change at once, in 712?'},
@@ -179,9 +180,9 @@ NEXT.episode({
     {c:'sindh-traders',transfer:true,uses:['trade'],q:'A shop sells mangoes from Multan and tea from far away. What is happening?',opts:['Trade between places',{t:'Free gifts for everyone',m:'sindh-tradefree'},'Nothing: shops just sit'],a:0,why:'Goods are bought and sold between places. That is trade.',hint:'Think about what the toy\'s boats carried to Sindh.'}
   ],
   recall:[
-    {c:'seal-mystery',q:'A visitor says: "Experts can read the Indus writing." What is true?',opts:['Nobody can read it yet',{t:'Yes, experts read all of it',m:'seal-readable'},'Only experts in Pakistan can'],a:0,why:'Nobody has been able to read the Indus writing yet.'},
-    {c:'indus-planned',q:'What ran along the streets of Indus cities more than 4,000 years ago?',opts:['Covered drains',{t:'Nothing: drains came much later',m:'indus-drainsnew'},{t:'Tall walls to keep rain out',m:'indus-wall'}],a:0,why:'Indus cities had straight streets with covered drains along them.'},
-    {c:'seal-evidence',q:'A broken clay pot is dug up in an old city. What is it?',opts:['Evidence about the past',{t:'A made-up story',m:'seal-makeup'},{t:'Proof that we know nothing',m:'seal-nothing'}],a:0,why:'Things people left behind are evidence. They tell us about the past.'}
+    {c:'seal-mystery',q:'A visitor says: "Experts can read the Indus writing." What is true?',opts:['Nobody can read it yet',{t:'Yes, experts read all of it',m:'seal-readable'},'Only experts in Pakistan can'],a:0,why:'Nobody has been able to read the Indus writing yet.',hint:'Think about the signs on the unicorn seal.'},
+    {c:'indus-planned',q:'What ran along the streets of Indus cities more than 4,000 years ago?',opts:['Covered drains',{t:'Nothing: drains came much later',m:'indus-drainsnew'},{t:'Tall walls to keep rain out',m:'indus-wall'}],a:0,why:'Indus cities had straight streets with covered drains along them.',hint:'Think about the pretend town in the rain.'},
+    {c:'seal-evidence',q:'A broken clay pot is dug up in an old city. What is it?',opts:['Evidence about the past',{t:'A made-up story',m:'seal-makeup'},{t:'Proof that we know nothing',m:'seal-nothing'}],a:0,why:'Things people left behind are evidence. They tell us about the past.',hint:'Evidence is something you can hold or see.'}
   ],
   gadget:{id:'dhow-compass',name:'Dhow Compass',line:'Points the way to Debal. The wind decides when you go.'},
   next:{beats:[

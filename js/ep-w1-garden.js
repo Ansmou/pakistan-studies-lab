@@ -29,7 +29,7 @@ NEXT.episode({
     {who:'danyal',face:'wow',say:'So many fountains! One, two, three... oh no, I lost count again. The splashing keeps getting me.'},
     {who:'zoya',face:'smug',say:'Mithu, a samosa is not a mirror. The answer to my riddle is a mirror. Left is right and right is left.'},
     {who:'zoya',face:'think',say:'Detective notes. One: the ginger cat by the gate is not Billo. I checked. Two: Akbar built this garden!'},
-    {who:'gul',face:'happy',say:'Close, Zoya, but it was Shah Jahan, in 1641. He ruled many lands. Akbar ruled many years before him.'},
+    {who:'gul',face:'happy',say:'Good guess, Zoya, but it was Shah Jahan, in 1641. He ruled many lands. Akbar ruled many years before him.'},
     {who:'mithu',face:'cheer',say:'Mithu knows! 1461!'},
     {who:'gul',face:'smug',say:'It was 1641, Mithu. Not 1461. The digits swapped places.'},
     {who:'danyal',face:'think',say:'But Zoya, where is the mirror? I can see water, trees and fountains, but no mirror anywhere.'},
@@ -73,7 +73,7 @@ NEXT.episode({
       if(x>250)return;
       var c=Math.min(3,Math.floor((x-10)/60)),r=Math.max(0,Math.min(4,Math.floor((y-48)/57))),k=find(c,r);
       if(k>=0){S.items.splice(k,1);snd('pop');report();return;}
-      if(S.items.length>=MAX){note('Six is the most on the left. Tap a thing to take it away.');return;}
+      if(S.items.length>=MAX){note('Six is the most. Tap one to take it away.');return;}
       S.items.push({kind:S.kind,c:c,r:r,t:S.t});snd('pop');report();
     }});
     api.onTick(function(dt){
@@ -141,7 +141,7 @@ NEXT.episode({
     {who:'danyal',face:'wow',say:'So that is Zoya’s riddle! Left is right and right is left, and nothing is wrong. A garden like a mirror!'},
     {who:'gul',face:'happy',say:'The Mughals planned gardens and buildings to be the same on both sides of a middle line. In Shalimar, the middle line is the water channel.'},
     {who:'gul',face:'think',say:'Shah Jahan was an {{emperor}}, a ruler of many lands. All his lands together were an {{empire}}: the Mughal Empire.'},
-    {who:'gul',face:'happy',say:'Many emperors, one family, more than 300 years. It began with Babur in 1526 and lasted until 1857. Akbar, Shah Jahan and Aurangzeb were three of them.'},
+    {who:'gul',face:'happy',say:'Many emperors, mostly from one family, over more than 300 years. It began with Babur in 1526 and lasted until 1857. Akbar, Shah Jahan and Aurangzeb were three of them.'},
     {who:'gul',face:'think',say:'Lahore has another balanced Mughal building: the Badshahi Mosque, built from 1671 to 1673. Seen from outside, its left matches its right.'},
     {who:'danyal',face:'cheer',say:'If I put one samosa on the left, will the mirror make me two?'},
     {who:'zoya',face:'smug',say:'Only in a toy garden, Danyal. In a real one, you eat the samosa and it is gone.'},
@@ -163,16 +163,15 @@ NEXT.episode({
   ],
   recall:[
     {c:'indus-river',q:'How old are the Indus cities, like Mohenjo-daro?',opts:['More than 4,000 years',{t:'About 400 years, from Mughal times',m:'indus-mughal'},'About 40 years'],a:0,why:'The Indus cities are more than 4,000 years old, much older than the Mughals.',hint:'They are far older than the Mughals.'},
-    {c:'sindh-712',q:'Muhammad bin Qasim reached Debal in 712. How did life in Sindh change after that?',opts:['Slowly, over hundreds of years',{t:'Everyone changed in one single day',m:'sindh-allatonce'},'It did not change at all'],a:0,why:'People in Sindh changed slowly, over hundreds of years, not all at once.',hint:'Think of the trade and Sufi chapters. Did change come fast?'},
-    {c:'sufi-songs',q:'Sehwan, with the shrine of Lal Shahbaz Qalandar, is in which province?',opts:['Sindh',{t:'Punjab',m:'sufi-province'},'Balochistan'],a:0,why:'Sehwan is in Sindh, beside the Indus.',hint:'Sehwan is beside the Indus in Sindh.'}
+    {c:'sindh-712',q:'Muhammad bin Qasim reached Debal in 712. How did life in Sindh change after that?',opts:['Slowly, over hundreds of years',{t:'Everyone changed in one single day',m:'sindh-allatonce'},'It did not change at all'],a:0,why:'People in Sindh changed slowly, over hundreds of years, not all at once.',hint:'Think of the dhows and the lamp evening. Did change come fast?'},
+    {c:'sufi-songs',q:'Sehwan, with the shrine of Lal Shahbaz Qalandar, is in which province?',opts:['Sindh',{t:'Punjab',m:'sufi-province'},'Balochistan'],a:0,why:'Sehwan is in Sindh, beside the Indus.',hint:'Think of the name cards on the lamp evening. Which box got Sehwan?'}
   ],
   gadget:{id:'mirror-tile',name:'Mirror Tile',line:'Put anything on the left and it appears on the right. Except samosas.'},
   next:{beats:[
     {who:'narrator',scene:'lanternHouse',say:'Back at Lantern House, a small garden tile lies on the floor under the old map chest.'},
     {who:'zoya',face:'wow',say:'It fell when someone opened a drawer. The seal is in the map chest!'},
     {who:'gul',face:'worry',say:'This chest has 40 drawers, Zoya, and each one is labelled with a year.'},
-    {who:'danyal',face:'think',say:'So we need the right year. But which one?'},
-    {who:'mithu',face:'cheer',say:'Mithu knows! 1979!'}
+    {who:'danyal',face:'think',say:'So we need the right year. But which one?'}
   ],teaser:'The shrinking map'}
 });
 })();

@@ -28,7 +28,7 @@ NEXT.episode({
   predict:{q:'Why did so many people listen to these teachers?',c:'sufi-kindness',truth:'kind',opts:[
     {k:'kind',label:'Kindness and local songs',icon:'<svg viewBox="0 0 100 100"><path d="M50 80 C20 58 20 32 38 30 C46 29 50 36 50 36 C50 36 54 29 62 30 C80 32 80 58 50 80 Z" fill="#e2574c"/></svg>'},
     {k:'arabic',label:'They spoke only in Arabic',icon:'<svg viewBox="0 0 100 100"><rect x="14" y="22" width="72" height="48" rx="12" fill="#e8d6a8"/><path d="M30 70 L26 86 L46 70 Z" fill="#e8d6a8"/><circle cx="36" cy="46" r="5" fill="#6b4a2b"/><circle cx="50" cy="46" r="5" fill="#6b4a2b"/><circle cx="64" cy="46" r="5" fill="#6b4a2b"/></svg>',m:'sufi-arabic'},
-    {k:'gold',label:'They paid people with gold',icon:'<svg viewBox="0 0 100 100"><circle cx="38" cy="58" r="20" fill="#f2c84b" stroke="#c9a022" stroke-width="3"/><circle cx="62" cy="46" r="20" fill="#f7d65f" stroke="#c9a022" stroke-width="3"/><text x="62" y="54" font-size="22" text-anchor="middle" fill="#a8841c" font-family="sans-serif" font-weight="800">$</text></svg>',m:'sufi-paid'}]},
+    {k:'gold',label:'They paid people with gold',icon:'<svg viewBox="0 0 100 100"><circle cx="38" cy="58" r="20" fill="#f2c84b" stroke="#c9a022" stroke-width="3"/><circle cx="62" cy="46" r="20" fill="#f7d65f" stroke="#c9a022" stroke-width="3"/><circle cx="62" cy="46" r="9" fill="none" stroke="#a8841c" stroke-width="3"/></svg>',m:'sufi-paid'}]},
   toyTip:'Tap a name card, then tap Punjab or Sindh. A wrong box gives you a clue.',
   toy:{type:'sort',prompt:'Six name cards from the map table. Each kind teacher has a shrine, a place people visit. Which province, or big region, is it in?',
     bins:[{id:'pun',label:'Punjab'},{id:'sin',label:'Sindh'}],
@@ -68,7 +68,7 @@ NEXT.episode({
     {c:'sufi-kindness',transfer:true,q:'A street kitchen gives free food to anyone hungry. Which Sufi idea is it like?',opts:['Sharing food with all',{t:'Paying people to come in',m:'sufi-paid'},{t:'Speaking only in Arabic',m:'sufi-arabic'}],a:0,why:'Sufis shared food with anyone who came. A kitchen that feeds anyone hungry does the same.',hint:'Think of who sat down to eat Bibi Gul\'s daal.'}
   ],
   recall:[
-    {c:'sindh-traders',q:'Which reached Sindh\'s coast first?',opts:['Traders on dhows',{t:'An army in 712',m:'sindh-armyfirst'},{t:'Travellers over the northern mountains',m:'sindh-north'}],a:0,why:'Traders sailed to Sindh\'s coast by dhow long before 712.'},
+    {c:'sindh-traders',q:'How did Islam first reach Sindh?',opts:['With traders on dhows',{t:'With an army in 712',m:'sindh-armyfirst'},{t:'Over the northern mountains',m:'sindh-north'}],a:0,why:'Muslim traders sailed to Sindh\'s coast by dhow before 712, so Islam first came by sea.'},
     {c:'seal-mystery',q:'A guide says: "We know exactly why the Indus cities emptied." Is that right?',opts:['No: historians still disagree',{t:'Yes: everyone agrees it was a flood',m:'seal-onesure'},{t:'No: historians just made it up',m:'seal-makeup'}],a:0,why:'Nobody knows for sure. Historians suggest several reasons and they disagree.'},
     {c:'sindh-712',q:'After 712, did everyone in Sindh change at once?',opts:['No: change was slow',{t:'Yes, in a single year',m:'sindh-allatonce'},'No: nothing ever changed'],a:0,why:'After 712 people in Sindh changed slowly, over hundreds of years.'}
   ],

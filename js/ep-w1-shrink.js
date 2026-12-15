@@ -124,8 +124,8 @@ NEXT.episode({
   reveal:[
     {who:'gul',face:'happy',say:function(E){return E.pred==='shrink'?'You said it slowly got smaller. Yes! At each stop of the toy, more tiles turned grey.':(E.pred==='sudden'?'You said it vanished in one day. Look again at the toy: the gold tiles turned grey a few at a time.':'You said it kept growing. Look at the toy: after 1707 the gold tiles turned grey, a few at a time.');}},
     {who:'gul',face:'think',say:'After Aurangzeb died in 1707, many people argued over who should rule next. Far lands began to rule themselves, and the gold tiles faded step by step.'},
-    {who:'zoya',face:'smug',say:'In 1739 Nadir Shah came from Persia, which is today’s Iran, with an army. He took Delhi’s treasure and left. That was an {{invasion}}: an army coming into a land to take land or riches.'},
-    {who:'danyal',face:'wow',say:'Next, a British trading company won at Plassey, in Bengal, in 1757. Ranjit Singh took Lahore in 1799. The British took the Punjab in 1849.'},
+    {who:'zoya',face:'smug',say:'In 1739 Nadir Shah came from Persia, which is today’s Iran, with an army. He took the treasure of Delhi, the emperor’s city, and left. That was an {{invasion}}: an army coming into a land to take land or riches.'},
+    {who:'danyal',face:'wow',say:'Next, a British trading company won at Plassey, in Bengal, far to the east, in 1757. Ranjit Singh took Lahore in 1799. The British took the Punjab in 1849.'},
     {who:'gul',face:'happy',say:'And in 1857 the empire ended. Quarrels over who should rule, an empire too big to hold, invasions and new rulers all played a part. Historians weigh them differently.'},
     {who:'gul',face:'cheer',say:'So after 1707 the Mughal Empire slowly shrank, until it ended in 1857.'},
     {who:'narrator',say:'Click! The old Year Slider on the map table stops by itself, on 1799. Mithu is perched on it, looking very proud.'},
@@ -139,7 +139,7 @@ NEXT.episode({
   why:[
     {q:'But WHY did the empire shrink?',a:'Several reasons worked together: quarrels over who should rule, an empire too big and costly to hold, invasions, and new rulers growing stronger. Historians disagree about which mattered most.'},
     {q:'But WHY not blame one person?',a:'Because no single person did it. Many changes in many places added up, one after another.'},
-    {q:'But WHY is Nadir Shah’s visit called an invasion?',a:'An army came into the land to take its riches, and then left. A friendly visit brings gifts. It does not carry treasure away.'}
+    {q:'But WHY is what Nadir Shah did called an invasion?',a:'An army came into the land to take its riches, and then left. A friendly visit brings gifts. It does not carry treasure away.'}
   ],
   worked:{intro:'Let us count the years the way Bibi Gul counts drawers: one place at a time.',q:'How many years from Aurangzeb’s death in 1707 to the end of the empire in 1857?',
     steps:['Write the later year first: 1857','Take away the earlier year: 1857 − 1707','Hundreds: 8 − 7 = 1; tens: 5 − 0 = 5; ones: 7 − 7 = 0','150 years'],a:'150 years'},

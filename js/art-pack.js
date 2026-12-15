@@ -25,6 +25,18 @@ ART.cast.sherbaz={fn:ART.person({skin:'#c99a73',hair:'cap',capCol:'#7a6a5a',hair
   extra:'<path d="M32 100 Q60 114 88 100 L90 112 Q60 128 30 112Z" fill="#f2c94c"/><path d="M30 112 Q34 132 40 142" fill="none" stroke="#f2c94c" stroke-width="7" stroke-linecap="round"/><path d="M36 128 l8 5 M38 118 l8 5" stroke="#c9a02a" stroke-width="2" stroke-linecap="round"/>'
   +'<path d="M30 40 Q60 28 90 40" fill="none" stroke="#5a4a3a" stroke-width="3"/><path d="M34 44 Q60 34 86 44" fill="#7a6a5a" opacity=".5"/>'})};
 
+/* World 1 (dig and desert-sun look): Danyal in a dig vest and sun cap, Zoya with a golden scarf over her head. Other worlds use the base looks. */
+(function(){
+  var baseD=ART.cast.danyal.fn,baseZ=ART.cast.zoya.fn;
+  var digD=ART.person({skin:'#c68a5a',hair:'cap',capCol:'#e0c98a',hairCol:'#1d1a18',top:'#d8c58f',topDark:'#b8a46e',bottom:'#2b3a67',shoes:'#d03a2f',
+    extra:'<path d="M36 102 L52 100 L54 152 L30 152Z M84 102 L68 100 L66 152 L90 152Z" fill="#6b7a4a"/><rect x="36" y="124" width="14" height="12" rx="2" fill="#5a6a3a" stroke="#4a5a2e" stroke-width="1.6"/><rect x="70" y="124" width="14" height="12" rx="2" fill="#5a6a3a" stroke="#4a5a2e" stroke-width="1.6"/><path d="M38 100 L84 152" stroke="#6b4a2a" stroke-width="4" stroke-linecap="round"/>'});
+  var digZ=ART.person({skin:'#b97a4f',hair:'hijab',scarf:'#f2b134',top:'#2a9d8f',topDark:'#1f7a6f',bottom:'#f6f1e7',shoes:'#5a3b2a',
+    extra:'<path d="M32 108 Q60 122 88 106 L92 120 Q62 138 30 122Z" fill="#f2b134"/>'});
+  var w1=function(){return ART.ctx&&ART.ctx.world==='w1';};
+  ART.cast.danyal={fn:function(f,h){return (w1()?digD:baseD)(f,h);}};
+  ART.cast.zoya={fn:function(f,h){return (w1()?digZ:baseZ)(f,h);}};
+})();
+
 /* ---------- Mithu the rose-ringed parakeet (100 x 100, small): faces happy cheer wow think smug worry ---------- */
 function mithu(f){
   f=f||'happy';
@@ -257,6 +269,26 @@ ART.scenes.mela=function(o){
     +'<g><path d="M300 118 Q296 158 300 190" stroke="#6b4a2a" stroke-width="1.4" fill="none"/><ellipse cx="300" cy="104" rx="14" ry="18" fill="#e2574c"/><path d="M544 112 Q548 150 544 184" stroke="#6b4a2a" stroke-width="1.4" fill="none"/><ellipse cx="544" cy="98" rx="14" ry="18" fill="#3f87c9"/><path d="M566 126 Q562 160 566 188" stroke="#6b4a2a" stroke-width="1.4" fill="none"/><ellipse cx="566" cy="112" rx="14" ry="18" fill="#f2c94c"/></g>'
     +'<rect y="266" width="800" height="74" fill="#c9a06e"/><g fill="#b88a58" opacity=".6"><ellipse cx="120" cy="296" rx="22" ry="5"/><ellipse cx="320" cy="320" rx="26" ry="5"/><ellipse cx="520" cy="300" rx="20" ry="5"/><ellipse cx="700" cy="322" rx="24" ry="5"/></g>'
     +'<g stroke="#b88a58" stroke-width="2" opacity=".7"><path d="M0 292 H800 M0 318 H800"/></g>'
+    +(o.inner||'');
+  return h;
+};
+
+/* ---------- the Arabian Sea long ago, side-on: a dhow with a big triangular sail, gulls, a small port on the right (a story picture) ---------- */
+ART.scenes.sea=function(o){
+  var h='<defs><linearGradient id="pkSeaS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c58a"/><stop offset=".55" stop-color="#fbe6c0"/><stop offset="1" stop-color="#d8eef2"/></linearGradient><linearGradient id="pkSeaW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb3c8"/><stop offset="1" stop-color="#2f7fa8"/></linearGradient></defs>'
+    +'<rect width="800" height="180" fill="url(#pkSeaS)"/><circle cx="130" cy="130" r="34" fill="#ffe9a8" opacity=".9"/><circle cx="130" cy="130" r="22" fill="#fff6d0"/>'
+    +'<g fill="#fff" opacity=".7"><ellipse cx="320" cy="50" rx="56" ry="11"/><ellipse cx="366" cy="40" rx="30" ry="9"/><ellipse cx="640" cy="70" rx="48" ry="10"/></g>'
+    +'<rect y="172" width="800" height="168" fill="url(#pkSeaW)"/><path d="M0 172 H800" stroke="#e8f6f8" stroke-width="3" opacity=".7"/>'
+    +'<g fill="none" stroke="#e8f6f8" stroke-width="2.4" stroke-linecap="round" opacity=".55"><path d="M40 196 q16 -7 32 0 t32 0 t32 0"/><path d="M500 208 q16 -7 32 0 t32 0 t32 0"/><path d="M120 300 q16 -7 32 0 t32 0 t32 0"/><path d="M560 304 q16 -7 32 0 t32 0 t32 0"/><path d="M300 322 q16 -7 32 0 t32 0 t32 0"/></g>'
+    +'<g><path d="M560 190 Q640 168 720 176 Q770 172 810 184 V250 H560Z" fill="#e2c28a"/><path d="M600 184 Q690 172 800 188" fill="none" stroke="#c9a46a" stroke-width="3" opacity=".7"/>'
+    +'<rect x="650" y="150" width="46" height="34" fill="#e9d8b0" stroke="#c9a96a" stroke-width="2"/><rect x="700" y="160" width="38" height="24" fill="#dfc994" stroke="#c9a96a" stroke-width="2"/><rect x="738" y="142" width="34" height="42" fill="#e9d8b0" stroke="#c9a96a" stroke-width="2"/><path d="M660 150 V140 H686 V150 M744 142 V132 H766 V142" fill="#e9d8b0" stroke="#c9a96a" stroke-width="2"/><path d="M664 184 V170 Q672 162 680 170 V184Z M748 184 V166 Q756 158 764 166 V184Z" fill="#6b4a3a"/>'
+    +'<path d="M570 200 H650 M580 210 H660" stroke="#8a6a3c" stroke-width="5" stroke-linecap="round"/><path d="M590 200 V222 M620 200 V222 M646 200 V222" stroke="#6b4a2a" stroke-width="4"/><path d="M760 184 V120" stroke="#6b4a2a" stroke-width="3"/><path d="M760 122 L786 130 L760 138Z" fill="#d9533c"/></g>'
+    +'<g><path d="M170 232 Q200 270 290 270 L420 270 Q470 262 506 214 Q468 236 390 236 Q300 240 170 232Z" fill="#7a4a2c" stroke="#4a2e1a" stroke-width="3" stroke-linejoin="round"/><path d="M186 244 Q300 250 480 236" fill="none" stroke="#c9962a" stroke-width="3"/><path d="M506 214 Q516 204 520 190" fill="none" stroke="#4a2e1a" stroke-width="5" stroke-linecap="round"/><path d="M170 232 Q158 222 162 208" fill="none" stroke="#4a2e1a" stroke-width="5" stroke-linecap="round"/>'
+    +'<path d="M336 236 V88" stroke="#5a3a22" stroke-width="7" stroke-linecap="round"/><path d="M226 224 L454 96" stroke="#6b4a2a" stroke-width="6" stroke-linecap="round"/><path d="M226 224 L336 236 L454 96Z" fill="#f6efe0" stroke="#cfc6b0" stroke-width="3" stroke-linejoin="round"/><path d="M262 220 L360 176 M300 226 L400 150 M336 232 L430 124" stroke="#d8cdb4" stroke-width="2" fill="none"/>'
+    +'<path d="M454 96 L460 80 L480 86 L462 92Z" fill="#d9533c"/><path d="M336 90 L520 192 M336 90 L170 224" stroke="#8a6a4a" stroke-width="1.6" fill="none"/></g>'
+    +'<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M170 238 q16 6 28 0 M470 244 q18 4 30 -4" opacity=".8"/></g>'
+    +'<g fill="none" stroke="#3a3a4a" stroke-width="2.4" stroke-linecap="round"><path d="M540 80 q8 -8 16 0 q8 -8 16 0"/><path d="M600 104 q6 -6 12 0 q6 -6 12 0"/><path d="M80 66 q8 -8 16 0 q8 -8 16 0"/></g>'
+    +'<g opacity=".75"><path d="M470 176 L488 176 L482 158Z" fill="#f6efe0"/><path d="M466 176 H492 L488 182 H470Z" fill="#7a4a2c"/></g>'
     +(o.inner||'');
   return h;
 };

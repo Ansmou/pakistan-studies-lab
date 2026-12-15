@@ -174,6 +174,6 @@ NEXT.episode({
     {who:'gul',face:'happy',say:'My old friend Master Barkat has letters about that. His trunk arrives next week.'},
     {who:'mithu',face:'cheer',say:'Mithu will keep the trunk safe!'},
     {who:'danyal',face:'worry',say:'NO, Mithu!'}
-  ],teaser:'Coming next: From Shop to Throne'}
+  ],to:'w2-company',teaser:'Coming next: From Shop to Throne'}
 });
 })();

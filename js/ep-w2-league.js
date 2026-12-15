@@ -49,7 +49,7 @@ NEXT.episode({
       {t:'Protested the Bengal split',bin:'cong',hint:'Bengal was split in 1905. Congress was already there, and it protested.'},
       {t:'Started in Dhaka',bin:'ml',hint:'Dhaka is where the League was founded, in 1906.'},
       {t:'Wanted Muslims’ own voice',bin:'ml',hint:'In 1906 Muslim leaders wanted their own voice.'},
-      {t:'Wanted Bengal kept split',bin:'ml',hint:'Many Muslims in the east welcomed the split in 1905. Congress protested it.'}],
+      {t:'Backed the Bengal split',bin:'ml',hint:'The League began in 1906, while Bengal was split. Many Muslims in the east had welcomed the split, and the League backed it. Congress protested it.'}],
     need:6},
   reveal:[
     {who:'gul',face:'happy',say:function(E){return E.pred==='voice'?'You said so their voice was heard. Yes! Look at the cards: the League began in Dhaka, to give Muslims a voice of their own.':(E.pred==='cake'?'You said a big celebration. Careful: this kind of party is not a birthday. The cards say the League began so Muslims had a voice of their own.':'You said winning a cricket competition. Careful: the League is not a sports competition. The cards say it began so Muslims had a voice of their own.');}},

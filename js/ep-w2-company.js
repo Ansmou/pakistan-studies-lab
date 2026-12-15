@@ -12,7 +12,7 @@ NEXT.concept({id:'company-rule',name:'Bit by bit it began to rule',world:'w2',ro
   dinner:'Did the Company rule from the first day? How can you tell from the years 1600, 1757, 1843 and 1849?',
   home:'Lay four cards in a row: 1600, 1757, 1843, 1849. Say what the Company did at each one.'});
 
-NEXT.misc({id:'company-country',c:'company-trade',kid:'The Company was a business, not a country and not the British government. Britain’s parliament, the group that makes its laws, gave it permission to trade.',parent:'A child may think anything with a flag and ships must be a country.',talk:'Ask: what is the difference between a shop and a country? Who owns each one?'});
+NEXT.misc({id:'company-country',c:'company-trade',kid:'The Company was a business, not a country and not the British government. In 1600 the queen of England gave it permission to trade.',parent:'A child may think anything with a flag and ships must be a country.',talk:'Ask: what is the difference between a shop and a country? Who owns each one?'});
 NEXT.misc({id:'company-ruler1600',c:'company-trade',kid:'In 1600 the Company came to buy and sell goods. It began to rule only after Plassey in 1757.',parent:'A child may read history backwards, from the ruler it became to the trader it was at first.',talk:'Ask: how many years passed between 1600 and 1757?'});
 NEXT.misc({id:'company-oneday',c:'company-rule',kid:'The Company did not take over in one day or one battle. It took more and more land, bit by bit, from 1757 to the 1850s.',parent:'Children like one big moment. This change was slow, with many steps.',talk:'Ask: name two steps, one early and one later, in how the Company began to rule.'});
 NEXT.misc({id:'company-onlytrade',c:'company-rule',kid:'The Company did not only trade. It collected taxes, kept an army and ran courts, which is what a ruler does.',parent:'A child may think a trading business can only ever trade.',talk:'Ask: if a shop collected taxes and made laws, would it still be only a shop?'});
@@ -30,10 +30,10 @@ NEXT.episode({
     {who:'gul',face:'happy',holds:{gul:'lantern'},say:'Squeeeak! That hinge needs a label: SQUEAKS. And look, Master Barkat, every bundle has a year on it, from 1757 to 1947. What lovely labels!'},
     {who:'mithu',face:'cheer',say:'Mithu keeps trunk safe!'},
     {who:'narrator',say:'Mithu lands on the trunk. Danyal shoos him off and rests his samosa on the edge instead. SNAP! The lid drops and cuts the samosa neatly in two. Danyal decides two halves are better than one.'},
-    {who:'barkat',face:'happy',holds:{barkat:'magnifier'},say:'An envelope lay on top: For whoever opens this trunk. Inside is only one torn strip. It says, To whoever opens this trunk, and a tiny sailing ship is drawn in the margin.'},
+    {who:'barkat',face:'happy',holds:{barkat:'magnifier'},say:'An envelope lay on top: For whoever opens this trunk. Inside is only one torn strip. It says: "To whoever opens this trunk:" A tiny sailing ship is drawn in the margin.'},
     {who:'zoya',face:'smug',say:'Torn! Someone tore this strip. I will keep it in my riddle tin. Suspect number one: a parakeet who wanted to keep the trunk safe.'},
     {who:'mithu',face:'worry',say:'Mithu has no teeth! Mithu only reads labels. Mithu knows! 1575!'},
-    {who:'zoya',face:'think',say:'1757, Mithu. That is Plassey, in Bengal, where a British trading business called the Company won. Master Barkat opens that bundle: a cloth seller wrote it. What did the Company come for, at the very start?'}
+    {who:'zoya',face:'think',say:'1757, Mithu. That is Plassey, in Bengal, where a British trading business called the Company won. Look, the 1757 bundle is from a cloth seller who sold cloth to the Company. What did the Company come for, at the very start?'}
   ],
   predict:{q:'When the Company first came, what did it want?',c:'company-trade',truth:'trade',opts:[
     {k:'trade',label:'To buy and sell goods',icon:'<svg viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#fff6dc"/><rect x="14" y="40" width="44" height="32" rx="6" fill="#e2574c"/><circle cx="68" cy="52" r="16" fill="#f2c84b" stroke="#c9a022" stroke-width="3"/></svg>'},
@@ -60,7 +60,7 @@ NEXT.episode({
     }},
     {who:'barkat',face:'happy',holds:{barkat:'magnifier'},say:'Hmm, let me look closer at the 1757 letter. The cloth seller writes that the Company’s men still bought his cloth. But now they also collected taxes, which is odd for traders.'},
     {who:'gul',face:'think',say:'In 1600 this business got permission to trade in the East, and it built trading posts, small bases by the sea. Then the Mughal {{empire}} grew weak and local rulers quarrelled. In 1757 the Company won at Plassey and began to rule Bengal.'},
-    {who:'gul',face:'happy',say:'It collected taxes, kept its own army and ran courts. Then it took more lands, bit by bit: Sindh in 1843 and the Punjab in 1849. It was not one day. It took about 100 years.'},
+    {who:'gul',face:'happy',say:'It collected taxes, kept its own army and ran courts. Then it took more lands, bit by bit: Sindh in 1843 and the Punjab in 1849. It did not happen in one day. It took many years, from 1757 to the 1850s.'},
     {who:'zoya',face:'smug',say:'Remember the shrinking map? While the empire shrank, the Company grew.'},
     {who:'gul',face:'happy',say:'This business has a name: the {{east-india-company|East India Company}}. It came to {{trade}} in cloth, spices and tea, and it ended up ruling much of India.'},
     {who:'danyal',face:'wow',say:'So a shop did not wake up one morning as a ruler. It grew into one, step by step!'},
@@ -68,12 +68,12 @@ NEXT.episode({
   ],
   why:[
     {q:'But WHY would traders want to rule?',a:'Ruling meant taxes, and safer, cheaper trade for the Company. And after the Mughal Empire weakened, local rulers quarrelled, so the Company could take sides and win land. Historians weigh these reasons differently.'},
-    {q:'But WHY is the Company not the British government?',a:'It was a business, owned by merchants. Britain’s parliament, the group that makes Britain’s laws, gave it permission and watched over it more and more.'},
+    {q:'But WHY is the Company not the British government?',a:'It was a business, owned by merchants. In 1600 the queen of England gave it permission to trade. Later, Britain’s parliament, the group that makes Britain’s laws, watched over it more and more.'},
     {q:'But did it all happen in one day?',a:'No. It won at Plassey in 1757, then took more and more land, step by step, until the 1850s.'}
   ],
   turn:[
     {type:'teach',c:'company-rule',q:'Mithu squawks: "The Company came to rule India from the very first day!" What do you tell him?',opts:[{t:'It ruled from the very first day',m:'company-ruler1600'},'It traded first, ruled later',{t:'It only ever traded and never ruled',m:'company-onlytrade'}],a:1,why:'In 1600 the Company came to trade. It began to rule only after 1757, and it did not stop trading when it began to rule.',hint:'Look at the ruler bin in the toy. Which jobs came first?'},
-    {c:'company-trade',uses:['east-india-company'],q:'What was the East India Company at first?',opts:['A trading business',{t:'A country, like Britain',m:'company-country'},'The Mughal emperor’s army'],a:0,why:'It was a business that came to buy and sell goods. It was not a country. Britain’s parliament gave it permission to trade.',hint:'Think of what the first cards in the trader box were about.'},
+    {c:'company-trade',uses:['east-india-company'],q:'What was the East India Company at first?',opts:['A trading business',{t:'A country, like Britain',m:'company-country'},'The Mughal emperor’s army'],a:0,why:'It was a business that came to buy and sell goods. It was not a country. In 1600 the queen of England gave it permission to trade.',hint:'Think of what the first cards in the trader box were about.'},
     {c:'company-rule',q:'How did the Company become a ruler?',opts:['Bit by bit, over years',{t:'In one single day, at Plassey',m:'company-oneday'},{t:'It never became a ruler at all',m:'company-onlytrade'}],a:0,why:'It won at Plassey in 1757 and then took more lands, step by step, until the 1850s. It did become a ruler.',hint:'Think of the years: 1757, 1843, 1849. One day, or many steps?'},
     {type:'fill',c:'company-rule',q:'The Company won at Plassey in ___.',bank:['1757',{t:'1575',m:'company-year'},'1600'],a:'1757',why:'Plassey was in 1757. In 1600 the Company only got permission to trade.',hint:'Plassey: 1, 7, 5, 7.'},
     {type:'order',c:'company-rule',q:'Put these in order, earliest first.',items:['1600: permission to trade','1757: wins at Plassey','1843: takes Sindh','1849: takes the Punjab'],why:'The years run 1600, 1757, 1843, 1849. The Company grew step by step.',hint:'Look at the four years. The smallest number comes first.'},

@@ -25,7 +25,7 @@ NEXT.episode({
   id:'w2-aligarh',title:'The College at Aligarh',world:'w2',room:'2.3',age:'8+',
   scene:'library',guest:'barkat',concepts:['syed-education','syed-bridge'],words:['college'],
   hook:[
-    {who:'narrator',say:'Master Barkat’s library, the next day. Rain taps the window. Tall shelves reach the ceiling, a ladder leans against them, a globe stands in the corner, and the green trunk waits by the glass.'},
+    {who:'narrator',say:'Master Barkat’s library, the next day, after a bumpy bus ride. Rain taps the window. Tall shelves reach the ceiling, a ladder leans against them, a globe stands in the corner, and the green trunk waits by the glass.'},
     {who:'narrator',say:'Mithu has hopped onto the trunk lid and fallen asleep, his head tucked under one wing. Master Barkat lifts the lid. Eeek! The hinge squeaks, and Mithu rides up with it, still snoring.'},
     {who:'zoya',face:'smug',say:'Caught napping on the {{evidence}}! Suspect number one is fast asleep at the scene.'},
     {who:'barkat',face:'happy',holds:{barkat:'magnifier'},say:'Hmm, let me look closer. This trunk rode every train with my family. It has been opened and shut a thousand times. Here is the bundle marked 1875.'},
@@ -195,7 +195,7 @@ NEXT.episode({
   },
   reveal:[
     {who:'gul',face:'happy',say:function(E){return E.pred==='learn'?'You said learning new subjects. Yes! Look at the toy: four things Sir Syed did, brick by brick, and the last one opened a college.':(E.pred==='fight'?'You said fighting the British again. Look again at the toy: every brick is about learning, writing or speaking up. None is about fighting.':'You said waiting and doing nothing. Look at the toy: Sir Syed did a lot, one brick at a time.');}},
-    {who:'gul',face:'think',say:'After 1857, many British officials blamed Muslims most, and many Muslims had lost jobs and hope. Sir Syed Ahmed Khan, who lived from 1817 to 1898, thought hard about a better future.'},
+    {who:'gul',face:'think',say:'After 1857, many British officials blamed Muslims for what had happened, and many Muslims had lost jobs and hope. Sir Syed Ahmed Khan, who lived from 1817 to 1898, thought hard about a better future.'},
     {who:'gul',face:'happy',say:'He believed Muslims needed modern subjects, like science and English, as well as their own learning and faith. Then they could get good jobs and have a voice.'},
     {who:'zoya',face:'smug',say:'Brick one, 1859: he wrote a booklet explaining why 1857 had happened, to build trust between Muslims and the British. Brick two, 1864: a society he started put science books into Urdu.'},
     {who:'gul',face:'happy',say:'Brick three, 1867: some people wanted Urdu replaced in government offices, and he spoke up for Urdu. Brick four, 1875: he started what became the college at Aligarh.'},
@@ -207,7 +207,7 @@ NEXT.episode({
   ],
   why:[
     {q:'But WHY science and English?',a:'New knowledge and good jobs often used science and English then. Sir Syed wanted Muslims to have the same chances, and to keep their own learning too.'},
-    {q:'But WHY build trust with the British?',a:'After 1857, many British officials blamed Muslims most. Sir Syed explained why 1857 had happened, hoping to calm things down. Some people disagreed with this way.'},
+    {q:'But WHY build trust with the British?',a:'After 1857, many British officials blamed Muslims for what had happened. Sir Syed explained why 1857 had happened, hoping to calm things down. Some people disagreed with this way.'},
     {q:'But WHY speak up for Urdu?',a:'Many Muslims, and other people too, used Urdu every day. He felt it should stay in government offices.'}
   ],
   turn:[
@@ -220,9 +220,9 @@ NEXT.episode({
     {c:'syed-education',transfer:true,q:'A village wants its children to get jobs in new kinds of work. Which plan is most like Sir Syed’s idea?',opts:['A school for new and old skills',{t:'Learn only the new, forget the old',m:'syed-englishonly'},'Stop all learning'],a:0,why:'Sir Syed wanted modern subjects as well as people’s own learning, so a plan for new skills and old ones fits.',hint:'Sir Syed wanted new subjects and the old learning too.'}
   ],
   recall:[
-    {c:'war57-crown',q:'After 1858, who ruled India?',opts:['The British government',{t:'The Company, as before',m:'war57-companystill'},'The last Mughal emperor'],a:0,why:'From 1858 the British government, the Crown, ruled India through a Viceroy. The Company lost its power.',hint:'Think of what happened to the Company after 1857.'},
+    {c:'war57-crown',q:'After 1858, who ruled India?',opts:['The British government',{t:'The same Company, as before',m:'war57-companystill'},'The last Mughal emperor'],a:0,why:'From 1858 the British government, the Crown, ruled India through a Viceroy. The Company lost its power.',hint:'Think of what happened to the Company after 1857.'},
     {c:'war57-causes',q:'Why does 1857 have several names?',opts:['People saw it in different ways',{t:'It has one name that everyone uses',m:'war57-onename'},'Each name belongs to a different day'],a:0,why:'Different people, in different books, saw 1857 in different ways, so it has several names.',hint:'Remember the War of Independence, the Mutiny and the Uprising.'},
-    {c:'company-rule',q:'The Company grew into a ruler. What did it have to help it rule?',opts:['An army, taxes and courts',{t:'No army, only traders',m:'company-army'},'Only ships and a few shops'],a:0,why:'The Company had its own army, took taxes and ran courts. It was no longer only a shop.',hint:'Think of Plassey, and what came after it.'},
+    {c:'company-rule',q:'The Company grew into a ruler. What did it have to help it rule?',opts:['An army, taxes and courts',{t:'No army, only traders',m:'company-army'},'Only ships and a few shops'],a:0,why:'The Company had its own army, collected taxes and ran courts. It was no longer only a shop.',hint:'Think of Plassey, and what came after it.'},
     {c:'seal-evidence',q:'Master Barkat’s old letters tell us about the past. What are they?',opts:['Evidence people left behind',{t:'Things someone made up',m:'seal-makeup'},'Just old paper, nothing more'],a:0,why:'Letters are evidence: things people left behind that help us learn about the past.',hint:'Think of the seal and what it taught us.'}
   ],
   gadget:{id:'aligarh-inkpot',name:'Aligarh Inkpot',line:'Ink for science notes and Urdu letters. Danyal dipped a jalebi in it.'},

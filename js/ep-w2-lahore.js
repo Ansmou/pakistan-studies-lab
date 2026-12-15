@@ -13,14 +13,14 @@ NEXT.concept({id:'lahore-resolution',name:'1940: the resolution in Minto Park',w
   dinner:'What is a resolution? Which two parts of India did the 1940 resolution talk about?',
   home:'Write a family resolution, one decision that everyone at home agrees on, and put it on the fridge.'});
 NEXT.concept({id:'lahore-jinnah',name:'Jinnah and the Muslim League at Lahore',world:'w2',room:'2.6',
-  sum:'The Muslim League’s leader in 1940 was Muhammad Ali Jinnah, called the Quaid-e-Azam, the Great Leader. He said that Muslims were a nation with their own way of life. Others disagreed, including many Congress leaders, who wanted one united India.',
+  sum:'The Muslim League’s leader in 1940 was Muhammad Ali Jinnah, called the Quaid-e-Azam, the Great Leader. He said that Muslims were a nation with their own way of life. Others disagreed, including many Congress leaders and some Muslim leaders, who wanted one united India.',
   dinner:'Why did people disagree about this idea? What could each side say?',
   home:'Look up a picture of the Minar-e-Pakistan in Lahore. It was built from 1960 to 1968, in the park where the 1940 meeting was held.'});
 
 NEXT.misc({id:'lahore-wordused',c:'lahore-resolution',kid:'The text of the resolution did not use the word Pakistan. Newspapers soon called it the Pakistan Resolution, using Rahmat Ali’s name from 1933.',parent:'Because the meeting is called the Pakistan Resolution, a child may think the word was in the text.',talk:'Ask: if the word was not in the text, why did newspapers use it?'});
 NEXT.misc({id:'lahore-newyear',c:'lahore-resolution',kid:'Here a resolution is a decision that a meeting agrees on and writes down. It is not a New Year promise.',parent:'Resolution also means a New Year promise, so a child may mix up the two meanings.',talk:'Ask: what would a resolution for your family or your football club say?'});
 NEXT.misc({id:'lahore-karachi',c:'lahore-resolution',kid:'The 1940 meeting was in Minto Park, in Lahore, not in Karachi.',parent:'Karachi is a famous city in Pakistan, so a child may guess it.',talk:'Ask: which city is the park in? Is Lahore in Punjab or in Sindh?'});
-NEXT.misc({id:'lahore-1947',c:'lahore-resolution',kid:'Nothing was made that day. The resolution asked for states. Independence came in 1947, many years later.',parent:'A child may think a famous meeting and the country appeared on the same day.',talk:'Ask: what is the difference between asking for something and getting it?'});
+NEXT.misc({id:'lahore-1947',c:'lahore-resolution',kid:'No country was made that day. The resolution asked for states. Independence came in 1947, many years later.',parent:'A child may think a famous meeting and the country appeared on the same day.',talk:'Ask: what is the difference between asking for something and getting it?'});
 NEXT.misc({id:'lahore-westonly',c:'lahore-resolution',kid:'The resolution talked about two areas: the north-west and the east.',parent:'A child may remember only the north-west, because of the 1930 idea.',talk:'Ask: which two areas were on the green patches of the map?'});
 NEXT.misc({id:'lahore-iqbal',c:'lahore-jinnah',kid:'Iqbal died in 1938. The Muslim League’s leader at Lahore in 1940 was Muhammad Ali Jinnah.',parent:'Iqbal is the best-known name in this story, so a child may give him every part.',talk:'Ask: who spoke at Allahabad in 1930, and who led the League in 1940?'});
 NEXT.misc({id:'lahore-augustday',c:'lahore-resolution',kid:'23 March is Pakistan Day. Independence Day is in August.',parent:'A child may mix up the two national days.',talk:'Ask: which day is in March, and which is in August?'});
@@ -109,7 +109,7 @@ NEXT.episode({
       var k,q,q2,x,y;
       ctx.globalAlpha=a;
       panel(8,82,250,252,'rgba(255,253,246,.97)','#e0cfa4');
-      txt('Outline only, no borders',133,106,17,'#17395c','center','800');
+      txt('Rough outline, no borders',133,106,17,'#17395c','center','800');
       rr2(14,114,238,214,10);ctx.fillStyle='#d9eef8';ctx.fill();
       ctx.beginPath();
       for(k=0;k<MAP.length;k++){q=mp(MAP[k]);if(k===0)ctx.moveTo(q[0],q[1]);else ctx.lineTo(q[0],q[1]);}
@@ -213,12 +213,12 @@ NEXT.episode({
   reveal:[
     {who:'gul',face:'happy',say:function(E){return E.pred==='free'?'You said free Muslim homelands. Yes! The three lines in the toy asked for areas where most people were Muslims to become free, independent states.':(E.pred==='promise'?'You said a New Year’s promise list. Look at the toy again: the meeting asked for something much bigger, in just three lines.':'You said a new country that same day. Look at the toy again: the three lines only asked. No country was made that day.');}},
     {who:'gul',face:'think',say:'In March 1940 the Muslim League held a huge meeting right here. On 23 March a {{resolution}} was put forward: a decision a meeting agrees on and writes down.'},
-    {who:'gul',face:'happy',say:'It asked that areas where most people were Muslims, in the north-west and in the east, should become free, independent states. Those are the three lines in the toy.'},
+    {who:'gul',face:'happy',say:'It asked that areas where most people were Muslims, in the north-west and in the east, should become free, independent states: lands that rule themselves. Those are the three lines in the toy.'},
     {who:'zoya',face:'smug',say:'Detective check. Did the text say Pakistan? Look at the badge in the toy. It did not.'},
     {who:'gul',face:'think',say:'Soon after, newspapers called it the "Pakistan Resolution", using Rahmat Ali’s name from 1933. The name was spreading, but the text itself did not use it.'},
     {who:'narrator',say:'A plain name card lies on the bench: MUHAMMAD ALI JINNAH, LEADER OF THE MUSLIM LEAGUE, 1876-1948.'},
     {who:'gul',face:'happy',say:'The League’s leader was Muhammad Ali Jinnah. Many people call him the {{quaid-e-azam|Quaid-e-Azam}}, which means the Great Leader.'},
-    {who:'gul',face:'think',say:'He said that Muslims and Hindus were two nations, with different ways of life. Many Congress leaders disagreed and wanted one united India.'},
+    {who:'gul',face:'think',say:'He said that Muslims and Hindus were two nations: two peoples, each with its own way of life. Many Congress leaders, and some Muslim leaders too, disagreed. They wanted one united India.'},
     {who:'danyal',face:'cheer',say:'Was there a snack stall? A crowd that big must have been hungry.'},
     {who:'gul',face:'happy',say:'Pakistan remembers 23 March as Pakistan Day. Today a tall tower, the Minar-e-Pakistan, stands in this park. It was built from 1960 to 1968.'},
     {who:'zoya',face:'smug',say:'And 23 March is not Independence Day. That is a different day, in August 1947.'},
@@ -233,9 +233,9 @@ NEXT.episode({
     {type:'teach',c:'lahore-resolution',q:'Mithu squawks: "Pakistan was made that day in the park!" What do you tell him?',opts:[{t:'Yes, a new country began that day',m:'lahore-1947'},'No, it asked for states; no country yet',{t:'Yes, and the resolution said Pakistan many times',m:'lahore-wordused'}],a:1,why:'The resolution asked for independent states. No country was made that day, and its text did not use the word Pakistan.',hint:'Read the three lines in the toy again. Do they say a country was made?'},
     {c:'lahore-jinnah',q:'Who led the Muslim League at Lahore in 1940?',opts:['Muhammad Ali Jinnah',{t:'Allama Iqbal',m:'lahore-iqbal'},'Sir Syed Ahmed Khan, of Aligarh'],a:0,why:'Muhammad Ali Jinnah, the Quaid-e-Azam, led the League. Iqbal had died in 1938.',hint:'Iqbal had died in 1938.'},
     {c:'lahore-resolution',q:'Which areas did the resolution talk about?',opts:['The north-west and the east',{t:'Only the north-west, nothing in the east',m:'lahore-westonly'},'Only the city of Lahore and its park'],a:0,why:'The resolution talked about two areas: the north-west and the east, where most people were Muslims.',hint:'Look at the two green patches on the map in the toy.'},
-    {c:'lahore-resolution',uses:['resolution'],q:'What is a resolution, here?',opts:['A decision a meeting agrees',{t:'A promise made on New Year’s Day to be better',m:'lahore-newyear'},'How sharp and clear a TV picture is'],a:0,why:'A resolution is a decision that a meeting agrees on and writes down.',hint:'Think of the three lines on the board in the toy.'},
+    {c:'lahore-resolution',uses:['resolution'],q:'What is a resolution, here?',opts:['A decision a meeting agrees on',{t:'A promise made on New Year’s Day to be better',m:'lahore-newyear'},'How sharp and clear a TV picture is'],a:0,why:'A resolution is a decision that a meeting agrees on and writes down.',hint:'Think of the three lines on the board in the toy.'},
     {c:'lahore-resolution',q:'What is 23 March in Pakistan?',opts:['Pakistan Day',{t:'Independence Day',m:'lahore-augustday'},'New Year’s Day'],a:0,why:'Pakistan remembers 23 March as Pakistan Day. Independence Day is a different day, in August.',hint:'The meeting was in March. Independence is in a different month.'},
-    {type:'fill',c:'lahore-resolution',q:'The 1940 meeting was in Minto Park, ___.',bank:['Lahore',{t:'Karachi',m:'lahore-karachi'},'Dhaka'],a:'Lahore',why:'Minto Park is in Lahore. Today it is called Iqbal Park.',hint:'Bibi Gul said where we took the train.'},
+    {type:'fill',c:'lahore-resolution',q:'The 1940 meeting was in Minto Park, ___.',bank:['Lahore',{t:'Karachi',m:'lahore-karachi'},'Dhaka'],a:'Lahore',why:'Minto Park is in Lahore. Today it is called Iqbal Park.',hint:'Think of the city we went to by train.'},
     {c:'lahore-resolution',transfer:true,q:'Your football club votes on a plan and writes the decision down. What is that like?',opts:['A resolution',{t:'A New Year’s promise',m:'lahore-newyear'},'A shopping list'],a:0,why:'A decision that a meeting agrees on and writes down is a resolution.',hint:'Think of what the League wrote down at the big meeting.'}
   ],
   recall:[

@@ -27,12 +27,12 @@ NEXT.episode({
   id:'w2-name',title:'The Poet’s Dream and a Name',world:'w2',room:'2.5',age:'8+',
   scene:'library',guest:'barkat',concepts:['name-dream','name-pakistan'],words:['homeland'],
   hook:[
-    {who:'narrator',say:'Weeks later, winter fog pales the window of Master Barkat’s library, and everyone wears a shawl. SNAP! The trunk lid shuts on Danyal’s Question Book. Its torn corner is straight, with rust-brown dots. Zoya writes a note and says nothing.'},
-    {who:'barkat',face:'happy',holds:{barkat:'magnifier'},say:'Hmm, let me look closer. In the 1930 bundle there is a strip! It says: "the one with forty drawers, by the canal."'},
+    {who:'narrator',say:'Weeks later, winter fog fills the window of Master Barkat’s library, and everyone wears a shawl. SNAP! The trunk lid shuts on Danyal’s Question Book. Its torn corner is straight, with rust-brown dots. Zoya writes a note and says nothing.'},
+    {who:'barkat',face:'happy',holds:{barkat:'magnifier'},say:'Hmm, let me look closer. In the 1930 bundle there is a strip, with little blocks in its margin: P, A, K! It says: "the one with forty drawers, by the canal."'},
     {who:'zoya',face:'wow',say:'Forty drawers, by the canal... That is OUR map chest at Lantern House!'},
     {who:'barkat',face:'happy',holds:{barkat:'magnifier'},say:'Yes! Long before it was a museum, Lantern House was a small school. My grandfather Karim taught there, and the map chest was his.'},
     {who:'gul',face:'happy',holds:{gul:'lantern'},say:'And Mithu once hid a seal in that chest. The old chest keeps many secrets.'},
-    {who:'narrator',say:'Under the strip lies a copy of an old leaflet, a family keepsake. One word fills it in big letters: PAKSTAN. Two plain name cards lie beside it: ALLAMA MUHAMMAD IQBAL, POET, 1877-1938, and RAHMAT ALI, STUDENT.'},
+    {who:'narrator',say:'Under the strip lies a copy of an old leaflet, a small printed paper the family kept. One word fills it in big letters: PAKSTAN. Two plain name cards lie beside it: ALLAMA MUHAMMAD IQBAL, POET, 1877-1938, and RAHMAT ALI, STUDENT.'},
     {who:'danyal',face:'wow',say:'Someone spelled it wrong! Where is the I?'},
     {who:'mithu',face:'cheer',say:'Mithu knows! 1393!'},
     {who:'zoya',face:'think',say:'1933, Mithu. The digits swapped again. But who first made up that name, and from what?'}
@@ -198,7 +198,7 @@ NEXT.episode({
   reveal:[
     {who:'gul',face:'happy',say:function(E){return E.pred==='student'?'You said a student, Rahmat Ali. Yes! Look at the toy: five places each gave a letter, and together they made a name.':(E.pred==='iqbal'?'You said the poet Iqbal. Look at the toy again: his idea of 1930 had no name at all. The name came three years later, from someone else.':'You said somebody picked letters at random. Look at the toy again: every letter came from a place card, so the name was built from places.');}},
     {who:'gul',face:'think',say:'First the dream. In 1930, in the city of Allahabad, the poet and thinker Allama Muhammad Iqbal spoke at a big meeting. Allama means a very learned person.'},
-    {who:'gul',face:'happy',say:'He said that four provinces (the big regions of a land) in the north-west should be joined into one state. Most people there were Muslims.'},
+    {who:'gul',face:'happy',say:'He said that four provinces (the big regions of a land) in the north-west should be joined into one state, one land run together. Most people there were Muslims.'},
     {who:'gul',face:'think',say:'The four were Punjab, the North-West Frontier (today called Khyber Pakhtunkhwa), Sindh and Balochistan. That is the gold ring in the toy. Bengal, far to the east, was not in the idea.'},
     {who:'gul',face:'happy',say:'Iqbal called this a {{homeland}}: a land a people feel is their own home. He did not give it a name.'},
     {who:'zoya',face:'smug',say:'Detective note. Iqbal is famous for poems in Urdu and Persian, but this idea had no name. The name came from someone else, three years later.'},
@@ -223,11 +223,11 @@ NEXT.episode({
     {type:'fill',c:'name-pakistan',q:'Rahmat Ali made up the name in ___.',bank:['1933',{t:'1947',m:'name-1947'},'1857'],a:'1933',why:'Rahmat Ali made up the name in 1933. The country came much later, in 1947.',hint:'Zoya fixed Mithu’s muddled digits in the library.'},
     {c:'name-dream',q:'Which places did Iqbal’s 1930 idea join?',opts:['Four north-west provinces',{t:'The north-west provinces and Bengal',m:'name-bengal'},'Only the city of Lahore'],a:0,why:'Iqbal’s 1930 idea joined four north-west provinces: Punjab, the North-West Frontier, Sindh and Balochistan. Bengal was not in it.',hint:'Look at which cards the gold ring joined.'},
     {c:'name-dream',uses:['homeland'],q:'What is a homeland?',opts:['A land people feel is home',{t:'One single house with one door',m:'name-house'},'A hotel where guests stay a night'],a:0,why:'A homeland is a whole land that a people feel is their own home. It is not one house.',hint:'Put the two small words together: home and land.'},
-    {c:'name-pakistan',transfer:true,q:'A new cricket club takes one letter from each of five village names to make its own name. Who in our story did the same thing?',opts:['Rahmat Ali',{t:'Nobody, letters are always random',m:'name-random'},{t:'Iqbal',m:'name-iqbalnamed'}],a:0,why:'Rahmat Ali built the name from letters of five places, just like the cricket club.',hint:'Who joined letters from places to make a name?'}
+    {c:'name-pakistan',transfer:true,q:'A new cricket club takes letters from five village names to make its own name. Who in our story did the same thing?',opts:['Rahmat Ali',{t:'Nobody, letters are always random',m:'name-random'},{t:'Iqbal',m:'name-iqbalnamed'}],a:0,why:'Rahmat Ali built the name from letters of five places, just like the cricket club.',hint:'Who joined letters from places to make a name?'}
   ],
   recall:[
     {c:'league-founded',q:'Which came first: the Congress party or the Muslim League?',opts:['Congress, in 1885',{t:'The Muslim League, in 1906',m:'league-leaguefirst'},{t:'Neither, a party is only a celebration',m:'league-birthday'}],a:0,why:'Congress began in 1885 and the Muslim League in 1906, so Congress came first.',hint:'Think of the two badges on the station table. One was older.'},
-    {c:'league-bengal',q:'In 1905 the British split the province of Bengal. What happened in 1911?',opts:['It was joined again',{t:'It stayed split for ever',m:'league-forever'},'Nothing happened to it'],a:0,why:'In 1911 Bengal was joined together again, six years after the split.',hint:'Think of the split province at the station.'},
+    {c:'league-bengal',q:'In 1905 the British split the province of Bengal. What happened in 1911?',opts:['It was joined again',{t:'It stayed split for ever',m:'league-forever'},'It was split into even more parts'],a:0,why:'In 1911 Bengal was joined together again, six years after the split.',hint:'Think of the split province at the station.'},
     {c:'syed-education',q:'When did Sir Syed start what became the college at Aligarh?',opts:['In 1875',{t:'In 1857, the year of the rising',m:'syed-yearswap'},'In 1906, the year the League began'],a:0,why:'Sir Syed started the school at Aligarh in 1875. It became a college in 1877. The year 1857 has the digits swapped.',hint:'Think of the inkpot and the library. Watch the order of the digits.'}
   ],
   gadget:{id:'letter-blocks',name:'Letter Blocks',line:'P, A, K, S, TAN, and one little i. Mithu keeps hiding the i.'},

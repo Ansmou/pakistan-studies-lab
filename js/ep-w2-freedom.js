@@ -173,7 +173,7 @@ NEXT.episode({
     {who:'gul',face:'happy',say:'Step four. On 14 August 1947 Pakistan became a free country. That is {{independence}}: being free to rule yourselves.'},
     {who:'gul',face:'happy',say:'Muhammad Ali Jinnah became its first Governor-General in August 1947. That is the country’s top official in those first years.'},
     {who:'zoya',face:'think',say:'But India celebrates 15 August. Why are there two days?'},
-    {who:'gul',face:'happy',say:'The law named 15 August. Pakistan held its ceremonies on 14 August, and Pakistan celebrates 14 August. Each country keeps its own day.'},
+    {who:'gul',face:'happy',say:'The law named 15 August. Pakistan held its ceremonies, its special events, on 14 August, and Pakistan celebrates 14 August. Each country keeps its own day.'},
     {who:'gul',face:'think',say:'On 17 August the boundary was announced: the line that shows where one country ends and the other begins. People still discuss how it was drawn.'},
     {who:'gul',face:'think',say:'It was a very hard time too. Many families had to leave their homes, and some people were hurt. A later world will tell this part, with care.'},
     {who:'narrator',say:'The room is quiet for a moment. Then Danyal lifts the trunk lid to put the 1947 bundle away. SQUEAK! A last torn strip is caught in the hinge, the joint that lets the lid swing. It has a little calendar page and a 14 in its margin.'},

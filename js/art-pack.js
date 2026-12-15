@@ -32,9 +32,21 @@ ART.cast.sherbaz={fn:ART.person({skin:'#c99a73',hair:'cap',capCol:'#7a6a5a',hair
     extra:'<path d="M36 102 L52 100 L54 152 L30 152Z M84 102 L68 100 L66 152 L90 152Z" fill="#6b7a4a"/><rect x="36" y="124" width="14" height="12" rx="2" fill="#5a6a3a" stroke="#4a5a2e" stroke-width="1.6"/><rect x="70" y="124" width="14" height="12" rx="2" fill="#5a6a3a" stroke="#4a5a2e" stroke-width="1.6"/><path d="M38 100 L84 152" stroke="#6b4a2a" stroke-width="4" stroke-linecap="round"/>'});
   var digZ=ART.person({skin:'#b97a4f',hair:'hijab',scarf:'#f2b134',top:'#2a9d8f',topDark:'#1f7a6f',bottom:'#f6f1e7',shoes:'#5a3b2a',
     extra:'<path d="M32 108 Q60 122 88 106 L92 120 Q62 138 30 122Z" fill="#f2b134"/>'});
+  /* World 2 (letters and old paper): Danyal's orange kurta under a dark-green waistcoat, Question Book satchel across the chest;
+     Zoya's teal kameez under a maroon waistcoat, yellow dupatta at the neck, a soft grey shawl over the shoulders. */
+  var satchel='<path d="M38 100 L84 152" stroke="#6b4a2a" stroke-width="4.5" stroke-linecap="round"/><rect x="72" y="132" width="22" height="20" rx="4" fill="#8a5a34" stroke="#6b4426" stroke-width="2"/><path d="M72 138 H94" stroke="#6b4426" stroke-width="2"/><circle cx="83" cy="145" r="2.2" fill="#e8c27a"/>';
+  var letD=ART.person({skin:'#c68a5a',hair:'short',hairCol:'#1d1a18',top:'#f08a24',topDark:'#c86d14',bottom:'#2b3a67',shoes:'#d03a2f',
+    extra:'<path d="M36 102 L52 100 L54 152 L30 152Z M84 102 L68 100 L66 152 L90 152Z" fill="#2f5d43" stroke="#234a34" stroke-width="1.4"/><g fill="#e8c27a"><circle cx="45" cy="118" r="1.8"/><circle cx="44" cy="132" r="1.8"/></g>'+satchel});
+  var letZ=ART.person({skin:'#b97a4f',hair:'short',hairCol:'#221a16',top:'#2a9d8f',topDark:'#1f7a6f',bottom:'#f6f1e7',shoes:'#5a3b2a',
+    extra:'<path d="M26 100 Q60 90 94 100 L100 136 Q60 126 20 136Z" fill="#b9bcc4" stroke="#9a9da6" stroke-width="1.6"/><path d="M30 106 Q60 116 90 106" fill="none" stroke="#a3a6ae" stroke-width="1.4"/>'
+    +'<path d="M36 104 L52 102 L54 152 L32 152Z M84 104 L68 102 L66 152 L88 152Z" fill="#7a2c3c" stroke="#5e1f2d" stroke-width="1.4"/>'
+    +'<path d="M34 98 Q60 112 88 96 L94 108 Q62 126 30 112Z" fill="#f2b134"/><path d="M30 112 Q36 130 32 150 L42 148 Q42 128 40 112Z" fill="#f2b134"/>'
+    +'<path d="M86 56 Q100 76 94 98 Q92 112 90 124" fill="none" stroke="#221a16" stroke-width="9" stroke-linecap="round"/>'
+    +'<path d="M92 76 l-6 3 M95 88 l-6 3 M94 100 l-6 3 M91 112 l-6 3" stroke="#3a2c24" stroke-width="2.2" stroke-linecap="round"/><circle cx="90" cy="127" r="4.4" fill="#d9533c"/>'});
   var w1=function(){return ART.ctx&&ART.ctx.world==='w1';};
-  ART.cast.danyal={fn:function(f,h){return (w1()?digD:baseD)(f,h);}};
-  ART.cast.zoya={fn:function(f,h){return (w1()?digZ:baseZ)(f,h);}};
+  var w2=function(){return ART.ctx&&ART.ctx.world==='w2';};
+  ART.cast.danyal={fn:function(f,h){return (w1()?digD:w2()?letD:baseD)(f,h);}};
+  ART.cast.zoya={fn:function(f,h){return (w1()?digZ:w2()?letZ:baseZ)(f,h);}};
 })();
 
 /* ---------- Mithu the rose-ringed parakeet (100 x 100, small): faces happy cheer wow think smug worry ---------- */

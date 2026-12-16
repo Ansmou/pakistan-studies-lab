@@ -43,10 +43,23 @@ ART.cast.sherbaz={fn:ART.person({skin:'#c99a73',hair:'cap',capCol:'#7a6a5a',hair
     +'<path d="M34 98 Q60 112 88 96 L94 108 Q62 126 30 112Z" fill="#f2b134"/><path d="M30 112 Q36 130 32 150 L42 148 Q42 128 40 112Z" fill="#f2b134"/>'
     +'<path d="M86 56 Q100 76 94 98 Q92 112 90 124" fill="none" stroke="#221a16" stroke-width="9" stroke-linecap="round"/>'
     +'<path d="M92 76 l-6 3 M95 88 l-6 3 M94 100 l-6 3 M91 112 l-6 3" stroke="#3a2c24" stroke-width="2.2" stroke-linecap="round"/><circle cx="90" cy="127" r="4.4" fill="#d9533c"/>'});
+  /* World 3 (mountains and cold air): puffy quilted down jackets and knitted caps with a pompom.
+     Danyal: royal-blue jacket, orange collar showing, red-and-white cap, satchel strap. Zoya: maroon jacket, yellow dupatta, cream cap, plait. */
+  var quilt=function(col){return '<path d="M30 118 Q60 124 90 118 M28 130 Q60 136 92 130 M27 142 Q60 148 93 142" fill="none" stroke="'+col+'" stroke-width="2.2" stroke-linecap="round"/>';};
+  var puffy=function(fill,edge){return '<path d="M24 108 Q60 94 96 108 L100 146 Q60 156 20 146Z" fill="'+fill+'" stroke="'+edge+'" stroke-width="1.6"/>'+quilt(edge);};
+  var beanie=function(crown,band,pom){return '<path d="M35 32 Q35 8 60 8 Q85 8 85 32Z" fill="'+crown+'"/><rect x="32" y="24" width="56" height="10" rx="5" fill="'+band+'"/><circle cx="60" cy="7" r="6" fill="'+pom+'"/>';};
+  var coldD=ART.person({skin:'#c68a5a',hair:'short',hairCol:'#1d1a18',top:'#f08a24',topDark:'#c86d14',bottom:'#2b3a67',shoes:'#6b4426',
+    extra:puffy('#2f5fc4','#234a9a')+'<path d="M48 99 Q60 114 72 99 L73 105 Q60 118 47 105Z" fill="#f08a24" stroke="#c86d14" stroke-width="1.2"/>'+satchel+beanie('#d03a2f','#f4efe6','#f4efe6')});
+  var coldZ=ART.person({skin:'#b97a4f',hair:'short',hairCol:'#221a16',top:'#2a9d8f',topDark:'#1f7a6f',bottom:'#f6f1e7',shoes:'#6b4426',
+    extra:puffy('#7a2c3c','#5e1f2d')+'<path d="M34 98 Q60 112 88 96 L94 108 Q62 126 30 112Z" fill="#f2b134"/><path d="M30 112 Q36 130 32 150 L42 148 Q42 128 40 112Z" fill="#f2b134"/>'
+    +'<path d="M86 56 Q100 76 94 98 Q92 112 90 124" fill="none" stroke="#221a16" stroke-width="9" stroke-linecap="round"/>'
+    +'<path d="M92 76 l-6 3 M95 88 l-6 3 M94 100 l-6 3 M91 112 l-6 3" stroke="#3a2c24" stroke-width="2.2" stroke-linecap="round"/><circle cx="90" cy="127" r="4.4" fill="#d9533c"/>'
+    +beanie('#efe3c8','#d8c8a0','#efe3c8')});
   var w1=function(){return ART.ctx&&ART.ctx.world==='w1';};
   var w2=function(){return ART.ctx&&ART.ctx.world==='w2';};
-  ART.cast.danyal={fn:function(f,h){return (w1()?digD:w2()?letD:baseD)(f,h);}};
-  ART.cast.zoya={fn:function(f,h){return (w1()?digZ:w2()?letZ:baseZ)(f,h);}};
+  var w3=function(){return ART.ctx&&ART.ctx.world==='w3';};
+  ART.cast.danyal={fn:function(f,h){return (w1()?digD:w2()?letD:w3()?coldD:baseD)(f,h);}};
+  ART.cast.zoya={fn:function(f,h){return (w1()?digZ:w2()?letZ:w3()?coldZ:baseZ)(f,h);}};
 })();
 
 /* ---------- Mithu the rose-ringed parakeet (100 x 100, small): faces happy cheer wow think smug worry ---------- */

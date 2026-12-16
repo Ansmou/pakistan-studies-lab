@@ -2,7 +2,7 @@
    Canvas toy "Thermometer": a side-on HEIGHT picture (labelled "not a map"), a climber, a big thermometer. Pretend start: 30 C at 0 m. Toy temperatures: 30 / 23.5 / 17 / 10.5 / 4 C at 0 / 1,000 / 2,000 / 3,000 / 4,000 m.
    Sums: 30 - 17 = 13 (worked), 30 - 4 = 26 (fade), 17 - 4 = 13 (Brain-buster). Case clue 4: Sherbaz on the radio asks "Did my post... I mean, did ANY post arrive?". Card 4 is pinned at the top, on the highland card. */
 (function(){
-PL.word({id:'climate',w:'climate',say:'KLY-mut',room:'3.4',mean:'The usual weather of a place over many years.',ex:'The climate of the Thar desert is hot and dry, even if one day brings a little rain.',root:'From Greek klima, a slope. People once thought the weather changed as the ground sloped away from the sun.',ur:'آب و ہوا',formal:'Climate is the average pattern of weather in a place over a long time, usually thirty years or more.'});
+PL.word({id:'climate',w:'climate',say:'KLY-mut',room:'3.4',mean:'The usual weather of a place over many years.',ex:'The climate of the Thar desert is hot and dry, even if one day brings a little rain.',root:'From Greek klima, a slope or lean. Long ago it meant how far a place lies toward the north, which changes how warm it is.',ur:'آب و ہوا',formal:'Climate is the average pattern of weather in a place over a long time, usually thirty years or more.'});
 
 NEXT.concept({id:'clim-height',name:'Higher means colder',world:'w3',room:'3.4',
   sum:'The higher you go, the colder the air. A rounded rule is about 6.5 °C colder for every 1,000 m you climb, though real days vary. Thin air holds less warmth, so mountain tops are cold even though they are a little nearer the sun.',
@@ -144,7 +144,7 @@ NEXT.episode({
     {who:'zoya',face:'smug',say:'Pakistan has four main kinds of climate. Press Show climates in the toy. At the top is the highland: the cold northern mountains.'},
     {who:'gul',face:'happy',say:'Arid means very dry. Deserts and Balochistan (also spelt Baluchistan) are arid. Semi-arid lowland is the hot plains, with some rain.'},
     {who:'zoya',face:'think',say:'And humid coastal is by the sea, where the air is damp and milder, as in Karachi. Humid means damp.'},
-    {who:'gul',face:'happy',say:'Three things change a place’s temperature: its height, its distance from the sea, and how far north it is.'},
+    {who:'gul',face:'happy',say:'Three big things change a place’s temperature: its height, its distance from the sea, and how far north it is.'},
     {who:'danyal',face:'cheer',say:'So my melted lolly and Sherbaz’s three jackets are both correct. Nobody tell my lolly.'},
     {who:'gul',face:'cheer',say:'So: the higher up you go, the colder it gets, so the mountains are cold while the plains are hot.'}
   ],
@@ -167,7 +167,7 @@ NEXT.episode({
     {type:'fill',c:'clim-zones',uses:['climate'],q:'The usual weather of a place over many years is its ___.',bank:['climate',{t:'weather today',m:'clim-weather'},'altitude'],a:'climate',why:'Climate is the usual weather of a place over many years. Weather is only today’s sky.',hint:'One of these words means today only. The other means many years.'},
     {c:'clim-zones',q:'Does all of Pakistan have the same climate?',opts:['No, it has four main kinds',{t:'Yes, one climate for the whole country',m:'clim-onezone'},'Only in summer'],a:0,why:'Pakistan has highland, arid, semi-arid lowland and humid coastal climates.',hint:'Press Show climates in the toy and count the cards.'},
     {c:'clim-zones',q:'Why is Karachi often milder than the Thar desert?',opts:['Sea breezes cool it',{t:'Places by the sea are the hottest',m:'clim-seahot'},'It is high up'],a:0,why:'Breezes from the sea cool Karachi, so it is often milder than a desert far from the sea.',hint:'Think of Karachi’s damp coastal climate.'},
-    {type:'num',c:'clim-height',hard:true,q:'In the toy, from 2,000 m (17 °C) up to 4,000 m (4 °C), how many degrees colder?',a:13,unit:'°C',min:0,max:40,step:1,wrong:{21:'clim-add'},why:'17 − 4 = 13. It is 13 °C colder at 4,000 m than at 2,000 m.',hint:'Difference: take the smaller number away from the bigger one.'},
+    {type:'num',c:'clim-height',hard:true,q:'In the toy, from 2,000 m (17 °C) up to 4,000 m (4 °C), how many degrees colder?',a:13,unit:'°C',min:0,max:40,step:1,wrong:{21:'clim-add',4:'clim-readonly'},why:'17 − 4 = 13. It is 13 °C colder at 4,000 m than at 2,000 m.',hint:'Difference: take the smaller number away from the bigger one.'},
     {c:'clim-height',transfer:true,q:'On a sunny day you ride a cable car up a high hill. What should you pack?',opts:['A warm jumper',{t:'Nothing: it gets hotter near the sun',m:'clim-closersun'},'Swimming goggles'],a:0,why:'Higher up it is colder, even on a sunny day, so a warm jumper is a good idea.',hint:'Read the thermometer at each height.'}
   ],
   recall:[

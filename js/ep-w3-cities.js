@@ -178,7 +178,7 @@ NEXT.episode({
     {who:'zoya',face:'smug',say:'I was half right. Karachi was the FIRST capital, in 1947.'},
     {who:'gul',face:'happy',say:'Yes, Zoya. Karachi, the port city, was the first capital. Later the country built Islamabad as its new one.'},
     {who:'gul',face:'think',say:'Look at the glowing ribbons. Karachi and Lahore are megacities: cities with more than 10 million people each.'},
-    {who:'danyal',face:'wow',say:'Ten million! That is a lot of people queuing at a lot of bakeries.'},
+    {who:'danyal',face:'wow',say:'More than ten million! That is a lot of people queuing at a lot of bakeries.'},
     {who:'gul',face:'happy',say:'A city where a government works is a {{capital-city|capital city}}. It is not the big letters on Mithu’s list, but a city.'},
     {who:'mithu',face:'cheer',say:'Mithu knows! Capital letters for writing. Capital cities for governing!'},
     {who:'gul',face:'smug',say:'Pakistan has four provinces, each with a capital city, and Islamabad is the capital of the whole country.'}

@@ -1,11 +1,11 @@
 /* World 3 "Peaks, Rivers and People", chapter 6 (room 3.6): Many Tongues, One Song. People in Pakistan speak many languages (no count: books differ);
    Urdu is the national language that links people from every province; English is also used; a dialect is a local way of speaking a language.
    Case clue 6: faint pencil "...baz" at the bottom of card 6 (Master Barkat off the list). Card 6 is only "Khush amdeed" (Urdu, welcome).
-   Sort toy "Word Wheel": 8 languages into Punjab / Sindh / North-west and west / All over Pakistan.
-   Numbers the toy produces: 2 in Punjab (Punjabi, Saraiki), 1 in Sindh (Sindhi), 4 in north-west and west (Pashto, Hindko, Balochi, Brahui), 1 for all (Urdu). The sort kit allows 4 bins at most. */
+   Sort toy "Word Wheel": 8 languages into Punjab / Sindh / KP and Balochistan / All over Pakistan.
+   Numbers the toy produces: 2 in Punjab (Punjabi, Saraiki), 1 in Sindh (Sindhi), 4 in KP and Balochistan (Pashto, Hindko, Balochi, Brahui), 1 for all (Urdu). The sort kit allows 4 bins at most, so KP and Balochistan share one box (said on screen). */
 (function(){
 PL.word({id:'national-language',w:'national language',say:'NASH-un-ul LANG-gwij',room:'3.6',mean:'A language a country picks to link all its people. In Pakistan it is Urdu.',ex:'Urdu is the national language, so a family from Peshawar and a family from Karachi can talk to each other in it.',root:'National comes from the Latin word natio, which means a people born in one land. Language comes from the Latin word lingua, which means tongue.',ur:'قومی زبان',formal:'A national language is a language that a country uses to unite its people across regions. Pakistan’s national language is Urdu, and English is also an official language.'});
-PL.word({id:'dialect',w:'dialect',say:'DY-uh-lekt',room:'3.6',mean:'A local way of speaking a language, with its own words and sounds.',ex:'Two cousins in the same language may say a few words differently. Each way is a dialect.',root:'From the Greek word dialektos, which means a way of speaking.',ur:'لہجہ',formal:'A dialect is a form of a language spoken in one area or by one group, with its own words, sounds or grammar. It is a proper way of speaking, not a mistake.'});
+PL.word({id:'dialect',w:'dialect',say:'DY-uh-lekt',room:'3.6',mean:'A local way of speaking a language, with its own words and sounds.',ex:'Two cousins in the same language may say a few words differently. Each way is a dialect.',root:'From the Greek word dialektos, which means a way of speaking.',ur:'بولی',formal:'A dialect is a form of a language spoken in one area or by one group, with its own words, sounds or grammar. It is a proper way of speaking, not a mistake.'});
 
 NEXT.concept({id:'lang-many',name:'Many languages and dialects',world:'w3',room:'3.6',
   sum:'People in Pakistan speak many languages and dialects, such as Punjabi, Saraiki, Sindhi, Pashto, Hindko, Balochi and Brahui, and in the far north Shina, Balti, Burushaski and Wakhi. Books count them in different ways, so there is no one number. Each language keeps its own songs, poems and stories.',
@@ -40,32 +40,33 @@ NEXT.episode({
     {k:'urdu',label:'Yes, every family speaks only Urdu',icon:'<svg viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#fff6dc"/><rect x="14" y="30" width="72" height="40" rx="10" fill="#2f9e6b"/><circle cx="30" cy="50" r="5" fill="#fff"/><circle cx="50" cy="50" r="5" fill="#fff"/><circle cx="70" cy="50" r="5" fill="#fff"/></svg>',m:'lang-oneonly'},
     {k:'english',label:'Yes, they all speak English',icon:'<svg viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#fff6dc"/><rect x="14" y="30" width="72" height="40" rx="10" fill="#4a90d9"/><circle cx="30" cy="50" r="5" fill="#fff"/><circle cx="50" cy="50" r="5" fill="#fff"/><circle cx="70" cy="50" r="5" fill="#fff"/></svg>'}]},
   toyTip:'Tap a language, then tap the place where it is mostly spoken. A wrong box gives you a clue.',
-  toy:{type:'sort',prompt:'Where is each language mostly spoken? Many are spoken in more than one place.',
-    bins:[{id:'punjab',label:'Punjab'},{id:'sindh',label:'Sindh'},{id:'west',label:'North-west and west'},{id:'all',label:'All over Pakistan'}],
+  toy:{type:'sort',prompt:'Where is each language mostly spoken? Many are spoken in more than one place. KP is short for Khyber Pakhtunkhwa. Only four boxes fit, so KP and Balochistan share one.',
+    bins:[{id:'punjab',label:'Punjab'},{id:'sindh',label:'Sindh'},{id:'west',label:'KP and Balochistan'},{id:'all',label:'All over Pakistan'}],
     items:[
       {t:'Punjabi',bin:'punjab',hint:'Punjabi is mostly spoken in Punjab.'},
       {t:'Saraiki',bin:'punjab',hint:'Mostly in south Punjab, and in nearby areas too.'},
       {t:'Sindhi',bin:'sindh',hint:'Sindhi is named after the province of Sindh, where it is mostly spoken.'},
-      {t:'Pashto',bin:'west',hint:'Mostly in Khyber Pakhtunkhwa, in the north-west, and also in parts of Balochistan.'},
-      {t:'Hindko',bin:'west',hint:'Hindko is mostly spoken in parts of Khyber Pakhtunkhwa, in the north-west.'},
-      {t:'Balochi',bin:'west',hint:'Balochi is named after Balochistan, in the west, where it is mostly spoken.',m:'lang-swap'},
-      {t:'Brahui',bin:'west',hint:'Brahui is mostly spoken in Balochistan, in the west.'},
+      {t:'Pashto',bin:'west',hint:'Mostly in Khyber Pakhtunkhwa (KP), and also in parts of Balochistan.'},
+      {t:'Hindko',bin:'west',hint:'Hindko is mostly spoken in parts of Khyber Pakhtunkhwa (KP).'},
+      {t:'Balochi',bin:'west',hint:'Balochi shares its name with Balochistan, where it is mostly spoken.',m:'lang-swap'},
+      {t:'Brahui',bin:'west',hint:'Brahui is mostly spoken in Balochistan.'},
       {t:'Urdu',bin:'all',hint:'Urdu is the national language. People understand it in every province.',m:'lang-urdufirst'}],
     need:8},
   reveal:[
     {who:'barkat',face:'happy',say:function(E){return E.pred==='many'?'You said many different ones. Yes! The toy needed bins for different places, and still Urdu did not fit in just one place.':(E.pred==='urdu'?'You said every family speaks only Urdu. Look at the toy again: Punjabi, Sindhi, Pashto and Balochi each have a home place of their own.':'You said they all speak English. English is used in offices and colleges, but the toy shows families speaking Punjabi, Sindhi, Pashto, Balochi and more at home.');}},
     {who:'barkat',face:'think',say:'People in Pakistan speak many languages. Books count them in different ways, so we will not give a number.'},
     {who:'barkat',face:'happy',say:'Home languages include Punjabi, Saraiki, Sindhi, Pashto, Hindko, Balochi and Brahui. In the far north people also speak Shina, Balti, Burushaski and Wakhi.'},
+    {who:'gul',face:'think',say:'The toy had room for only four boxes, so KP and Balochistan shared one. Each of the two has its own languages, songs and stories.'},
     {who:'gul',face:'happy',holds:{gul:'lantern'},say:'Each language keeps its own songs, poems and stories. Long ago, {{sufi|Sufi}} poets sang in the languages that ordinary people spoke.'},
     {who:'mithu',face:'cheer',say:'Mithu will teach Parakeet to everybody!'},
     {who:'barkat',face:'smug',say:'Then it needs a song, Mithu. Every language keeps one. You may write it on the wheel.'},
     {who:'barkat',face:'think',say:'Now look at Urdu in its own bin. Urdu is the {{national-language|national language}}: the language a country picks to link all its people.'},
     {who:'barkat',face:'happy',say:'Many people in every province understand Urdu, so it links them. English is also used, in offices and colleges.'},
     {who:'narrator',say:'Master Barkat pins card six in the MIDDLE of his big painted map. Ribbons run from it to every part. "Khush amdeed" is Urdu, and people understand it all over Pakistan.'},
-    {who:'zoya',face:'think',say:'One more word in the toy bothers me. What is a dialect?'},
+    {who:'zoya',face:'think',say:'One more word bothers me. What is a dialect?'},
     {who:'barkat',face:'happy',say:'A {{dialect}} is a local way of speaking a language, with its own words and sounds. It is a proper way of talking, not a mistake.'},
     {who:'gul',face:'think',say:'People sometimes disagree about whether a way of speaking is a language or a dialect. We will pick neither.'},
-    {who:'barkat',face:'think',say:'The government and local groups help all of these languages with books, radio, TV and schools.'},
+    {who:'barkat',face:'think',say:'The government and local groups help many of these languages with books, radio, TV and schools.'},
     {who:'danyal',face:'cheer',say:'So my cousin who says "roti" a little differently is not wrong? Good. I was about to argue about lunch.'},
     {who:'gul',face:'smug',say:'People in Pakistan speak many languages, and Urdu helps everyone talk to each other.'}
   ],

@@ -205,7 +205,7 @@ NEXT.episode({
     {who:'danyal',face:'wow',say:'So the beach card is the sea at the bottom of Pakistan! Do the ships bring snacks?'},
     {who:'gul',face:'smug',say:'Ships carry goods in and out of the ports, to and from countries far away. Fishing boats work there too.'},
     {who:'zoya',face:'think',say:'And the neighbours? A neighbour country is one next door. China is north-east, India east, Afghanistan north-west and west, and Iran south-west.'},
-    {who:'gul',face:'happy',say:'Roads lead north to China and west to Afghanistan. All of this lies in the continent of Asia, in the part called South Asia.'},
+    {who:'gul',face:'happy',say:'Roads lead north to China and west to Afghanistan. All of this lies in Asia, a continent: a huge piece of land with many countries. Pakistan is in the part called South Asia.'},
     {who:'mithu',face:'cheer',say:'Mithu knows! N is for Nuts!'},
     {who:'gul',face:'happy',say:'N is for north, Mithu. The star-shaped picture in the corner is a {{compass}} rose. It shows the directions: north at the top, east on the right.'},
     {who:'gul',face:'smug',say:'So Pakistan has China, India, Afghanistan and Iran next to it, and the Arabian Sea to the south.'}

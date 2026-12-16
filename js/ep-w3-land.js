@@ -25,7 +25,7 @@ NEXT.episode({
   id:'w3-land',title:'Mountains, Plateaux and Deserts',world:'w3',room:'3.2',age:'8+',
   scene:'peaks',guest:'sherbaz',concepts:['relief-north','relief-shapes'],words:['plateau'],
   hook:[
-    {who:'narrator',say:'A crisp morning in Hunza, a valley in the far north. Snow shines on the peaks, and above them a glacier, a slow river of ice, glitters. Below, apricot trees are in blossom.'},
+    {who:'narrator',say:'A crisp morning in Hunza, a valley in the far north. Snow shines on the peaks, and between them a glacier, a slow river of ice, glitters. Below, apricot trees are in blossom.'},
     {who:'sherbaz',face:'happy',holds:{sherbaz:'binoculars'},say:'Khush amdeed, which means welcome! Gul, a lantern in the sunshine? Never change. Dried apricots for everyone: Danyal, Zoya, Gul and Mithu too.'},
     {who:'danyal',face:'worry',say:'My World 3 page in the Question Book is already full! Why is snow white? Can yaks swim? Where do I write now?'},
     {who:'zoya',face:'think',holds:{zoya:'riddle'},say:'Card two shows a giant snowy pyramid peak. Sherbaz, is it near here?'},

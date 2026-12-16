@@ -216,6 +216,6 @@ NEXT.episode({
     {who:'zoya',face:'smug',say:'Riddle: I have mountains but no stone, and rivers with no water of their own. What am I?'},
     {who:'mithu',face:'cheer',say:'Mithu will keep it safe!'},
     {who:'gul',face:'happy',holds:{gul:'lantern'},say:'No, Mithu. But you may come along.'}
-  ],teaser:'Coming next: Where in the World?'}
+  ],to:'w3-where',teaser:'Coming next: Where in the World?'}
 });
 })();

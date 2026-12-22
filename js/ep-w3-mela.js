@@ -99,6 +99,6 @@ NEXT.episode({
     {who:'danyal',face:'cheer',say:'Seven places, seven cards, one fair. Best case ever. Can we eat now?'},
     {who:'gul',face:'happy',holds:{gul:'lantern'},say:'New label for the map table: SEVEN POSTCARDS. WASHED BY RAIN. FOUND BY DETECTIVES.'},
     {who:'mithu',face:'cheer',say:'And one parakeet!'}
-  ],teaser:'More worlds are coming. Visit your museum shelf!'}
+  ],to:'w4-reformers',teaser:'Coming next: Three Teachers'}
 });
 })();

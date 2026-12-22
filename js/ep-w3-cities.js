@@ -7,7 +7,7 @@
 PL.word({id:'capital-city',w:'capital city',say:'KAP-ih-tul SIT-ee',room:'3.5',mean:'The city where the government of a country, or of a province, works.',ex:'Lahore is the capital city of Punjab, and Islamabad is the capital city of the whole country.',root:'From the Latin word caput, which means head. A capital city is the head city.',ur:'دارالحکومت',formal:'A capital city is the city where the government of a country or a province has its main offices.'});
 
 NEXT.concept({id:'admin-provinces',name:'Four provinces, four capitals',world:'w3',room:'3.5',
-  sum:'Pakistan has four provinces: big parts of the country, each with its own government. Each has a capital city where that government works: Punjab (Lahore), Sindh (Karachi), Khyber Pakhtunkhwa (Peshawar) and Balochistan (Quetta, also spelt Baluchistan). A province is a part of one country, not a country of its own.',
+  sum:'Pakistan has four provinces: big parts of the country, each with its own government. Each has a capital city where that government works: Punjab (Lahore), Sindh (Karachi), Khyber Pakhtunkhwa (Peshawar) and Balochistan (Quetta, also spelt Baluchistan). A province is a part of one country, not a country of its own. Besides the provinces there are the Islamabad Capital Territory and the regions of Gilgit-Baltistan and Azad Jammu and Kashmir.',
   dinner:'Name the four provinces and the capital city of each. Is a province a country?',
   home:'Write the four province names on four cards and the four capital cities on four more. Mix them up and match them, then time yourself.'});
 NEXT.concept({id:'admin-islamabad',name:'Islamabad, and the megacities',world:'w3',room:'3.5',
@@ -171,7 +171,7 @@ NEXT.episode({
   },
   reveal:[
     {who:'gul',face:'happy',say:function(E){return E.pred==='isb'?'You said Islamabad. Yes! Flip the cards in the toy: it is the capital of the whole country.':(E.pred==='khi'?'You said Karachi. There is a story in that. Look at the cards: Karachi is a capital, but today the capital of the whole country is Islamabad.':'You said Lahore. Lahore is a capital, but of one province. Look at the cards: the capital of the whole country is Islamabad.');}},
-    {who:'gul',face:'think',say:'Pakistan is made of four provinces: big parts of the country, each with its own government. Each province has a capital, the city where its government works.'},
+    {who:'gul',face:'think',say:'Pakistan has four provinces: big parts of the country, each with its own government and a capital city where it works. There is also the Islamabad Capital Territory, and the regions of Gilgit-Baltistan and Azad Jammu and Kashmir.'},
     {who:'gul',face:'happy',say:'Punjab has Lahore, Sindh has Karachi, Khyber Pakhtunkhwa has Peshawar, and Balochistan (also spelt Baluchistan) has Quetta.'},
     {who:'narrator',say:'In the toy, the Islamabad card lights up and postcard five lands on it: a white city below green hills, with wide straight roads.'},
     {who:'gul',face:'think',say:'Islamabad is the capital of the whole country. It is a new, planned city, built from 1961 below the Margalla Hills. A planned city is drawn on paper before it is built.'},

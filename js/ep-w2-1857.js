@@ -1,6 +1,6 @@
 /* World 2 "Letters on the Long Road", chapter 2 (room 2.2): The Summer of 1857. In 1857 many soldiers and others rose up against the Company's rule; from 1858 the British Crown ruled India through a Viceroy.
-   Canvas toy: the Before-After Viewer, five panels that flip from 1857 to 1858 (Who rules, Top official, The army, The emperor, The law). Years strip shows only 1600 and 1858.
-   Sum in worked/fade: 1858 - 1600 = 258; 1858 - 1757 = 101; 1858 - 1843 = 15. Case: strip 2 in the 1857 bundle (a crown); hinge clue: rust-brown dots on the torn edge. */
+   Canvas toy: the Before-After Viewer, five panels that flip from 1857 to 1858 (Who rules, Top official, The army, The emperor, The law). Years strip shows 1600, 1757 and 1858.
+   Sum in worked/fade: 1858 - 1757 = 101; 1858 - 1843 = 15; 1858 - 1849 = 9. Case: strip 2 in the 1857 bundle (a crown); hinge clue: rust-brown dots on the torn edge. */
 (function(){
 PL.word({id:'war-of-independence',w:'War of Independence',say:'WOR ov in-dih-PEN-dens',room:'2.2',mean:'One of the names for 1857, when many soldiers and other people rose up against the Company’s rule. Many people in Pakistan and India use this name.',ex:'Many books in Pakistan call the rising of 1857 the War of Independence.',root:'Independence comes from Latin words meaning not hanging from someone else: being free of another’s rule.',ur:'جنگِ آزادی',formal:'The name used in the Pakistan Studies syllabus and many Pakistani and Indian books for the 1857 rising; British books of the time said the Mutiny, and many historians say the Rebellion or Uprising of 1857.'});
 PL.word({id:'viceroy',w:'Viceroy',say:'VYS-roy',room:'2.2',mean:'An official who ruled India for the British queen or king after 1858.',ex:'From 1858 a Viceroy ruled India for the Queen.',root:'From French: vice means in place of, and roi means king. A viceroy rules in place of the king or queen.',ur:'وائسرائے',formal:'The Viceroy was the British Crown’s representative and the top official in India from 1858 until 1947.'});
@@ -18,7 +18,7 @@ NEXT.misc({id:'war57-onename',c:'war57-causes',kid:'Different people call 1857 b
 NEXT.misc({id:'war57-onereason',c:'war57-causes',kid:'People had many reasons together: lands taken, high taxes, and worries about customs and faiths. Historians weigh them differently.',parent:'Children like one clear cause. Most big events have several.',talk:'Ask: can you name two different reasons people might have had?'});
 NEXT.misc({id:'war57-companystill',c:'war57-crown',kid:'After 1858 the Company did not rule any more. The British government, the Crown, ruled India itself.',parent:'A child may think nothing changed after the rising.',talk:'Ask: look at the Who rules panel before and after. What changed?'});
 NEXT.misc({id:'war57-mughalwon',c:'war57-crown',kid:'The Mughal emperor did not get his empire back. He was sent away to Rangoon in 1858, and the Mughal Empire was over.',parent:'A child may think the rising was won by the people it was about.',talk:'Ask: what happened to the emperor panel in the viewer?'});
-NEXT.misc({id:'war57-crownyear',c:'war57-crown',kid:'The Crown took over in 1858, not 1857. 1857 was the year of the rising. So the Company had 258 years, not 257.',parent:'A child may mix up the year of the rising with the year Crown rule began.',talk:'Ask: which year did the rising begin, and which year did the Company lose its power?'});
+NEXT.misc({id:'war57-crownyear',c:'war57-crown',kid:'The Crown took over in 1858, not 1857. 1857 was the year of the rising. So from 1757 to the end of Company rule is 101 years, not 100.',parent:'A child may mix up the year of the rising with the year Crown rule began.',talk:'Ask: which year did the rising begin, and which year did the Company lose its power?'});
 NEXT.misc({id:'war57-hat',c:'war57-crown',kid:'Here, the Crown means the British queen and her government, not a gold hat.',parent:'Crown has an everyday meaning, a king’s hat, and a second meaning, the rule of a king or queen.',talk:'Ask: can a word mean a thing and also an idea? Can you think of another one?'});
 NEXT.misc({id:'war57-viceroyking',c:'war57-crown',kid:'The Viceroy was a British official who ruled India for the Queen. He was not a Mughal emperor or an Indian king.',parent:'A child may take any grand title for a king.',talk:'Ask: vice means in place of. Who was the Viceroy in place of?'});
 
@@ -166,11 +166,13 @@ NEXT.episode({
       txt(S.years?(n>=3?'1858: a new British law':'1857: the Company rules'):'Tap a panel to read it',508,26,17,'#6b5a3a','right','700');
       for(k=0;k<5;k++)row(k);
       done=S.fl[4]>=0.99;
-      txt('The Company’s years',260,303,17,'#6b5a3a','center','800');
+      txt('Trade from the 1600s. Rule from 1757.',260,303,17,'#6b5a3a','center','800');
       line2(30,314,490,314,'#b99a63',6);
       circ(30,314,9,'#f2b63c','#c98a14',3);
+      circ(310,314,7,'#f2b63c','#c98a14',3);
       circ(490,314,9,done?'#e2574c':'#f2b63c',done?'#a83a2e':'#c98a14',3);
       txt(S.years?'1600: permission to trade':'1600',14,334,17,'#17395c','left','800');
+      if(!S.years)txt('1757',310,334,17,'#17395c','center','800');
       txt(S.years?'1858: a new British law':'1858',508,334,17,'#17395c','right','800');
     });
   },
@@ -181,6 +183,7 @@ NEXT.episode({
     {who:'gul',face:'happy',say:'Different people see it differently. Some see it as a fight to be free of foreign rule.'},
     {who:'zoya',face:'smug',say:'Others, like British writers of the time, saw a soldiers’ revolt about army matters. Historians weigh these views differently.'},
     {who:'gul',face:'happy',say:'So it has different names. Many in Pakistan and India say the {{war-of-independence|War of Independence}}. British books of the time said the Mutiny, a soldiers’ revolt. Many historians say the Rebellion or the Uprising of 1857.'},
+    {who:'gul',face:'happy',say:'The Company came to trade in the early 1600s. It began to rule land after 1757. So by 1857 it had ruled for about 100 years.'},
     {who:'gul',face:'think',say:'In 1858 a British law ended the Company’s rule. The Crown, meaning the British queen and her government, ruled India itself. The Company lost its power.'},
     {who:'gul',face:'happy',say:'Before, the Company’s top official was the Governor-General. Now a {{viceroy|Viceroy}} ruled India for the Queen. See the desk with a crown badge in the viewer.'},
     {who:'narrator',say:'A name card lies on the table: Queen Victoria. On 1 November 1858 her promise was read out. In plain words, it said she would respect people’s religions and customs.'},
@@ -193,28 +196,28 @@ NEXT.episode({
     {q:'But WHY does 1857 have so many names?',a:'People saw it from different sides. For some it was a fight to be free. For British writers of the time it was a soldiers’ revolt.'},
     {q:'But WHY did the Company lose its power?',a:'Britain’s government decided that a business should no longer rule India. So from 1858 the Crown ruled directly.'}
   ],
-  worked:{intro:'Let us count the Company’s years the way Bibi Gul counts drawers: one place at a time.',q:'How many years from the Company’s permission in 1600 to the end of its rule in 1858?',
-    steps:['Write the later year first: 1858','Take away the earlier year: 1858 − 1600','Hundreds: 8 − 6 = 2; tens: 5 − 0 = 5; ones: 8 − 0 = 8','258 years'],a:'258 years'},
+  worked:{intro:'Let us count the Company’s years of rule the way Bibi Gul counts drawers: one place at a time.',q:'How many years from Plassey in 1757, when the Company began to rule, to the end of its rule in 1858?',
+    steps:['Write the later year first: 1858','Take away the earlier year: 1858 − 1757','Hundreds: 8 − 7 = 1; tens: 5 − 5 = 0; ones: 8 − 7 = 1','101 years'],a:'101 years'},
   fade:[
-    {q:'Now you help. How many years from Plassey in 1757 to the end of the Company’s rule in 1858?',
-      steps:['Write the later year first: 1858','Take away the earlier year: 1858 − 1757','Hundreds: 8 − 7 = 1; tens: 5 − 5 = 0; ones: 8 − 7 = 1','101 years'],blank:2,
-      ask:{type:'num',c:'war57-crown',q:'Take 1757 away from 1858. How many years is that?',a:101,unit:'years',min:90,max:120,step:1,hint:'Do each place: hundreds 8 − 7, tens 5 − 5, ones 8 − 7.',why:'Hundreds: 8 − 7 = 1; tens: 5 − 5 = 0; ones: 8 − 7 = 1. That is 101 years.'}},
-    {q:'On your own. How many years from the Company taking Sindh in 1843 to the end of its rule in 1858?',
-      steps:['Write the later year first: 1858','Take away the earlier year: 1858 − 1843','Hundreds: 8 − 8 = 0; tens: 5 − 4 = 1; ones: 8 − 3 = 5','15 years'],
-      ask:{type:'num',c:'war57-crown',q:'How many years from 1843 to 1858?',a:15,unit:'years',min:0,max:30,step:1,hint:'1858 − 1843. Later year minus earlier year.',why:'1858 − 1843 = 15. Hundreds 8 − 8 = 0; tens 5 − 4 = 1; ones 8 − 3 = 5.'}}
+    {q:'Now you help. How many years from the Company taking Sindh in 1843 to the end of its rule in 1858?',
+      steps:['Write the later year first: 1858','Take away the earlier year: 1858 − 1843','Hundreds: 8 − 8 = 0; tens: 5 − 4 = 1; ones: 8 − 3 = 5','15 years'],blank:2,
+      ask:{type:'num',c:'war57-crown',q:'Take 1843 away from 1858. How many years is that?',a:15,unit:'years',min:0,max:30,step:1,hint:'Do each place: hundreds 8 − 8, tens 5 − 4, ones 8 − 3.',why:'Hundreds: 8 − 8 = 0; tens: 5 − 4 = 1; ones: 8 − 3 = 5. That is 15 years.'}},
+    {q:'On your own. How many years from the Company taking the Punjab in 1849 to the end of its rule in 1858?',
+      steps:['Write the later year first: 1858','Take away the earlier year: 1858 − 1849','1849 and 1 more is 1850; 1850 and 8 more is 1858','9 years'],
+      ask:{type:'num',c:'war57-crown',q:'How many years from 1849 to 1858?',a:9,unit:'years',min:0,max:30,step:1,hint:'1858 − 1849. Count up from 1849 to 1858.',why:'1858 − 1849 = 9. From 1849 to 1850 is 1, and from 1850 to 1858 is 8.'}}
   ],
   turn:[
-    {type:'teach',c:'war57-crown',q:'Mithu squawks: "After 1857 the Company ruled even more!" What do you tell him?',opts:[{t:'Yes, the Company ruled even more',m:'war57-companystill'},'No: the Crown ruled instead',{t:'No, the Mughal emperor ruled again',m:'war57-mughalwon'}],a:1,why:'From 1858 the British government, the Crown, ruled India itself. The Company lost its power, and the Mughal Empire was over.',hint:'Look at the top panel after the flip.'},
-    {type:'num',c:'war57-crown',q:'How many years did the Company have, from 1600 to 1858?',a:258,unit:'years',min:240,max:280,step:1,wrong:{'257':'war57-crownyear'},why:'1858 − 1600 = 258. Hundreds: 8 − 6 = 2; tens: 5 − 0 = 5; ones: 8 − 0 = 8.',hint:'Use 1858, the year the Crown took over.'},
+    {type:'teach',c:'war57-crown',q:'Mithu squawks: "After 1857 the Company ruled even more!" What do you tell him?',opts:[{t:'Yes, the Company ruled even more',m:'war57-companystill'},'No: the British Crown ruled instead',{t:'No, the Mughal emperor ruled again',m:'war57-mughalwon'}],a:1,why:'From 1858 the British government, the Crown, ruled India itself. The Company lost its power, and the Mughal Empire was over.',hint:'Look at the top panel after the flip.'},
+    {type:'num',c:'war57-crown',q:'The Company began to rule land in 1757. Its rule ended in 1858. How many years is that?',a:101,unit:'years',min:90,max:120,step:1,wrong:{'100':'war57-crownyear'},why:'1858 − 1757 = 101. Hundreds: 8 − 7 = 1; tens: 5 − 5 = 0; ones: 8 − 7 = 1.',hint:'Use 1858, the year the Crown took over.'},
     {c:'war57-crown',q:'What does "the Crown" mean here?',opts:['The queen and her government',{t:'A shiny gold hat that kings wear',m:'war57-hat'},'The Mughal emperor and his court'],a:0,why:'Here, the Crown means the British queen and her government. It is not a gold hat.',hint:'Look at who ruled in the top panel after 1858.'},
-    {c:'war57-causes',uses:['war-of-independence'],q:'What do people call the events of 1857?',opts:['Several different names',{t:'Everyone says the same name',m:'war57-onename'},'It was never given a name'],a:0,why:'Some say the War of Independence, British books of the time said the Mutiny, and many historians say the Rebellion or Uprising of 1857.',hint:'Think of the three names Bibi Gul told you.'},
-    {c:'war57-causes',q:'Why did people rise up in 1857?',opts:['Many reasons together',{t:'For one single reason only',m:'war57-onereason'},'To help the Company rule'],a:0,why:'Lands taken, high taxes and worries about customs and faiths all came together. Historians weigh them differently.',hint:'Remember the reasons Zoya listed.'},
+    {c:'war57-causes',uses:['war-of-independence'],q:'What do people call the events of 1857?',opts:['Several quite different names',{t:'Everyone says the same name',m:'war57-onename'},'It was never given a name'],a:0,why:'Some say the War of Independence, British books of the time said the Mutiny, and many historians say the Rebellion or Uprising of 1857.',hint:'Think of the three names Bibi Gul told you.'},
+    {c:'war57-causes',q:'Why did people rise up in 1857?',opts:['For many reasons together',{t:'For one single reason only',m:'war57-onereason'},'To help the Company'],a:0,why:'Lands taken, high taxes and worries about customs and faiths all came together. Historians weigh them differently.',hint:'Remember the reasons Zoya listed.'},
     {type:'fill',c:'war57-crown',uses:['viceroy'],q:'From 1858 the official who ruled India for the Queen was the ___.',bank:['Viceroy',{t:'Mughal emperor',m:'war57-viceroyking'},'Company'],a:'Viceroy',why:'The Viceroy ruled India for the Queen from 1858. He was a British official, not a Mughal emperor.',hint:'Look at the second panel after the flip: the desk with a crown badge.'},
-    {c:'war57-crown',transfer:true,q:'A sports shop ran the town’s football club. After a big argument, the town council takes it over. Who runs the club now?',opts:['The town council',{t:'The sports shop, as before',m:'war57-companystill'},'Nobody'],a:0,why:'The council took over, just as the Crown took over from the Company in 1858.',hint:'Who took the club over?'}
+    {c:'war57-crown',transfer:true,q:'A sports shop ran the town’s football club. After a big argument, the town council takes it over. Who runs the club now?',opts:['The town council now runs it',{t:'The sports shop, as before',m:'war57-companystill'},'Nobody runs it at all'],a:0,why:'The council took over, just as the Crown took over from the Company in 1858.',hint:'Who took the club over?'}
   ],
   recall:[
-    {c:'company-rule',q:'How did the Company become a ruler?',opts:['A bit at a time',{t:'In one single day',m:'company-oneday'},{t:'It never became a ruler',m:'company-onlytrade'}],a:0,why:'It won at Plassey in 1757, then took more lands, step by step, until the 1850s.',hint:'Think of the years 1757, 1843 and 1849.'},
-    {c:'company-trade',q:'What was the Company at first?',opts:['A trading business',{t:'A country with a king',m:'company-country'},'A Mughal army'],a:0,why:'In 1600 it was a business that came to buy and sell goods, such as cloth, spices and tea.',hint:'Think of the cards in the trader box.'},
+    {c:'company-rule',q:'How did the Company become a ruler?',opts:['Bit by bit, over many years',{t:'All at once, in one single day',m:'company-oneday'},{t:'It never became a ruler',m:'company-onlytrade'}],a:0,why:'It won at Plassey in 1757, then took more lands, step by step, until the 1850s.',hint:'Think of the years 1757, 1843 and 1849.'},
+    {c:'company-trade',q:'What was the Company at first?',opts:['A trading business',{t:'A country with a king',m:'company-country'},'A big Mughal army'],a:0,why:'It was a business. In the early 1600s it came to buy and sell goods, such as cloth, spices and tea.',hint:'Think of the cards in the trader box.'},
     {c:'mughal-empire',q:'What is an empire?',opts:['Many lands, one ruler',{t:'One big city and its walls',m:'mughal-small'},'A palace and its gardens'],a:0,why:'An empire is many lands ruled together by one ruler, like the Mughal Empire.',hint:'Think of the Mughal map.'}
   ],
   gadget:{id:'before-after-viewer',name:'Before-After Viewer',line:'Flip it: 1857, then 1858. Mithu flips it until he is dizzy.'},

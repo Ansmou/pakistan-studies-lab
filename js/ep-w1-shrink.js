@@ -160,11 +160,17 @@ NEXT.episode({
     {c:'decline-steps',q:'Who was Ranjit Singh?',opts:['A ruler who took Lahore in 1799',{t:'A Mughal emperor in Delhi',m:'decline-ranjit'},'A trader who sailed to Sindh'],a:0,why:'Ranjit Singh was a ruler who took Lahore in 1799. He was not a Mughal emperor.',hint:'Look at what the toy said at 1799.'},
     {c:'decline-steps',transfer:true,q:'A sandcastle loses a bit to each wave until it is gone. Which words fit?',opts:['It shrank step by step',{t:'It vanished all at once',m:'decline-sudden'},{t:'It just kept on growing',m:'decline-grew'}],a:0,why:'A bit was lost with each wave, step by step. The Mughal map shrank the same way.',hint:'Does it go all at once, or a bit at a time?'}
   ],
+  more:[
+    {type:'num',c:'decline-steps',q:'Nadir Shah came with an army in 1739. The empire ended in 1857. How many years later was that?',a:118,unit:'years',min:0,max:300,step:1,why:'1857 − 1739 = 118. From 1739 to 1839 is 100, and from 1839 to 1857 is 18.'},
+    {c:'decline-steps',q:'You see maps of the Mughal Empire for 1707, 1799 and 1849, in that order. What do you expect?',opts:[{t:'More Mughal land on each new map',m:'decline-grew'},{t:'No Mughal empire at all after 1707',m:'decline-1707end'},'Less Mughal land on each new map'],a:2,why:'After 1707 the empire got smaller step by step. It ended in 1857.'},
+    {c:'decline-reasons',q:'A team loses a match. Two players are ill, the pitch is wet and the other side is strong. How is this like the Mughal story?',opts:[{t:'One person is to blame for it all',m:'decline-onecause'},'Several things added up together','Nothing at all made it happen'],a:1,why:'The empire shrank for several reasons working together, not just one.'},
+    {c:'decline-reasons',q:'Which of these was one reason why the Mughal Empire got weaker?',opts:['Quarrels over who should rule next',{t:'A friendly visit from Nadir Shah',m:'decline-invasionvisit'},{t:'Nadir Shah ending it all by himself',m:'decline-nadirend'}],a:0,why:'Quarrels over who should rule were one reason. Invasions, size, cost and new rulers mattered too.'}
+  ],
   recall:[
     {c:'mughal-garden',q:'In which city are the Shalimar Gardens?',opts:['Lahore, in Punjab',{t:'Karachi, in Sindh',m:'mughal-karachi'},'Mohenjo-daro, in Sindh'],a:0,why:'Shalimar Gardens are in Lahore, in Punjab.',hint:'Think of the balanced garden with the water channel.'},
     {c:'sufi-kindness',q:'Who could eat at a Sufi langar, the shared meal?',opts:['Anyone at all who came',{t:'Only Muslims were invited',m:'sufi-muslimsonly'},'Only the rich people'],a:0,why:'Sufis shared food with anyone who came, whoever they were.',hint:'Think of Bibi Gul’s daal on the lantern evening.'},
     {c:'sindh-traders',q:'How do historians think Islam first reached Sindh’s coast?',opts:['By sea, on dhows, with traders',{t:'Over the northern mountains',m:'sindh-north'},{t:'Only with an army in 712',m:'sindh-armyfirst'}],a:0,why:'Historians think Muslim traders sailed there in dhows, with the winds, before 712.',hint:'Think of the dhow and the winds.'},
-    {type:'num',hard:true,c:'mughal-empire',q:'Babur began the Mughal Empire in 1526. How many years until it ended in 1857?',a:331,unit:'years',min:320,max:340,step:1,why:'1857 − 1526 = 331 years.',hint:'1857 − 1526'}
+    {type:'num',hard:true,c:'mughal-empire',q:'Babur began the Mughal Empire in 1526. How many years until it ended in 1857?',a:331,unit:'years',min:0,max:800,step:1,why:'1857 − 1526 = 331 years.',hint:'1857 − 1526'}
   ],
   gadget:{id:'year-slider',name:'Year Slider',line:'Slides from 1700 to 1857. It stops at 1799 whenever Mithu sits on it.'},
   next:{beats:[

@@ -173,6 +173,12 @@ NEXT.episode({
     {c:'relief-shapes',q:'Do people live in the Thar desert?',opts:['Yes, in many villages',{t:'No, nobody lives there',m:'relief-desertempty'},'No, only camels do'],a:0,why:'People live in the Thar in many villages. They use wells, keep camels and make crafts.',hint:'Look at the tiny hut on the desert in the toy.'},
     {c:'relief-shapes',transfer:true,q:'In a park there is a hill with a wide flat top, good for a picnic. What is it most like?',opts:['A plateau',{t:'A sharp peak',m:'relief-plateaupeak'},'A sand dune'],a:0,why:'A hill with a wide, flat top is like a plateau, high land shaped like a table.',hint:'A plateau is like a table.'}
   ],
+  more:[
+    {type:'num',c:'relief-north',q:'K2 is 8,611 m high. A climber on K2 has reached 8,000 m. How many metres are left to climb to the top?',a:611,unit:'metres',min:0,max:2000,step:1,why:'8,611 is 8,000 and 611 more. So there are 611 metres left to climb.'},
+    {c:'relief-north',q:'Which sentence about K2 is true?',opts:[{t:'It is the highest peak in all the world',m:'relief-everest'},'Only Everest is higher in the whole world','It stands among the sand of the Thar desert'],a:1,why:'K2 is Pakistan’s highest peak and the second highest in the world, after Everest.'},
+    {c:'relief-shapes',q:'A traveller goes south from the northern mountains. What are they likely to find?',opts:[{t:'Taller and taller mountain ranges',m:'relief-southhigh'},{t:'Flat ground all the way from the start',m:'relief-allflat'},'Lower land, such as the Indus plain'],a:2,why:'The huge mountains are in the north. The land mostly gets lower towards the south.'},
+    {c:'relief-shapes',q:'A photo shows a village, a well and camels among sand dunes. What does it show?',opts:['People living in a desert',{t:'A film set, as deserts are empty',m:'relief-desertempty'},'A mountain valley in the far north'],a:0,why:'People do live in deserts. They have villages, wells and camels.'}
+  ],
   recall:[
     {c:'loc-neighbours',q:'Which country is north-east of Pakistan?',opts:['China',{t:'India',m:'loc-chinaindia'},'Iran'],a:0,why:'China is to the north-east. India is to the east.',hint:'Think of the PAKISTAN tile and its eight slots.'},
     {c:'loc-place',q:'Which side of Pakistan is the Arabian Sea?',opts:['The south',{t:'The north',m:'loc-seanorth'},{t:'Every side',m:'loc-island'}],a:0,why:'The Arabian Sea is to the south. Pakistan is not an island.',hint:'Think of where postcard one went.'}

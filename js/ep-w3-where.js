@@ -223,6 +223,12 @@ NEXT.episode({
     {type:'fill',c:'loc-place',q:'Pakistan is in the continent of ___.',bank:['Asia',{t:'Europe',m:'loc-europe'},'South America'],a:'Asia',why:'Pakistan is in Asia, in the part called South Asia. A continent is a huge piece of land with many countries.',hint:'Bibi Gul said the part is called South ___.'},
     {c:'loc-neighbours',transfer:true,q:'A treasure map: the well is east of the big tree, and north is at the top. Which way do you walk from the tree?',opts:['To the right',{t:'To the left',m:'loc-eastleft'},'Up the page'],a:0,why:'East is on the right, so you walk to the right.',hint:'E is on the right of the compass rose.'}
   ],
+  more:[
+    {c:'loc-place',q:'A ship sails out from the port of Karachi. Which sea is it on?',opts:[{t:'A sea to the north of Pakistan',m:'loc-seanorth'},'The Arabian Sea, to the south',{t:'A sea that goes all round Pakistan',m:'loc-island'}],a:1,why:'Karachi is on the Arabian Sea, which lies to the south of Pakistan.'},
+    {c:'loc-place',q:'A pen friend asks where in the world Pakistan is. Which answer is right?',opts:[{t:'In a southern part of Europe',m:'loc-europe'},{t:'On an island far out at sea',m:'loc-island'},'In South Asia, a part of Asia'],a:2,why:'Pakistan is in South Asia, which is part of the continent of Asia.'},
+    {c:'loc-neighbours',q:'Which answer gives the right direction for both neighbours?',opts:['Iran south-west, China north-east',{t:'China to the east, India north-east',m:'loc-chinaindia'},{t:'Afghanistan east, Iran to the west',m:'loc-afghaneast'}],a:0,why:'Iran is to the south-west and China is to the north-east. India is to the east.'},
+    {c:'loc-neighbours',q:'North is at the top of a map. A town is drawn to the left of a lake. Where is the town?',opts:[{t:'To the east of the lake',m:'loc-eastleft'},'To the west of the lake','To the south of the lake'],a:1,why:'With north at the top, west is on the left and east is on the right.'}
+  ],
   recall:[
     {c:'june3-day',q:'On which day does Pakistan celebrate its independence?',opts:['14 August',{t:'15 August',m:'june3-15'},'3 June'],a:0,why:'Pakistan celebrates its independence on 14 August. India keeps 15 August.',hint:'Think of the calendar strip at the end of World 2.'},
     {c:'lahore-resolution',q:'Where was the big 1940 meeting in a park?',opts:['Lahore',{t:'Karachi',m:'lahore-karachi'},'Dhaka'],a:0,why:'The 1940 meeting was in Minto Park, in Lahore.',hint:'Think of the park where Master Barkat’s grandfather went by train.'},

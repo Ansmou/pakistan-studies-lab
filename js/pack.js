@@ -55,11 +55,12 @@ window.PACK={
     askWho:'a grown-up'
   },
 
-  /* ---- the home-language helper on word cards (Urdu, right to left) ---- */
-  helper:{label:'Urdu',dir:'rtl',note:'Urdu helper words were written by AI and have not been checked by a native speaker.'},
+  /* ---- the home-language helper on word cards: OFF since 22 Dec 2026 (owner's decision). The ur:'...' words stay in the chapter files and are never shown.
+        To show them again: helper:{label:'Urdu',dir:'rtl',note:'...'} ---- */
+  helper:null,
 
   /* ---- the grown-ups page ---- */
-  grownups:{note:'Pakistan Studies Lab is a story-led first look at the ideas behind Cambridge IGCSE Pakistan Studies (0448) and O Level (2059): history first, then the land and its people. It is an overview to build understanding and curiosity, not full exam coverage and not exam practice, and it does not replace the syllabus, past papers or a teacher. The first worlds stay with the earlier history, the road to 1947 and the land; the harder and more sensitive topics (partition violence, Kashmir, 1971, the wars) are kept for later, with more than one account shown where accounts differ. Urdu helper words were written by AI and have not been checked by a native speaker.',links:[]},
+  grownups:{note:'Pakistan Studies Lab is a story-led first look at the ideas behind Cambridge IGCSE Pakistan Studies (0448) and O Level (2059): history first, then the land and its people. It is an overview to build understanding and curiosity, not full exam coverage and not exam practice, and it does not replace the syllabus, past papers or a teacher. The first worlds stay with the earlier history, the road to 1947 and the land; the harder and more sensitive topics (partition violence, Kashmir, 1971, the wars) are kept for later, with more than one account shown where accounts differ.',links:[]},
 
   /* ---- the ready check before a 12+ chapter (optional; a chapter can set its own `ready`, or ready:false). Stage 1 has no 12+ chapter. Never saved ---- */
   ready:{skill:'subtracting years',qs:[

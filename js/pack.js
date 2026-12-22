@@ -10,6 +10,7 @@ window.PACK={
   sign:['Lantern House','Pakistan Studies Lab'], /* the wooden sign on the home screen: small line, big line */
   keyPrefix:'pkStudies_',               /* NEVER change after publishing */
   voiceLang:'en-GB',
+  homeLink:{text:'🦉 Learn with Famza',href:'/learnwithfamza/pakistan/'},  /* the way back to the hub, shown on the welcome and home screens */
   wordsLabel:'Pakistan words',
   openWorlds:true,                      /* every world's first chapter is open from the start */
 

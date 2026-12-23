@@ -10,11 +10,13 @@ window.PACK={
   sign:['Lantern House','Pakistan Studies Lab'], /* the wooden sign on the home screen: small line, big line */
   keyPrefix:'pkStudies_',               /* NEVER change after publishing */
   voiceLang:'en-GB',
+  homeLink:{text:'🦉 Learn with Famza',href:'/learnwithfamza/pakistan/'},  /* the way back to the hub, shown on the welcome and home screens */
   wordsLabel:'Pakistan words',
   openWorlds:true,                      /* every world's first chapter is open from the start */
 
   /* ---- the cast (Lantern House, a small museum in Qandeelpur, a made-up Punjab town).
-     areeba, barkat and sherbaz are GUESTS: not on PACK.stage, they join chapters via episode.guest / beat who.
+     areeba, barkat, sherbaz and feroze are GUESTS: not on PACK.stage, they join chapters via episode.guest / beat who.
+     feroze (Mr Feroze Daruwala, a printer, invented) is the guest of World 4.
      Real historical people are never cast: they appear as name cards, quotes (under 15 words) or silhouettes only. ---- */
   cast:{
     gul:{name:'Bibi Gul',art:'gul',color:'#bfe3c8',voice:[170,.3],hold:'lantern'},
@@ -24,6 +26,7 @@ window.PACK={
     areeba:{name:'Dr Areeba',art:'areeba',color:'#efdcae',voice:[230,.35],hold:'brush'},
     barkat:{name:'Master Barkat',art:'barkat',color:'#ead9c0',voice:[160,.35],hold:'magnifier'},
     sherbaz:{name:'Sherbaz',art:'sherbaz',color:'#f3b8b0',voice:[190,.4],hold:'binoculars'},
+    feroze:{name:'Mr Feroze',art:'feroze',color:'#c9d3ea',voice:[150,.35],hold:'ink-roller'},
     narrator:{name:'The story',color:'#e8dcc8',voice:[230,.2]}
   },
   roles:{teacher:'gul',asker:'danyal',pupil:'mithu',riddler:'zoya'},
@@ -31,11 +34,12 @@ window.PACK={
   stage:{people:{danyal:[290,.86],gul:[395,.98],zoya:[500,.86]},small:{mithu:[558,332,.45]}},   /* all inside x 226..574: that is all a tall phone shows */
   scene:'lanternHouse',                 /* the home scene; chapters and beats move elsewhere with scene:'ruins' etc. */
 
-  /* ---- worlds: one crate each on the bench. Stage 1 is three worlds; later worlds are added, never renumbered. ---- */
+  /* ---- worlds: one crate each on the bench. Stage 1 is three worlds (w1 to w3); Stage 2 starts with w4. Later worlds are added, never renumbered. ---- */
   worlds:[
     {id:'w1',name:'Bricks and Gardens',prop:'unicorn-seal',serial:'The Case of the Unicorn Seal'},
     {id:'w2',name:'Letters on the Long Road',prop:'torn-letters',serial:'The Case of the Torn Letters'},
-    {id:'w3',name:'Peaks, Rivers and People',prop:'postcards',serial:'The Case of the Washed-Out Postcards'}
+    {id:'w3',name:'Peaks, Rivers and People',prop:'postcards',serial:'The Case of the Washed-Out Postcards'},
+    {id:'w4',name:'The Long Table',prop:'index-cards',serial:'The Case of the Missing Index Card'}
   ],
 
   /* ---- words the engine says (in the cast's voice) ---- */
@@ -54,17 +58,19 @@ window.PACK={
     askWho:'a grown-up'
   },
 
-  /* ---- the home-language helper on word cards (Urdu, right to left) ---- */
-  helper:{label:'Urdu',dir:'rtl',note:'Urdu helper words were written by AI and have not been checked by a native speaker.'},
+  /* ---- the home-language helper on word cards: OFF since 22 Dec 2026 (owner's decision). The ur:'...' words stay in the chapter files and are never shown.
+        To show them again: helper:{label:'Urdu',dir:'rtl',note:'...'} ---- */
+  helper:null,
 
   /* ---- the grown-ups page ---- */
-  grownups:{note:'Pakistan Studies Lab is a story-led first look at the ideas behind Cambridge IGCSE Pakistan Studies (0448) and O Level (2059): history first, then the land and its people. It is an overview to build understanding and curiosity, not full exam coverage and not exam practice, and it does not replace the syllabus, past papers or a teacher. The first worlds stay with the earlier history, the road to 1947 and the land; the harder and more sensitive topics (partition violence, Kashmir, 1971, the wars) are kept for later, with more than one account shown where accounts differ. Urdu helper words were written by AI and have not been checked by a native speaker.',links:[]},
+  grownups:{note:'Pakistan Studies Lab is a story-led first look at the ideas behind Cambridge IGCSE Pakistan Studies (0448) and O Level (2059): history first, then the land and its people. It is an overview to build understanding and curiosity, not full exam coverage and not exam practice, and it does not replace the syllabus, past papers or a teacher. The first worlds stay with the earlier history, the road to 1947 and the land; the harder and more sensitive topics (partition violence, Kashmir, 1971, the wars) are kept for later, with more than one account shown where accounts differ.',links:[]},
 
-  /* ---- the ready check before a 12+ chapter (optional; a chapter can set its own `ready`, or ready:false). Stage 1 has no 12+ chapter. Never saved ---- */
+  /* ---- the ready check before a 12+ chapter (optional; a chapter can set its own `ready`, or ready:false). Stage 1 has no 12+ chapter.
+        World 4 has two (w4-khilafat, w4-london): both set ready:false, because they need no sums. Never saved ---- */
   ready:{skill:'subtracting years',qs:[
     {type:'num',q:'How many years are there from 1900 to 1947?',a:47,unit:'years',min:0,max:100,step:1,hint:'Count up from 1900 to 1940 first (40 years), then add 7 more.',why:'1947 − 1900 = 47 years.'},
     {type:'num',q:'A school started in 1875 is how old in 1900?',a:25,unit:'years',min:0,max:100,step:1,hint:'Count up from 1875 to 1900 in tens: 1885, 1895, then 5 more.',why:'1900 − 1875 = 25 years.'}]},
 
   /* ---- toy types this subject uses (the checker fails an episode that uses another one) ---- */
-  toyTypes:['canvas','sort']
+  toyTypes:['canvas','sort','order','highlight']
 };

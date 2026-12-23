@@ -1,8 +1,9 @@
 /* Story Lab: subject art for Pakistan Studies Lab (cast, scenes and props). Loaded after art.js.
-   Cast: Bibi Gul, Danyal, Zoya, Mithu the parakeet, and the guests Dr Areeba, Master Barkat and Sherbaz.
+   Cast: Bibi Gul, Danyal, Zoya, Mithu the parakeet, and the guests Dr Areeba, Master Barkat, Sherbaz and Mr Feroze (World 4).
    Real historical people are never drawn as faces here: name cards and silhouettes only.
-   Scenes: lanternHouse (home), ruins, garden, library, station, park, peaks, desert, mela. Every scene ends with o.inner.
-   Props: 3 world crates, 4 things the cast hold, and one gadget picture per chapter (kebab-case of the gadget name). */
+   Scenes: lanternHouse (home), ruins, garden, library, station, park, peaks, desert, mela, sea, and for World 4 press and longTable.
+   Every scene ends with o.inner. World 4 art has no flags, no portraits, no map outlines and no readable political text.
+   Props: 4 world crates, 5 things the cast hold, and one gadget picture per chapter (kebab-case of the gadget name). */
 (function(){
 'use strict';
 
@@ -24,6 +25,18 @@ ART.cast.barkat={fn:ART.person({skin:'#b07a52',hair:'cap',capCol:'#3a3a3a',hairC
 ART.cast.sherbaz={fn:ART.person({skin:'#c99a73',hair:'cap',capCol:'#7a6a5a',hairCol:'#4a3526',beard:true,top:'#d62828',topDark:'#9b1d1d',bottom:'#2f3e46',shoes:'#5a4632',
   extra:'<path d="M32 100 Q60 114 88 100 L90 112 Q60 128 30 112Z" fill="#f2c94c"/><path d="M30 112 Q34 132 40 142" fill="none" stroke="#f2c94c" stroke-width="7" stroke-linecap="round"/><path d="M36 128 l8 5 M38 118 l8 5" stroke="#c9a02a" stroke-width="2" stroke-linecap="round"/>'
   +'<path d="M30 40 Q60 28 90 40" fill="none" stroke="#5a4a3a" stroke-width="3"/><path d="M34 44 Q60 34 86 44" fill="#7a6a5a" opacity=".5"/>'})};
+/* Mr Feroze Daruwala, the printer (World 4 guest, an invented person): white shirt, a dark ink apron with thumbprints,
+   glasses on his nose and a second pair pushed up on his forehead (he is always looking for them), a dab of ink on his nose. */
+ART.cast.feroze={fn:ART.person({skin:'#d0a07a',hair:'short',hairCol:'#9a9a9a',glasses:true,top:'#ffffff',topDark:'#1f2a44',bottom:'#3a3a3a',shoes:'#1a1a1a',
+  extra:'<path d="M48 101 L45 114 M72 101 L75 114" stroke="#1f2a44" stroke-width="4" stroke-linecap="round"/>'
+  +'<path d="M44 112 H76 L79 128 Q86 134 86 150 L84 172 Q60 179 36 172 L34 150 Q34 134 41 128Z" fill="#27324f" stroke="#151d33" stroke-width="1.6" stroke-linejoin="round"/>'
+  +'<path d="M34 132 L41 128 M86 132 L79 128" stroke="#151d33" stroke-width="3" stroke-linecap="round"/>'
+  +'<rect x="49" y="146" width="22" height="15" rx="2.5" fill="none" stroke="#8fa0c4" stroke-width="1.6"/>'
+  +'<g fill="none" stroke="#9fb0d4" stroke-width="1.3"><g transform="rotate(-18 54 128)"><ellipse cx="54" cy="128" rx="4.6" ry="6"/><ellipse cx="54" cy="128" rx="2.4" ry="3.6"/></g><g transform="rotate(20 72 166)"><ellipse cx="72" cy="166" rx="4.2" ry="5.4"/><ellipse cx="72" cy="166" rx="2.1" ry="3.1"/></g></g>'
+  +'<ellipse cx="26.5" cy="126" rx="2.8" ry="3.8" fill="#27324f" opacity=".7" transform="rotate(20 26.5 126)"/>'
+  +'<ellipse cx="60.5" cy="67.5" rx="2.8" ry="2" fill="#27324f" opacity=".85"/>'
+  +'<g stroke="#6b4a2a" stroke-width="2.2"><ellipse cx="49" cy="34.5" rx="8.6" ry="6.4" fill="#e4f1f8" fill-opacity=".8"/><ellipse cx="71" cy="34.5" rx="8.6" ry="6.4" fill="#e4f1f8" fill-opacity=".8"/><path d="M57.6 34.5 H62.4 M40.4 34.5 L33.5 40 M79.6 34.5 L86.5 40" fill="none" stroke-linecap="round"/></g>'
+  +'<path d="M44 32.5 Q47 30 51 30.5 M66 32.5 Q69 30 73 30.5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".9"/>'})};
 
 /* World 1 (dig and desert-sun look): Danyal in a dig vest and sun cap, Zoya with a golden scarf over her head. Other worlds use the base looks. */
 (function(){
@@ -55,11 +68,25 @@ ART.cast.sherbaz={fn:ART.person({skin:'#c99a73',hair:'cap',capCol:'#7a6a5a',hair
     +'<path d="M86 56 Q100 76 94 98 Q92 112 90 124" fill="none" stroke="#221a16" stroke-width="9" stroke-linecap="round"/>'
     +'<path d="M92 76 l-6 3 M95 88 l-6 3 M94 100 l-6 3 M91 112 l-6 3" stroke="#3a2c24" stroke-width="2.2" stroke-linecap="round"/><circle cx="90" cy="127" r="4.4" fill="#d9533c"/>'
     +beanie('#efe3c8','#d8c8a0','#efe3c8')});
+  /* World 4 (a foggy winter at the print shop): Danyal in a mustard knitted sweater with a small ink apron tied at the waist;
+     Zoya in a long dark-blue coat with brass buttons, her yellow dupatta and her plait. */
+  var knit=function(col){var s='',r,c;for(r=0;r<2;r++)for(c=0;c<5;c++)s+='M'+(37+c*10+r*5)+' '+(113+r*8)+' l3 3 l3 -3 ';return '<path d="'+s+'" fill="none" stroke="'+col+'" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>';};
+  var inkD=ART.person({skin:'#c68a5a',hair:'short',hairCol:'#1d1a18',top:'#dba52b',topDark:'#b9841a',bottom:'#2b3a67',shoes:'#d03a2f',
+    extra:knit('#b9841a')+'<path d="M22.5 139.5 L32 137 M88 137 L97.5 139.5" stroke="#b9841a" stroke-width="3" stroke-linecap="round"/>'
+    +'<path d="M38 130 H82 L85 158 Q60 165 35 158Z" fill="#27324f" stroke="#151d33" stroke-width="1.5" stroke-linejoin="round"/><path d="M33 130 H87" stroke="#151d33" stroke-width="3.4" stroke-linecap="round"/>'
+    +'<rect x="50" y="139" width="20" height="13" rx="2.5" fill="none" stroke="#8fa0c4" stroke-width="1.6"/><g fill="none" stroke="#9fb0d4" stroke-width="1.2" transform="rotate(-15 76 150)"><ellipse cx="76" cy="150" rx="3.4" ry="4.6"/><ellipse cx="76" cy="150" rx="1.6" ry="2.6"/></g>'});
+  var inkZ=ART.person({skin:'#b97a4f',hair:'short',hairCol:'#221a16',top:'#2a3d78',topDark:'#1c2a58',bottom:'#f6f1e7',shoes:'#5a3b2a',
+    extra:'<path d="M29 150 L24 182 Q60 191 96 182 L91 150Z" fill="#2a3d78"/><path d="M24 182 Q60 191 96 182" fill="none" stroke="#1c2a58" stroke-width="2.4"/>'
+    +'<path d="M61 112 V187" stroke="#1c2a58" stroke-width="2"/><g fill="#e8c27a"><circle cx="55" cy="132" r="2.3"/><circle cx="55" cy="147" r="2.3"/><circle cx="55" cy="162" r="2.3"/></g>'
+    +'<path d="M34 98 Q60 112 88 96 L94 108 Q62 126 30 112Z" fill="#f2b134"/><path d="M30 112 Q36 130 32 150 L42 148 Q42 128 40 112Z" fill="#f2b134"/>'
+    +'<path d="M86 56 Q100 76 94 98 Q92 112 90 124" fill="none" stroke="#221a16" stroke-width="9" stroke-linecap="round"/>'
+    +'<path d="M92 76 l-6 3 M95 88 l-6 3 M94 100 l-6 3 M91 112 l-6 3" stroke="#3a2c24" stroke-width="2.2" stroke-linecap="round"/><circle cx="90" cy="127" r="4.4" fill="#d9533c"/>'});
   var w1=function(){return ART.ctx&&ART.ctx.world==='w1';};
   var w2=function(){return ART.ctx&&ART.ctx.world==='w2';};
   var w3=function(){return ART.ctx&&ART.ctx.world==='w3';};
-  ART.cast.danyal={fn:function(f,h){return (w1()?digD:w2()?letD:w3()?coldD:baseD)(f,h);}};
-  ART.cast.zoya={fn:function(f,h){return (w1()?digZ:w2()?letZ:w3()?coldZ:baseZ)(f,h);}};
+  var w4=function(){return ART.ctx&&ART.ctx.world==='w4';};
+  ART.cast.danyal={fn:function(f,h){return (w1()?digD:w2()?letD:w3()?coldD:w4()?inkD:baseD)(f,h);}};
+  ART.cast.zoya={fn:function(f,h){return (w1()?digZ:w2()?letZ:w3()?coldZ:w4()?inkZ:baseZ)(f,h);}};
 })();
 
 /* ---------- Mithu the rose-ringed parakeet (100 x 100, small): faces happy cheer wow think smug worry ---------- */
@@ -318,14 +345,120 @@ ART.scenes.sea=function(o){
   return h;
 };
 
+/* ---------- the Daruwala print shop (World 4): a big iron press with a wheel, sheets drying on a line, a foggy window, trays of metal letters,
+   and the OLD WOODEN RADIO alone on its shelf (a clue in the story: keep it easy to see). The sheets carry shapes only, no words. ---------- */
+ART.scenes.press=function(o){
+  var INK='#27324f',IRON='#2f3640',IRON2='#55606e',PAPER='#fbf6e8',EDGE='#cdbf9e',i,x,y;
+  var h='<defs><linearGradient id="pkPrW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ece3cd"/><stop offset="1" stop-color="#ddd0b4"/></linearGradient></defs>'
+    +'<rect width="800" height="270" fill="url(#pkPrW)"/><rect y="206" width="800" height="60" fill="#b99c76"/><rect y="202" width="800" height="6" fill="#8f7450"/>'
+    +'<g stroke="#a58962" stroke-width="2" opacity=".8"><path d="M40 208 V266 M120 208 V266 M200 208 V266 M280 208 V266 M360 208 V266 M440 208 V266 M520 208 V266 M600 208 V266 M680 208 V266 M760 208 V266"/></g>';
+  /* the drying line: seven sheets, none above the radio */
+  var prints=['<rect x="-10" y="8" width="20" height="5" fill="'+INK+'"/><path d="M-10 19 H10 M-10 25 H10 M-10 31 H4" stroke="#a39a8a" stroke-width="2"/>',
+    '<rect x="-10" y="8" width="20" height="13" fill="#8fb4d0"/><path d="M-10 27 H10 M-10 33 H5" stroke="#a39a8a" stroke-width="2"/>',
+    '<path d="M-1 8 L8 20 L-1 34 L-10 20Z" fill="#e2574c"/><path d="M2 9 L11 21 L2 35 L-7 21Z" fill="none" stroke="#3f6fa8" stroke-width="1.7"/>',
+    '<path d="M-9 9 V34 M-3 9 V34 M3 9 V34 M9 9 V34" stroke="#a39a8a" stroke-width="3" stroke-dasharray="5 2"/>'];
+  h+='<path d="M120 14 Q400 34 680 14" fill="none" stroke="#6b4a2a" stroke-width="1.8"/><circle cx="120" cy="14" r="3" fill="#6b4a2a"/><circle cx="680" cy="14" r="3" fill="#6b4a2a"/>';
+  [[172,-4,0],[224,3,1],[276,-3,2],[328,4,3],[560,-3,1],[612,3,0],[664,-4,2]].forEach(function(s){
+    var t=(s[0]-120)/560,yy=14+40*t*(1-t);
+    h+='<g transform="translate('+s[0]+' '+yy.toFixed(1)+') rotate('+s[1]+')"><rect x="-15" y="2" width="30" height="38" fill="'+PAPER+'" stroke="'+EDGE+'" stroke-width="1.4"/>'+prints[s[2]]+'<rect x="-3" y="-3" width="6" height="9" rx="1.5" fill="#a8683a"/></g>';
+  });
+  /* the window: pale, foggy light */
+  h+='<g><rect x="252" y="74" width="128" height="110" rx="4" fill="#5a4632"/><rect x="260" y="82" width="112" height="94" fill="#eef2ec"/><circle cx="342" cy="110" r="14" fill="#fff8dc" opacity=".9"/>'
+    +'<g fill="#dde5df"><ellipse cx="298" cy="152" rx="44" ry="12"/><ellipse cx="346" cy="164" rx="34" ry="10"/></g>'
+    +'<path d="M316 82 V176 M260 129 H372" stroke="#5a4632" stroke-width="5"/><rect x="246" y="182" width="140" height="8" rx="2" fill="#6b5238"/></g>'
+    +'<path d="M260 190 L372 190 L430 266 L226 266Z" fill="#fff6dc" opacity=".14"/>';
+  /* the radio shelf: an old wooden radio with a round cloth speaker, a dial and two knobs; two ink tins beside it */
+  h+='<g><rect x="402" y="124" width="174" height="7" rx="2" fill="#7a5a3e"/><path d="M414 131 H428 L414 146Z M550 131 H564 V146Z" fill="#6b4c32"/><g transform="translate(8 0)">'
+    +'<path d="M424 124 V94 Q424 70 448 70 H484 Q508 70 508 94 V124Z" fill="#a8683a" stroke="#5a3a22" stroke-width="3" stroke-linejoin="round"/>'
+    +'<path d="M431 119 V95 Q431 77 449 77 H483 Q501 77 501 95 V119Z" fill="#c48d55"/>'
+    +'<circle cx="452" cy="98" r="15" fill="#ecd9a8" stroke="#5a3a22" stroke-width="2.4"/><path d="M445 86 V110 M452 84 V112 M459 86 V110" stroke="#9a6a3c" stroke-width="2.2"/>'
+    +'<path d="M474 100 A11.5 11.5 0 0 1 497 100Z" fill="#fff3c4" stroke="#5a3a22" stroke-width="2" stroke-linejoin="round"/><path d="M485.5 100 L491 92" stroke="#c43a30" stroke-width="2" stroke-linecap="round"/>'
+    +'<circle cx="478" cy="111" r="3.8" fill="#3a2a1a"/><circle cx="493" cy="111" r="3.8" fill="#3a2a1a"/>'
+    +'<rect x="522" y="104" width="18" height="20" rx="2" fill="#3a424e"/><rect x="522" y="110" width="18" height="6" fill="#d9533c"/><rect x="544" y="109" width="20" height="15" rx="2" fill="'+INK+'"/><rect x="544" y="113" width="20" height="5" fill="#f2c94c"/></g></g>';
+  /* a sloping tray of metal letters (a type case) on the bench under the shelf */
+  h+='<g><rect x="394" y="198" width="190" height="8" rx="2" fill="#7a5a3e"/><path d="M404 198 L414 166 H550 L560 198Z" fill="#a8845c" stroke="#5a3f28" stroke-width="2.2" stroke-linejoin="round"/>'
+    +'<path d="M409 182 H555" stroke="#5a3f28" stroke-width="1.8"/>';
+  for(i=1;i<8;i++){x=414+17*i;h+='<path d="M'+x+' 166 L'+(x-(4-i)*2.5).toFixed(1)+' 198" stroke="#5a3f28" stroke-width="1.6"/>';}
+  for(i=0;i<8;i++){x=420+17*i;h+='<rect x="'+(x-(3.5-i)*.6).toFixed(1)+'" y="'+(170+(i%3))+'" width="6" height="7" rx="1" fill="'+(i%2?'#c9c3c7':'#8e9aa6')+'"/><rect x="'+(x-(3.5-i)*1.9+(i%2?2:-2)).toFixed(1)+'" y="'+(186+(i%2)*2)+'" width="7" height="7" rx="1" fill="'+(i%2?'#8e9aa6':'#c9c3c7')+'"/>';}
+  h+='</g>';
+  /* the big iron press: paper table, arch frame, drum, ink disc on top and a spoked wheel */
+  h+='<g><rect x="30" y="186" width="58" height="8" rx="2" fill="#8a6a4a"/><rect x="36" y="170" width="46" height="16" fill="'+PAPER+'" stroke="'+EDGE+'" stroke-width="1.4"/><path d="M36 175 H82 M36 180 H82" stroke="'+EDGE+'" stroke-width="1.2"/><rect x="52" y="194" width="10" height="72" fill="#6b5238"/>'
+    +'<path d="M90 266 L102 192 H120 L112 266Z M216 266 L204 192 H186 L194 266Z" fill="'+IRON+'"/><path d="M108 238 H198" stroke="'+IRON+'" stroke-width="7"/><rect x="82" y="258" width="142" height="10" rx="3" fill="#22272e"/>'
+    +'<rect x="76" y="178" width="156" height="16" rx="4" fill="'+IRON+'"/><rect x="80" y="178" width="148" height="5" rx="2" fill="'+IRON2+'"/>'
+    +'<path d="M96 178 V126 Q96 100 122 100 H164 Q190 100 190 126 V178" fill="none" stroke="'+IRON+'" stroke-width="12" stroke-linejoin="round"/>'
+    +'<path d="M120 160 Q104 170 84 172 L84 178 H128Z" fill="'+PAPER+'" stroke="'+EDGE+'" stroke-width="1.4"/>'
+    +'<circle cx="143" cy="150" r="25" fill="'+IRON2+'" stroke="#22272e" stroke-width="3"/><path d="M126 138 Q134 128 146 127" fill="none" stroke="#7d8896" stroke-width="3" stroke-linecap="round"/><circle cx="143" cy="150" r="6" fill="#c9962a"/>'
+    +'<rect x="136" y="84" width="14" height="18" fill="'+IRON+'"/><ellipse cx="143" cy="82" rx="30" ry="8" fill="#22272e"/><ellipse cx="143" cy="80" rx="26" ry="6" fill="'+INK+'"/><circle cx="143" cy="80" r="3" fill="#c9962a"/>'
+    +'<circle cx="204" cy="188" r="40" fill="none" stroke="#22272e" stroke-width="8"/><g stroke="'+IRON+'" stroke-width="4"><path d="M204 150 V226 M166 188 H242 M177 161 L231 215 M231 161 L177 215"/></g>'
+    +'<circle cx="204" cy="188" r="8" fill="#c9962a" stroke="#8a6a1a" stroke-width="2"/><circle cx="232" cy="160" r="5" fill="#a8683a" stroke="#6b4426" stroke-width="2"/></g>';
+  /* a cabinet of shallow type drawers, paper and tins on top, a shop clock */
+  h+='<g><rect x="604" y="150" width="160" height="116" rx="3" fill="#7a5a3e" stroke="#5a3f28" stroke-width="2.4"/>';
+  for(i=0;i<8;i++){y=157+13.4*i;h+='<rect x="611" y="'+y.toFixed(1)+'" width="146" height="10" rx="1.5" fill="#9a7a56"/><rect x="676" y="'+(y+3).toFixed(1)+'" width="16" height="4" rx="2" fill="#c9962a"/>';}
+  h+='<rect x="614" y="132" width="60" height="18" fill="'+PAPER+'" stroke="'+EDGE+'" stroke-width="1.4"/><path d="M614 138 H674 M614 144 H674" stroke="'+EDGE+'" stroke-width="1.2"/>'
+    +'<rect x="700" y="126" width="22" height="24" rx="3" fill="#3a424e"/><rect x="700" y="134" width="22" height="7" fill="#f2c94c"/><rect x="728" y="132" width="20" height="18" rx="3" fill="'+INK+'"/><rect x="728" y="138" width="20" height="5" fill="#8fb4d0"/>'
+    +'<circle cx="716" cy="84" r="24" fill="#fff6dc" stroke="#5a4632" stroke-width="5"/><g stroke="#5a4632" stroke-width="2.4" stroke-linecap="round"><path d="M716 65 v5 M716 98 v5 M697 84 h5 M730 84 h5"/></g><path d="M716 84 V71 M716 84 L726 89" stroke="#2a2e36" stroke-width="3" stroke-linecap="round"/></g>';
+  /* stone floor, a few ink spots, and the inky footprints of a small bird */
+  h+='<rect y="266" width="800" height="74" fill="#918d88"/><g stroke="#7f7b76" stroke-width="2"><path d="M0 292 H800 M0 318 H800"/><path d="M90 266 v26 M250 266 v26 M410 266 v26 M570 266 v26 M730 266 v26 M170 292 v26 M330 292 v26 M490 292 v26 M650 292 v26 M60 318 v22 M220 318 v22 M380 318 v22 M540 318 v22 M700 318 v22"/></g>'
+    +'<g fill="'+INK+'" opacity=".5"><ellipse cx="128" cy="300" rx="13" ry="4"/><circle cx="150" cy="307" r="2.6"/><circle cx="112" cy="309" r="1.8"/><ellipse cx="96" cy="282" rx="6" ry="2"/></g>'
+    +'<g stroke="'+INK+'" stroke-width="1.8" stroke-linecap="round" opacity=".6" fill="none">';
+  [[618,304],[640,298],[662,306],[684,300],[706,308],[728,302]].forEach(function(p){h+='<path d="M'+p[0]+' '+p[1]+' l6 -4 M'+p[0]+' '+p[1]+' l7 0 M'+p[0]+' '+p[1]+' l6 4 M'+p[0]+' '+p[1]+' l-4 0"/>';});
+  h+='</g>'+(o.inner||'');
+  return h;
+};
+
+/* ---------- upstairs at the print shop (World 4): the very long table where pages were laid to dry, an empty chair on every side,
+   a high window with pale light, two hanging lamps, nine small blank cards in a row. No people, flags or portraits. ---------- */
+ART.scenes.longTable=function(o){
+  var W='#8a5a34',WD='#6b4426',PAPER='#fbf6e8',EDGE='#cdbf9e',i,x;
+  var h='<rect width="800" height="210" fill="#e9dcc2"/><g stroke="#decfb2" stroke-width="2"><path d="M80 12 V200 M160 12 V200 M240 12 V200 M560 12 V200 M640 12 V200 M720 12 V200"/></g><rect width="800" height="12" fill="#7a5a3e"/>'
+    +'<g><rect x="304" y="24" width="192" height="76" rx="4" fill="#6b5238"/><rect x="312" y="32" width="176" height="60" fill="#eef3ee"/><g fill="#dde6e0"><ellipse cx="352" cy="82" rx="46" ry="11"/><ellipse cx="440" cy="88" rx="50" ry="9"/></g><circle cx="456" cy="54" r="11" fill="#fff8dc" opacity=".9"/>'
+    +'<path d="M371 32 V92 M429 32 V92" stroke="#6b5238" stroke-width="5"/><rect x="298" y="98" width="204" height="7" rx="2" fill="#7a5f42"/></g>'
+    +'<path d="M312 105 L488 105 L600 204 L200 204Z" fill="#fff8e0" opacity=".2"/>'
+    /* wall shelves: paper, a bundle tied with string, boxes and a jar of brushes */
+    +'<g><rect x="84" y="98" width="134" height="6" rx="2" fill="#7a5a3e"/><rect x="94" y="80" width="52" height="18" fill="'+PAPER+'" stroke="'+EDGE+'" stroke-width="1.4"/><path d="M94 86 H146 M94 92 H146" stroke="'+EDGE+'" stroke-width="1.2"/><rect x="158" y="74" width="46" height="24" rx="2" fill="#efe3c8" stroke="'+EDGE+'" stroke-width="1.4"/><path d="M158 86 H204 M181 74 V98" stroke="#c9533c" stroke-width="2"/></g>'
+    +'<g><rect x="582" y="98" width="134" height="6" rx="2" fill="#7a5a3e"/><rect x="592" y="72" width="42" height="26" rx="2" fill="#b98a5c" stroke="#8a6a3c" stroke-width="1.6"/><rect x="603" y="80" width="20" height="9" rx="1.5" fill="#efdcae"/><rect x="646" y="78" width="18" height="20" rx="3" fill="#8fb4d0" opacity=".85"/><path d="M651 78 L648 60 M655 78 V58 M659 78 L663 62" stroke="#8a5a34" stroke-width="2.4" stroke-linecap="round"/><rect x="676" y="84" width="30" height="14" rx="2" fill="#27324f"/><rect x="676" y="88" width="30" height="4" fill="#f2c94c"/></g>'
+    /* two hanging lamps */
+    +'<g><path d="M250 12 V40 M550 12 V40" stroke="#3a2a1a" stroke-width="2"/><circle cx="250" cy="64" r="20" fill="#ffe9a8" opacity=".3"/><circle cx="550" cy="64" r="20" fill="#ffe9a8" opacity=".3"/><path d="M240 40 H260 L270 58 H230Z M540 40 H560 L570 58 H530Z" fill="#3f6a78"/><circle cx="250" cy="60" r="5" fill="#ffe08a"/><circle cx="550" cy="60" r="5" fill="#ffe08a"/></g>'
+    /* the floor */
+    +'<rect y="204" width="800" height="136" fill="#ab9a86"/><rect y="200" width="800" height="6" fill="#8f7450"/>'
+    +'<g stroke="#97866f" stroke-width="2"><path d="M0 234 H800 M0 266 H800 M0 300 H800"/><path d="M40 206 L-86 340 M160 206 L76 340 M280 206 L238 340 M400 206 V340 M520 206 L562 340 M640 206 L724 340 M760 206 L886 340"/></g>';
+  /* chairs on the far side: their backs show above the table */
+  for(i=0;i<7;i++){x=160+80*i;h+='<rect x="'+(x-15)+'" y="132" width="30" height="46" rx="6" fill="#a8713f" stroke="'+WD+'" stroke-width="2.2"/><path d="M'+(x-5)+' 139 V174 M'+(x+5)+' 139 V174" stroke="'+WD+'" stroke-width="2"/>';}
+  /* a chair at each end, seen from the side */
+  [[0,1],[800,-1]].forEach(function(e){var X=function(v){return e[0]+e[1]*v;};
+    h+='<g><path d="M'+X(30)+' 212 L'+X(28)+' 266 M'+X(58)+' 212 L'+X(60)+' 266" stroke="'+WD+'" stroke-width="5" stroke-linecap="round"/>'
+      +'<path d="M'+X(25)+' 150 L'+X(30)+' 206" stroke="'+WD+'" stroke-width="11" stroke-linecap="round"/><path d="M'+X(25)+' 150 L'+X(30)+' 206" stroke="#9a6a3c" stroke-width="6.6" stroke-linecap="round"/>'
+      +'<rect x="'+Math.min(X(24),X(62))+'" y="203" width="38" height="9" rx="3" fill="'+W+'" stroke="'+WD+'" stroke-width="1.8"/></g>';});
+  /* the table */
+  h+='<path d="M104 250 H696" stroke="#000" stroke-width="10" stroke-linecap="round" opacity=".08"/>'
+    +'<rect x="112" y="212" width="9" height="36" fill="'+WD+'"/><rect x="679" y="212" width="9" height="36" fill="'+WD+'"/><rect x="396" y="212" width="9" height="36" fill="'+WD+'"/>'
+    +'<path d="M96 172 H704 L730 204 H70Z" fill="#c08d57" stroke="#7a4a28" stroke-width="2.4" stroke-linejoin="round"/><path d="M130 179 H672 M110 197 H690" stroke="#a97644" stroke-width="1.6" opacity=".7"/>'
+    +'<rect x="70" y="204" width="660" height="10" rx="2" fill="'+W+'" stroke="#7a4a28" stroke-width="1.6"/>'
+    +'<rect x="80" y="214" width="12" height="54" rx="2" fill="'+W+'"/><rect x="708" y="214" width="12" height="54" rx="2" fill="'+W+'"/>';
+  /* nine small blank cards */
+  for(i=0;i<9;i++){x=144+64*i;h+='<g transform="translate('+x+' 188) rotate('+[-4,3,-2,5,0,-5,2,-3,4][i]+')"><path d="M-12.5 8 L-9.5 -4 H12.5 L15.5 8Z" fill="#000" opacity=".14"/><path d="M-14 6 L-11 -6 H11 L14 6Z" fill="#fffaf0" stroke="#b7a47c" stroke-width="1.6" stroke-linejoin="round"/></g>';}
+  /* chairs on the near side, pushed in at the two ends so the middle stays clear */
+  [112,176,624,688].forEach(function(cx){h+='<g><path d="M'+(cx-15)+' 240 V272 M'+(cx+15)+' 240 V272" stroke="'+WD+'" stroke-width="5" stroke-linecap="round"/><rect x="'+(cx-17)+'" y="190" width="34" height="46" rx="7" fill="#9a6a3c" stroke="'+WD+'" stroke-width="2.4"/><path d="M'+(cx-6)+' 198 V230 M'+(cx+6)+' 198 V230" stroke="'+WD+'" stroke-width="2.2"/><rect x="'+(cx-20)+'" y="234" width="40" height="8" rx="3" fill="'+W+'" stroke="'+WD+'" stroke-width="1.6"/></g>';});
+  h+=(o.inner||'');
+  return h;
+};
+
 /* ---------- props: the world crates, what the cast hold ---------- */
 ART.props['unicorn-seal']='<rect x="10" y="12" width="80" height="80" rx="8" fill="#c98a5a" stroke="#8a5530" stroke-width="4"/><rect x="18" y="20" width="64" height="64" rx="4" fill="#d9a070"/><g fill="none" stroke="#5a2f16" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M36 58 V48 Q36 42 44 42 H64 Q70 42 70 48 V58"/><path d="M36 46 L26 52 L27 60 L34 58"/><path d="M28 51 L14 34"/><path d="M40 58 V70 M48 58 V70 M62 58 V70 M68 58 V70"/><path d="M70 46 Q76 48 74 56"/><path d="M28 74 H72"/></g><circle cx="31" cy="54" r="1.8" fill="#5a2f16"/><circle cx="50" cy="7" r="5" fill="none" stroke="#8a5530" stroke-width="3"/>';
 ART.props['torn-letters']='<g transform="rotate(-8 50 52)"><path d="M12 30 H52 L46 44 L56 56 L48 70 L54 86 H12Z" fill="#f6efe0" stroke="#c9b98a" stroke-width="2.4"/><path d="M18 42 H40 M18 52 H38 M18 62 H40 M18 72 H36" stroke="#8a6a4a" stroke-width="2.4" stroke-linecap="round"/></g><g transform="rotate(7 60 52)"><path d="M54 24 H92 V82 H60 L68 68 L58 56 L66 44 L56 34Z" fill="#efe3c8" stroke="#c9b98a" stroke-width="2.4"/><path d="M68 40 H86 M70 50 H86 M72 60 H86" stroke="#8a6a4a" stroke-width="2.4" stroke-linecap="round"/><rect x="74" y="28" width="12" height="14" fill="#d9533c" opacity=".85"/></g><path d="M46 16 q5 -8 10 0 q-5 8 -10 0Z" fill="#c9962a"/>';
 ART.props.postcards='<g transform="rotate(-10 40 60)"><rect x="8" y="36" width="60" height="42" rx="3" fill="#f6efe0" stroke="#c9b98a" stroke-width="2.4"/><path d="M12 72 L28 50 L38 62 L48 46 L64 72Z" fill="#8fb4d0"/></g><g transform="rotate(6 60 54)"><rect x="30" y="22" width="62" height="44" rx="3" fill="#f6efe0" stroke="#c9b98a" stroke-width="2.4"/><path d="M34 60 L50 38 L60 50 L70 34 L88 60Z" fill="#6f8aa0"/><path d="M70 34 L65 42 L70 41 L74 45 L76 39Z" fill="#fff"/><rect x="74" y="26" width="14" height="12" fill="#e2574c" opacity=".85"/></g><g fill="#8fd0f5" opacity=".8"><path d="M22 84 Q18 92 22 96 Q26 92 22 84Z M50 80 Q46 90 50 94 Q54 90 50 80Z M76 78 Q72 88 76 92 Q80 88 76 78Z"/></g>';
+/* World 4 crate: a wooden card box with sealed envelopes and a blank label (the index card is missing) */
+ART.props['index-cards']='<g transform="rotate(-9 32 40)"><rect x="15" y="20" width="34" height="38" rx="2" fill="#f6efe0" stroke="#c9b98a" stroke-width="2.4"/><path d="M15 22 L32 37 L49 22" fill="none" stroke="#c9b98a" stroke-width="2"/></g>'
+  +'<rect x="33" y="10" width="34" height="46" rx="2" fill="#fff6dc" stroke="#c9b98a" stroke-width="2.4"/><path d="M39 10 V4 H55 V10" fill="#f2b134" stroke="#c98a22" stroke-width="2" stroke-linejoin="round"/><path d="M33 12 L50 28 L67 12" fill="none" stroke="#c9b98a" stroke-width="2"/><circle cx="50" cy="29" r="5.5" fill="#c9433a" stroke="#8f2a22" stroke-width="1.6"/>'
+  +'<g transform="rotate(10 68 40)"><rect x="51" y="20" width="34" height="38" rx="2" fill="#f6efe0" stroke="#c9b98a" stroke-width="2.4"/><path d="M51 22 L68 37 L85 22" fill="none" stroke="#c9b98a" stroke-width="2"/></g>'
+  +'<path d="M8 50 H92 L87 93 H13Z" fill="#a8683a" stroke="#6b4426" stroke-width="3" stroke-linejoin="round"/><path d="M8 50 H92" stroke="#6b4426" stroke-width="5" stroke-linecap="round"/><rect x="32" y="60" width="36" height="17" rx="2.5" fill="#efdcae" stroke="#6b4426" stroke-width="2.4"/><circle cx="50" cy="85" r="3.2" fill="#e8c27a" stroke="#8a6a3c" stroke-width="1.4"/>';
 ART.props.lantern='<path d="M50 8 V20" stroke="#6b4a2a" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="8" r="5" fill="none" stroke="#b8841f" stroke-width="3"/><path d="M36 22 H64 L58 34 H42Z" fill="#b8841f"/><rect x="38" y="34" width="24" height="44" rx="5" fill="#ffe08a" stroke="#b8841f" stroke-width="4"/><path d="M38 56 H62 M50 34 V78" stroke="#b8841f" stroke-width="2.6"/><path d="M36 78 H64 L58 92 H42Z" fill="#b8841f"/><circle cx="50" cy="56" r="26" fill="#ffd27a" opacity=".25"/>';
 ART.props.brush='<g transform="rotate(35 50 50)"><rect x="44" y="10" width="12" height="56" rx="6" fill="#a8683a" stroke="#6b4426" stroke-width="2.4"/><rect x="42" y="60" width="16" height="10" fill="#c9c3c7" stroke="#8e9aa6" stroke-width="2"/><path d="M42 70 H58 L62 92 Q50 98 38 92Z" fill="#e8c27a" stroke="#c9a14f" stroke-width="2"/><path d="M44 74 V90 M50 74 V94 M56 74 V90" stroke="#c9a14f" stroke-width="1.6"/></g><g fill="#c98a5a" opacity=".7"><circle cx="20" cy="82" r="3"/><circle cx="12" cy="70" r="2"/><circle cx="28" cy="90" r="2"/></g>';
 ART.props.magnifier='<circle cx="40" cy="40" r="28" fill="#cfe9f6" opacity=".75" stroke="#8a5a34" stroke-width="7"/><path d="M26 30 Q32 20 44 18" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/><path d="M60 62 L88 90" stroke="#6b4426" stroke-width="10" stroke-linecap="round"/><path d="M60 62 L68 70" stroke="#c9962a" stroke-width="10" stroke-linecap="round"/>';
 ART.props.binoculars='<g><rect x="14" y="30" width="28" height="44" rx="10" fill="#3a4a5a"/><rect x="58" y="30" width="28" height="44" rx="10" fill="#3a4a5a"/><rect x="38" y="42" width="24" height="16" rx="3" fill="#2a3644"/><rect x="18" y="72" width="20" height="14" rx="5" fill="#1f2a36"/><rect x="62" y="72" width="20" height="14" rx="5" fill="#1f2a36"/><circle cx="28" cy="78" r="6" fill="#8fd0f5"/><circle cx="72" cy="78" r="6" fill="#8fd0f5"/><path d="M20 38 Q24 34 30 36" stroke="#8e9aa6" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="22" y="22" width="12" height="10" rx="3" fill="#2a3644"/><rect x="66" y="22" width="12" height="10" rx="3" fill="#2a3644"/></g>';
+/* Mr Feroze's ink roller: a rubber roller in a metal fork on a wooden handle (the handle sits in his hand) */
+ART.props['ink-roller']='<path d="M12 23 H6 V46 Q6 56 16 56 H84 Q94 56 94 46 V23 H88" fill="none" stroke="#8e9aa6" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="12" y="8" width="76" height="30" rx="9" fill="#27324f" stroke="#151d33" stroke-width="3"/><path d="M22 16 H70" stroke="#6f7fa8" stroke-width="4" stroke-linecap="round"/><path d="M30 38 Q27 48 31.5 50 Q36 48 33 38Z" fill="#27324f"/>'
+  +'<rect x="41" y="56" width="18" height="40" rx="8" fill="#a8683a" stroke="#6b4426" stroke-width="3"/><rect x="40" y="54" width="20" height="9" rx="2" fill="#c9c3c7" stroke="#8e9aa6" stroke-width="2"/>';
 
 /* ---------- gadgets: one small picture per chapter (the engine falls back to a book when one is missing) ---------- */
 /* World 1: Bricks and Gardens */
@@ -350,4 +483,56 @@ ART.props['river-map']='<path d="M10 20 L36 14 L64 22 L90 14 V80 L64 88 L36 80 L
 ART.props['city-badge']='<path d="M50 6 L86 18 V52 Q86 78 50 94 Q14 78 14 52 V18Z" fill="#2a4a7a" stroke="#f2c94c" stroke-width="4"/><path d="M26 66 V46 H34 V38 H42 V52 H50 V32 L56 26 L62 32 V52 H70 V44 H74 V66Z" fill="#f6efe0"/><g fill="#2a4a7a"><rect x="30" y="52" width="3" height="4"/><rect x="38" y="46" width="3" height="4"/><rect x="54" y="38" width="3" height="4"/><rect x="62" y="48" width="3" height="4"/></g><path d="M22 70 H78" stroke="#f2c94c" stroke-width="3"/><circle cx="50" cy="20" r="4" fill="#f2c94c"/>';
 ART.props['word-wheel']='<circle cx="50" cy="52" r="38" fill="#fff6dc" stroke="#3a2418" stroke-width="3.4"/><path d="M50 52 L50 14 A38 38 0 0 1 83 33Z" fill="#e2574c"/><path d="M50 52 L83 33 A38 38 0 0 1 83 71Z" fill="#f2b134"/><path d="M50 52 L83 71 A38 38 0 0 1 50 90Z" fill="#5fa84f"/><path d="M50 52 L50 90 A38 38 0 0 1 17 71Z" fill="#3f87c9"/><path d="M50 52 L17 71 A38 38 0 0 1 17 33Z" fill="#7a52c7"/><path d="M50 52 L17 33 A38 38 0 0 1 50 14Z" fill="#2a9d8f"/><circle cx="50" cy="52" r="10" fill="#fff6dc" stroke="#3a2418" stroke-width="3"/><path d="M50 10 L44 2 H56Z" fill="#3a2418"/><path d="M70 6 h18 q4 0 4 4 v8 q0 4 -4 4 h-8 l-6 6 v-6 h-4 q-4 0 -4 -4 v-8 q0 -4 4 -4Z" fill="#fff" stroke="#3a2418" stroke-width="2"/>';
 ART.props['mela-ticket']='<path d="M8 28 H92 V44 Q84 50 92 56 V72 H8 V56 Q16 50 8 44Z" fill="#f2b134" stroke="#c98a22" stroke-width="3"/><path d="M68 28 V72" stroke="#c98a22" stroke-width="2.4" stroke-dasharray="4 4"/><circle cx="30" cy="50" r="16" fill="none" stroke="#6b4426" stroke-width="2.6"/><path d="M30 34 V66 M14 50 H46 M19 39 L41 61 M41 39 L19 61" stroke="#6b4426" stroke-width="2"/><circle cx="30" cy="50" r="3" fill="#d9533c"/><path d="M80 36 l3 8 l8 .5 l-6 5 l2 8 l-7 -4.5 l-7 4.5 l2 -8 l-6 -5 l8 -.5Z" fill="#fff6dc" transform="translate(-8 -2) scale(.9)"/><path d="M14 80 H86" stroke="#c98a22" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 6"/>';
+/* World 4: The Long Table (shapes only: no flags, no faces, no map outlines; the only writing is the year 1939) */
+ART.props['reed-pen']='<g transform="rotate(38 50 50)"><rect x="44" y="2" width="12" height="70" rx="3" fill="#d6aa52" stroke="#9a7430" stroke-width="2.4"/><path d="M44 24 H56 M44 48 H56" stroke="#9a7430" stroke-width="2.6"/><path d="M47 6 V20 M47 28 V44" stroke="#f0d08a" stroke-width="2" stroke-linecap="round"/>'
+  +'<path d="M44 70 H56 V78 L50.5 98 L44 86Z" fill="#ecd29a" stroke="#9a7430" stroke-width="2.4" stroke-linejoin="round"/><path d="M50.5 98 L47.6 89 H53Z" fill="#2b1d16"/><path d="M50.3 96 V82" stroke="#2b1d16" stroke-width="1.5"/></g>'
+  +'<path d="M8 84 q7 -9 14 -1 t13 2" fill="none" stroke="#2b1d16" stroke-width="3.2" stroke-linecap="round"/><circle cx="40" cy="90" r="2.4" fill="#2b1d16"/>';
+ART.props['cause-cards']=(function(){
+  var card=function(x,y,rot,band,icon){return '<g transform="translate('+x+' '+y+') rotate('+rot+' 20 22)"><rect width="40" height="44" rx="5" fill="#fff6dc" stroke="#b79a58" stroke-width="2.4"/><path d="M1.2 11 V5 Q1.2 1.2 5 1.2 H35 Q38.8 1.2 38.8 5 V11Z" fill="'+band+'"/>'+icon+'</g>';};
+  return card(6,5,-5,'#5fa84f','<rect x="9" y="18" width="22" height="18" rx="2" fill="#5fa84f"/><path d="M14.5 18 V36 M20 18 V36 M25.5 18 V36" stroke="#3f7d3a" stroke-width="1.8"/>')
+    +card(54,7,4,'#e8a63a','<circle cx="20" cy="27" r="10" fill="#f2c94c" stroke="#c9962a" stroke-width="2.6"/><circle cx="20" cy="27" r="4.2" fill="none" stroke="#c9962a" stroke-width="1.8"/>')
+    +card(8,52,4,'#d9533c','<path d="M20 21 Q14 16.5 7 18.5 V35.5 Q14 33.5 20 38 Q26 33.5 33 35.5 V18.5 Q26 16.5 20 21Z" fill="#fff" stroke="#b03a2a" stroke-width="2.2" stroke-linejoin="round"/><path d="M20 21 V38 M10.5 24 H16 M10.5 29 H16 M24 24 H29.5 M24 29 H29.5" fill="none" stroke="#b03a2a" stroke-width="1.7" stroke-linecap="round"/>')
+    +card(53,50,-5,'#3f6fa8','<path d="M10 20 L20 28 L30 20 M10 29 L20 37 L30 29" fill="none" stroke="#3f6fa8" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>');
+})();
+ART.props['ballot-box']='<g transform="rotate(-9 33 24)"><rect x="23" y="6" width="20" height="32" rx="2" fill="#fff6dc" stroke="#c9b98a" stroke-width="2"/><circle cx="33" cy="18" r="5.5" fill="#e8a63a"/></g><g transform="rotate(9 67 24)"><rect x="57" y="6" width="20" height="32" rx="2" fill="#fff6dc" stroke="#c9b98a" stroke-width="2"/><rect x="62" y="13" width="10" height="10" fill="#3f9a6a"/></g>'
+  +'<path d="M14 38 H86 L92 50 H8Z" fill="#c08a52" stroke="#6b4426" stroke-width="2.6" stroke-linejoin="round"/><rect x="21" y="41.5" width="24" height="5" rx="2.5" fill="#2b1d16"/><rect x="55" y="41.5" width="24" height="5" rx="2.5" fill="#2b1d16"/>'
+  +'<rect x="9" y="50" width="82" height="43" rx="4" fill="#a8683a" stroke="#6b4426" stroke-width="3"/><path d="M9 60 H91" stroke="#8a5530" stroke-width="2"/>'
+  +'<path d="M44.5 67 V63 Q44.5 56 50 56 Q55.5 56 55.5 63 V67" fill="none" stroke="#8e9aa6" stroke-width="3.2"/><rect x="41" y="66" width="18" height="15" rx="3" fill="#f2c94c" stroke="#c9962a" stroke-width="2.2"/><circle cx="50" cy="73" r="2.2" fill="#6b4426"/>';
+ART.props['handshake-seal']='<circle cx="50" cy="52" r="43" fill="#fff6dc" stroke="#2a4a7a" stroke-width="4.5"/><circle cx="50" cy="52" r="35.5" fill="none" stroke="#2a4a7a" stroke-width="2" stroke-dasharray="3 4.5"/>'
+  +'<path d="M17 43 H31 V65 H17Z" fill="#2a4a7a"/><path d="M83 43 H69 V65 H83Z" fill="#8a3f4a"/>'
+  +'<path d="M30 45 H47 Q57 45 61 52 Q64 59 57 62 H30Z" fill="#c68a5a" stroke="#7a4a2a" stroke-width="2.2" stroke-linejoin="round"/>'
+  +'<path d="M70 45 H56 Q46 44 41 51 Q37 58 45 62 H70Z" fill="#e6b98f" stroke="#7a4a2a" stroke-width="2.2" stroke-linejoin="round"/>'
+  +'<path d="M46 50 L50 61 M51.5 48 L55.5 61 M57 47.5 L61 61" fill="none" stroke="#7a4a2a" stroke-width="2.2" stroke-linecap="round"/>'
+  +'<path d="M40 46.5 Q48 39.5 57 45" fill="none" stroke="#7a4a2a" stroke-width="8.4" stroke-linecap="round"/><path d="M40 46.5 Q48 39.5 57 45" fill="none" stroke="#c68a5a" stroke-width="4.4" stroke-linecap="round"/>'
+  +'<g fill="#2a4a7a"><circle cx="50" cy="20" r="2.6"/><circle cx="50" cy="84" r="2.6"/></g>';
+ART.props['telegraph-key']='<path d="M78 76 Q92 78 94 94" fill="none" stroke="#3a3a3a" stroke-width="2.6" stroke-linecap="round"/><rect x="6" y="66" width="86" height="20" rx="6" fill="#8a5a34" stroke="#5a3a22" stroke-width="3"/><path d="M12 80 H86" stroke="#6b4426" stroke-width="2" opacity=".7"/>'
+  +'<rect x="54" y="46" width="12" height="21" rx="2" fill="#c9962a" stroke="#8a6a1a" stroke-width="2.2"/><rect x="12" y="57" width="12" height="10" rx="2" fill="#c9962a" stroke="#8a6a1a" stroke-width="2.2"/><rect x="77" y="56" width="9" height="11" rx="2" fill="#c9962a" stroke="#8a6a1a" stroke-width="2.2"/>'
+  +'<path d="M16 45 L84 52" stroke="#8a6a1a" stroke-width="10" stroke-linecap="round"/><path d="M16 45 L84 52" stroke="#e0b040" stroke-width="6" stroke-linecap="round"/><circle cx="60" cy="49.5" r="3" fill="#8a6a1a"/>'
+  +'<rect x="15" y="36" width="6" height="9" fill="#2b1d16"/><ellipse cx="18" cy="34" rx="14" ry="6.5" fill="#2b1d16"/><path d="M9 32 Q18 28 27 32" fill="none" stroke="#6b5a52" stroke-width="2" stroke-linecap="round"/>'
+  +'<g stroke="#d9533c" stroke-width="5" stroke-linecap="round"><path d="M44 16 h.1 M56 16 h14 M82 16 h.1"/></g>';
+ART.props['three-way-folder']=(function(){
+  var s='',i,x,tabs=['#3f87c9','#d9533c','#f2c94c'];
+  for(i=0;i<3;i++){x=7+29*i;
+    s+='<rect x="'+x+'" y="20" width="28" height="72" rx="3" fill="#e3b86e" stroke="#a8803a" stroke-width="2.4"/>'
+      +'<rect x="'+(x+4+5*i)+'" y="22" width="9" height="9" rx="2" fill="'+tabs[i]+'"/>'
+      +'<rect x="'+(x+4)+'" y="28" width="20" height="44" rx="1.5" fill="#fff6dc" stroke="#c9b98a" stroke-width="1.6"/>'
+      +'<path d="M'+(x+8)+' 36 H'+(x+20)+' M'+(x+8)+' 42 H'+(x+20)+' M'+(x+8)+' 48 H'+(x+16)+'" stroke="#8a6a4a" stroke-width="2" stroke-linecap="round"/>'
+      +'<path d="M'+x+' 60 Q'+(x+14)+' 53 '+(x+28)+' 60 V89 Q'+(x+28)+' 92 '+(x+25)+' 92 H'+(x+3)+' Q'+x+' 92 '+x+' 89Z" fill="#cf9f4e" stroke="#a8803a" stroke-width="2.4" stroke-linejoin="round"/>';}
+  return s+'<path d="M35.5 22 V90 M64.5 22 V90" stroke="#8a6a2a" stroke-width="1.6" stroke-dasharray="3 3"/>';
+})();
+ART.props['round-table-ticket']='<path d="M6 24 H94 V42 Q86 50 94 58 V76 H6 V58 Q14 50 6 42Z" fill="#cfe3ee" stroke="#5f8fb0" stroke-width="3" stroke-linejoin="round"/><path d="M67 24 V76" stroke="#5f8fb0" stroke-width="2.4" stroke-dasharray="4 4"/>'
+  +'<rect x="30" y="28" width="14" height="8" rx="2.5" fill="#7a4a28"/><rect x="30" y="64" width="14" height="8" rx="2.5" fill="#7a4a28"/><rect x="15" y="43" width="8" height="14" rx="2.5" fill="#7a4a28"/><rect x="51" y="43" width="8" height="14" rx="2.5" fill="#fff" stroke="#7a4a28" stroke-width="1.8" stroke-dasharray="2.6 2"/>'
+  +'<circle cx="37" cy="50" r="12.5" fill="#c08d57" stroke="#7a4a28" stroke-width="2.6"/><circle cx="37" cy="50" r="6" fill="none" stroke="#a97644" stroke-width="1.6"/>'
+  +'<g fill="none" stroke="#c9433a" stroke-width="2.4"><circle cx="81" cy="35" r="4.6"/><circle cx="80" cy="50" r="4.6"/><circle cx="82" cy="65" r="4.6"/></g><g fill="#c9433a"><circle cx="81" cy="35" r="1.5"/><circle cx="80" cy="50" r="1.5"/><circle cx="82" cy="65" r="1.5"/></g>';
+ART.props['calendar-page-1939']=(function(){
+  var s='<g transform="rotate(-4 50 50)"><path d="M18 10 H82 V78 L70 92 H18Z" fill="#fbf6e8" stroke="#c9b98a" stroke-width="2.6" stroke-linejoin="round"/><path d="M82 78 H70 V92Z" fill="#e3d6b4" stroke="#c9b98a" stroke-width="2.2" stroke-linejoin="round"/>'
+    +'<path d="M18 10 H82 V32 H18Z" fill="#d9533c" stroke="#b03a2a" stroke-width="2.6" stroke-linejoin="round"/><circle cx="32" cy="10" r="3.4" fill="#fbf6e8" stroke="#8a6a4a" stroke-width="2"/><circle cx="68" cy="10" r="3.4" fill="#fbf6e8" stroke="#8a6a4a" stroke-width="2"/>'
+    +'<text x="50" y="28" font-size="15" font-weight="700" text-anchor="middle" fill="#fff6dc" font-family="Quicksand,Segoe UI,sans-serif">1939</text><g fill="#8a6a4a">',i;
+  for(i=0;i<31;i++)s+='<circle cx="'+(26+8*(i%7))+'" cy="'+(42+10*Math.floor(i/7))+'" r="1.9"/>';
+  return s+'</g><circle cx="26" cy="72" r="5.6" fill="none" stroke="#2a4a7a" stroke-width="2.6"/></g>';
+})();
+ART.props['meeting-bell']='<g transform="rotate(-14 50 50)"><rect x="44.5" y="4" width="11" height="28" rx="5.5" fill="#8a5a34" stroke="#5a3a22" stroke-width="2.4"/><rect x="41" y="28" width="18" height="8" rx="2.5" fill="#c9962a" stroke="#8a6a1a" stroke-width="2"/>'
+  +'<circle cx="50" cy="86" r="6.5" fill="#8a6a1a"/><path d="M50 35 Q27 39 25 67 L17 79 H83 L75 67 Q73 39 50 35Z" fill="#ecbc3e" stroke="#a8801a" stroke-width="3" stroke-linejoin="round"/>'
+  +'<path d="M34 54 Q35 45 44 42" fill="none" stroke="#fff3b0" stroke-width="3.6" stroke-linecap="round"/><path d="M17 79 H83" stroke="#a8801a" stroke-width="5" stroke-linecap="round"/></g>'
+  +'<g fill="none" stroke="#d9533c" stroke-width="3.2" stroke-linecap="round"><path d="M9 44 q-6 10 0 20 M91 34 q7 10 1 21"/></g>';
 })();

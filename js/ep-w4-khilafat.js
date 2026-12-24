@@ -15,7 +15,7 @@ NEXT.concept({id:'khil-end',name:'How the Khilafat Movement faded',world:'w4',ro
   home:'Lay out five small events from your morning in order. Say how each one led to the next.'});
 
 NEXT.misc({id:'khil-ruler',c:'khil-why',kid:'A common idea is that the caliph ruled India. He did not: in 1918 the caliph was the sultan of Turkey.',parent:'A child may think a leader people care about must be the ruler of their own land.',talk:'Ask: can you look up to someone who does not rule your country?'});
-NEXT.misc({id:'khil-alone',c:'khil-why',kid:'Muslims started the movement, and then others joined. In 1920 Congress and Mohandas Gandhi came in too.',parent:'A child may think a cause that began with one group stayed with that group.',talk:'Ask: why might people join a cause that started with their neighbours?'});
+NEXT.misc({id:'khil-alone',c:'khil-why',kid:'Muslims started the movement, and then others joined. Mohandas Gandhi came in during 1919, and Congress in 1920.',parent:'A child may think a cause that began with one group stayed with that group.',talk:'Ask: why might people join a cause that started with their neighbours?'});
 NEXT.misc({id:'khil-fight',c:'khil-why',kid:'Picture a child who will not join a game and sits quietly. No pushing, no hitting. Non-cooperation was a peaceful way of saying no.',parent:'A child may think any protest means fighting.',talk:'Ask: how can a person say no without hurting anyone?'});
 NEXT.misc({id:'khil-british',c:'khil-end',kid:'It is easy to think the British ended the job of caliph. It was Turkey’s own new leaders, in 1924.',parent:'A child may assume that whoever ruled India made every big decision.',talk:'Ask: which country was the caliph’s job in? Who was deciding things there?'});
 NEXT.misc({id:'khil-onereason',c:'khil-end',kid:'More than one thing mattered. Gandhi stopped non-cooperation in 1922, and Turkey ended the job of caliph in 1924.',parent:'A child may want one cause for one result.',talk:'Ask: can two different things weaken the same plan?'});
@@ -59,7 +59,7 @@ NEXT.episode({
     {who:'gul',face:'happy',say:function(E){return E.pred==='gone'?'You said its aim was gone. The last link in your chain shows just that. Yet there is more than one link to think about.':(E.pred==='brit'?'You said the British ended the caliph’s job. Look at the last card: Turkey did that itself. Then the aim was gone.':'You said it lost a great battle. There is no battle in your chain. Turkey ended the job itself, so the aim was gone.');}},
     {who:'gul',face:'think',say:'A {{caliph}} was a leader many Muslims in the world looked to. In 1918 that was Turkey’s sultan, its king. Turkey lost the war, and many Muslims in India feared for him.'},
     {who:'gul',face:'think',say:'In 1919 they formed a committee. This was the Khilafat Movement. The brothers Mohammad Ali and Shaukat Ali were among its leaders.'},
-    {who:'gul',face:'happy',say:'In 1920 Congress and Mohandas Gandhi joined. {{non-cooperation|Non-cooperation}} means refusing, peacefully, to take part: handing back titles and staying away from British courts and schools.'},
+    {who:'gul',face:'happy',say:'Mohandas Gandhi joined them in 1919, and Congress in 1920. {{non-cooperation|Non-cooperation}} means refusing, peacefully, to take part: handing back titles and staying away from British courts and schools.'},
     {who:'gul',face:'think',say:'In February 1922 a protest turned violent, and Gandhi stopped non-cooperation. In March 1924 Turkey ended the job of caliph.'},
     {who:'zoya',face:'think',say:'So why did it fade? Some say Gandhi’s stop broke it. Others say Turkey’s decision ended its aim. Both are in the chain.'},
     {who:'gul',face:'happy',holds:{gul:'lantern'},say:'Yet something stayed. Many people had learned to work together and to be heard.'},
@@ -82,7 +82,7 @@ NEXT.episode({
       {t:'Muslims alone, with nobody else at all',m:'khil-alone'},
       {t:'Soldiers who were sent off to fight',m:'khil-fight'},
       'Many Muslims, and Congress joined them'],a:2,
-      why:'Muslim leaders began it, and in 1920 Congress and Mohandas Gandhi joined.',hint:'Think of the third link in the chain.'},
+      why:'Muslim leaders began it. Mohandas Gandhi joined in 1919, and Congress in 1920.',hint:'Think of the third link in the chain.'},
     {c:'khil-end',q:'What did the movement leave behind?',opts:[
       'People had learned to act together',
       {t:'Nothing at all came out of it',m:'khil-nothing'},

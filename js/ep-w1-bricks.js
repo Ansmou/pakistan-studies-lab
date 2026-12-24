@@ -4,7 +4,7 @@ PL.word({id:'civilisation',w:'civilisation',say:'siv-il-eye-ZAY-shun',room:'1.1'
 PL.word({id:'archaeologist',w:'archaeologist',say:'ar-kee-OL-uh-jist',room:'1.1',mean:'A person who digs up and studies things that people left long ago.',ex:'The archaeologist brushed the dust off an old brick.',root:'From Greek words meaning "ancient things" and "study".',ur:'ماہرِ آثارِ قدیمہ',formal:'An archaeologist studies the human past by finding and examining objects and places.'});
 
 NEXT.concept({id:'indus-planned',name:'Planned cities',world:'w1',room:'1.1',sum:'The Indus cities were carefully planned: straight streets in a grid, same-size baked bricks and covered drains.',dinner:'Why would a city plan its streets and drains before building?',home:'Look for a drain cover on your street. Where do you think the water goes?'});
-NEXT.concept({id:'indus-river',name:'The Indus river cities',world:'w1',room:'1.1',sum:'The Indus civilisation lived by the Indus river more than 4,000 years ago. Mohenjo-daro is in Sindh and Harappa is in Punjab.',dinner:'Which river did the Indus people live beside, and why build a city next to a river?',home:'Find the Indus river on a map of Pakistan, then find Sindh and Punjab.'});
+NEXT.concept({id:'indus-river',name:'The Indus river cities',world:'w1',room:'1.1',sum:'The Indus civilisation lived by the Indus and the rivers that feed it more than 4,000 years ago. Mohenjo-daro is in Sindh and Harappa is in Punjab.',dinner:'Which river did the Indus people live beside, and why build a city next to a river?',home:'Find the Indus river on a map of Pakistan, then find Sindh and Punjab.'});
 
 NEXT.misc({id:'indus-messy',c:'indus-planned',kid:'It is easy to think towns long ago were muddled and unplanned. The Indus cities had straight streets and drains, so somebody planned them.',parent:'Children often assume people in the distant past could not plan or organise.',talk:'Ask: what would you need to plan before building a whole street?'});
 NEXT.misc({id:'indus-drainsnew',c:'indus-planned',kid:'Drains are not only a modern idea. The Indus cities had covered drains more than 4,000 years ago.',parent:'Children often think everyday systems like drains were invented recently.',talk:'Ask: where does the water from our kitchen sink go?'});
@@ -13,7 +13,7 @@ NEXT.misc({id:'indus-wall',c:'indus-planned',kid:'A wall can stop people, but ra
 NEXT.misc({id:'indus-dino',c:'indus-river',kid:'Many people first think archaeologists dig up dinosaurs. Archaeologists dig up things that people left, like bricks, pots and beads.',parent:'Children often mix up archaeologists with scientists who study dinosaur bones.',talk:'Ask: did people ever live at the same time as dinosaurs?'});
 NEXT.misc({id:'indus-mughal',c:'indus-river',kid:'The Indus cities are far older than Mughal times. They are more than 4,000 years old, not just a few hundred.',parent:'Children often squash all "long ago" into one short stretch of time.',talk:'Ask: which is older, a house from 300 years ago or a city from 4,000 years ago?'});
 NEXT.misc({id:'indus-egypt',c:'indus-river',kid:'You are not alone if you mix up Mohenjo-daro with Egypt: both have very old ruins. Mohenjo-daro is in Sindh, in today’s Pakistan.',parent:'Children often link "ancient ruins" with Egypt, the best-known ancient place.',talk:'Ask: can you find Sindh on a map of Pakistan?'});
-NEXT.misc({id:'indus-mountains',c:'indus-river',kid:'Picture flat land with the Indus river running beside it. That is where the Indus cities stood, not high in the mountains.',parent:'Children often picture old cities as forts on high hills.',talk:'Ask: why might people build a city beside a big river?'});
+NEXT.misc({id:'indus-mountains',c:'indus-river',kid:'Picture flat land with a big river running beside it. That is where the Indus cities stood, not high in the mountains.',parent:'Children often picture old cities as forts on high hills.',talk:'Ask: why might people build a city beside a big river?'});
 
 NEXT.episode({
   id:'w1-bricks',title:'The City of Neat Bricks',world:'w1',room:'1.1',age:'8+',scene:'lanternHouse',guest:'areeba',
@@ -152,13 +152,13 @@ NEXT.episode({
     {who:'areeba',face:'happy',holds:{areeba:'brush'},say:'Now something real. Hold still, Danyal, I am brushing dust off your hat. This drain cover is from Mohenjo-daro. Mohenjo-daro had covered drains more than 4,000 years ago.'},
     {who:'danyal',face:'wow',say:'They planned their drains. I cannot even plan my second samosa.'},
     {who:'areeba',face:'smug',say:'Their bricks were baked, and each had the same shape, so walls fitted together. Builders in different Indus cities used the same brick shape.'},
-    {who:'areeba',face:'think',say:'These people lived beside the Indus river. Mohenjo-daro is in Sindh. Harappa, another big Indus city, is in Punjab. Mohenjo-daro even had a Great Bath, a brick pool about 12 metres long and 7 metres wide.'},
+    {who:'areeba',face:'think',say:'These people lived beside the Indus and the rivers that feed it. Mohenjo-daro is in Sindh, by the Indus. Harappa is in Punjab, by the Ravi. Mohenjo-daro even had a Great Bath, a brick pool about 12 metres long and 7 metres wide.'},
     {who:'gul',face:'happy',say:'A big, organised way of living, with planned cities, is a {{civilisation}}. People who dig up the past, like Dr Areeba, are {{archaeologist|archaeologists}}.'},
     {who:'gul',face:'cheer',say:'So now we can say it. Long ago, people by the Indus built neat cities with straight streets and drains.'}
   ],
   why:[
     {q:'But WHY straight streets?',a:'Water and people move easily along a straight street. A drain can run right beside it, all the way to the river.'},
-    {q:'But WHY were all the bricks the same size?',a:'Same-size bricks fit together into strong walls. Builders in many places used the same plan, so it looks as if somebody organised it.'},
+    {q:'But WHY were the house bricks all the same size?',a:'Same-size bricks fit together into strong walls. Builders in many places used the same plan, so it looks as if somebody organised it.'},
     {q:'Is an archaeologist a dinosaur digger?',a:'No. Archaeologists dig up things that PEOPLE left, like bricks, pots and beads. Dinosaurs lived millions of years before any people.'}
   ],
   turn:[
@@ -177,7 +177,7 @@ NEXT.episode({
   ],
   recall:[
     {c:'indus-planned',q:'A town floods in every rain. What did the Indus builders use to keep their streets dry?',opts:['Covered drains along the streets',{t:'Nothing, drains came much later',m:'indus-drainsnew'},{t:'One very tall wall round the town',m:'indus-wall'}],a:0,why:'The Indus builders planned covered drains along the streets to carry water away.',hint:'Think about the streets of Mohenjo-daro.'},
-    {c:'indus-river',q:'Which river did the people of Mohenjo-daro live beside?',opts:['The Indus river',{t:'A mountain stream',m:'indus-mountains'},{t:'The Nile in Egypt',m:'indus-egypt'}],a:0,why:'The Indus cities stood on flat land beside the Indus river, more than 4,000 years ago.',hint:'The whole civilisation is named after it.'}
+    {c:'indus-river',q:'Which river did the people of Mohenjo-daro live beside?',opts:['The Indus river',{t:'A mountain stream',m:'indus-mountains'},{t:'The Nile in Egypt',m:'indus-egypt'}],a:0,why:'Mohenjo-daro stood on flat land beside the Indus river, more than 4,000 years ago.',hint:'The whole civilisation is named after it.'}
   ],
   gadget:{id:'brick-gauge',name:'Brick Gauge',line:'Checks if a brick is the right shape. Danyal tested a samosa. It failed.'},
   next:{beats:[

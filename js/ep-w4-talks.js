@@ -9,7 +9,7 @@ NEXT.concept({id:'talks-stuck',name:'Talks that ended with no deal',world:'w4',r
   dinner:'Why can people talk for a long time and still not agree?',
   home:'Think of a time two people wanted different things. What did each one want? Did talking help?'});
 NEXT.concept({id:'talks-cabinet',name:'The Cabinet Mission of 1946',world:'w4',room:'4.9',
-  sum:'In 1946 the Cabinet Mission, three British ministers, offered one India with a small centre and three groups of provinces. At first both parties seemed to accept it, but they read it differently, and the plan failed. Historians still discuss why.',
+  sum:'In 1946 the Cabinet Mission, three British ministers, offered one India with a small centre and three groups of provinces. At first both parties accepted it, but they read it differently, and the plan failed. Historians still discuss why.',
   dinner:'Why might two people both say yes to a plan and still mean different things?',
   home:'Agree a family plan in one sentence. Then ask each person what they think it means.'});
 
@@ -131,7 +131,7 @@ NEXT.episode({
     {who:'gul',face:'think',say:'1945: at Simla, a hill town, the talks stuck on one point. Who should choose the Muslim members of a new council, a group to help run India?'},
     {who:'gul',face:'think',say:'Then came elections, in the winter of 1945 to 1946. The League won most of the seats kept for Muslims. Congress won most of the others.'},
     {who:'gul',face:'happy',say:'1946: the Cabinet {{mission}}, three British ministers, offered one India. It had a small centre, a government for all India, and three groups of provinces.'},
-    {who:'gul',face:'think',say:'At first both parties seemed to accept it, but they read it differently. Then the League withdrew, and the plan failed.'},
+    {who:'gul',face:'think',say:'At first both parties accepted it, but they read it differently. Then the League withdrew, and the plan failed.'},
     {who:'gul',face:'think',say:'Why did it fail? Some say Congress would not keep to the groups.'},
     {who:'zoya',face:'think',say:'Some say the League left too soon.'},
     {who:'feroze',face:'think',say:'And some say Britain rushed. Historians still discuss it.'},
@@ -168,13 +168,13 @@ NEXT.episode({
     {c:'talks-stuck',q:'An old newspaper reports Britain’s offer to India in 1942. What became of that offer?',opts:['Both main parties said no to it',{t:'Both parties said yes',m:'talks-yes1942'},{t:'The League alone agreed to take it',m:'talks-yes1942'}],a:0,why:'Congress wanted real power at once, and the League wanted a clear promise. Both said no.'},
     {c:'talks-stuck',q:'A museum label says: "Bombay, 1944. Gandhi and Jinnah meet." What should the next line say?',opts:[{t:'Neither man tried to agree',m:'talks-notried'},{t:'One man alone spoiled the talk',m:'talks-oneblame'},'They parted without any deal'],a:2,why:'They did meet and talk. Gandhi wanted independence first and Jinnah the division first, so there was no deal.'},
     {c:'talks-cabinet',q:'A quiz card says: "Cabinet Mission plan, 1946: three groups." Three groups of what?',opts:[{t:'New countries, each on its own',m:'talks-two'},'Provinces, all inside one India','British ministers, sent for talks'],a:1,why:'The plan put the provinces into three groups, and all of them stayed inside one India.'},
-    {c:'talks-cabinet',q:'A school history club asks how the Cabinet Mission plan of 1946 ended. What is the answer?',opts:[{t:'It worked, and all kept to it',m:'talks-worked'},{t:'It cut India into two countries',m:'talks-two'},'It failed, after a hopeful start'],a:2,why:'At first both parties seemed to accept it, but they read it differently, and it failed.'}
+    {c:'talks-cabinet',q:'A school history club asks how the Cabinet Mission plan of 1946 ended. What is the answer?',opts:[{t:'It worked, and all kept to it',m:'talks-worked'},{t:'It cut India into two countries',m:'talks-two'},'It failed, after a hopeful start'],a:2,why:'At first both parties accepted it, but they read it differently, and it failed.'}
   ],
   recall:[
     {c:'views-both',q:'The League said Muslims were treated unfairly. Congress said it governed for all. What are these?',opts:[{t:'One truth and one lie',m:'views-lying'},'Two views of the very same years',{t:'Two facts that both sides accept',m:'views-isfact'}],a:1,why:'Each side told how the years looked from where it stood. A view is not the same as a fact both accept.',hint:'Did both sides say the same thing?'},
     {c:'views-1937',q:'In late 1939 the Congress governments resigned. What had the Viceroy done just before?',opts:[{t:'Thrown them all out of their offices',m:'views-thrownout'},{t:'Given their places to the winning League',m:'views-leaguewon'},'Taken India into a war without asking'],a:2,why:'The Viceroy joined India to the Second World War without asking them, so they chose to leave.',hint:'Think of something they were never asked about.'},
     {c:'lahore-resolution',q:'The League asked for separate states at Lahore in 1940. When did independence come?',opts:['In August 1947, years later',{t:'On that very same day in 1940',m:'lahore-1947'},{t:'At the end of that same month',m:'lahore-1947'}],a:0,why:'In 1940 the League asked for states. Independence came in August 1947.',hint:'Asking for something and getting it can be years apart.'},
-    {c:'london-act',q:'How was the law of 1935 for India decided?',opts:[{t:'All the leaders agreed on every part',m:'london-agreed'},'Britain decided, with no agreement',{t:'Free India made it for itself that year',m:'london-free1935'}],a:1,why:'The talks in London ended with no agreement, so Britain decided.',hint:'Remember the empty chair.'}
+    {c:'london-act',q:'How was the law of 1935 for India decided?',opts:[{t:'All the leaders agreed on every part',m:'london-agreed'},'Britain decided, with no agreed plan',{t:'Free India made it for itself that year',m:'london-free1935'}],a:1,why:'The talks in London ended with no agreed plan, so Britain decided.',hint:'Remember the empty chair.'}
   ],
   gadget:{id:'meeting-bell',name:'Meeting Bell',line:'Ring it and people stop talking. It does not work on Mithu.'},
   next:{beats:[

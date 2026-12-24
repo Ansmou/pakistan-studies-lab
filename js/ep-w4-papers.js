@@ -41,7 +41,7 @@ NEXT.episode({
     text:'NOTICE ONE. The Nehru Report, 1928. Indians should govern India. Everyone should vote in one shared box. Muslims should have about one quarter of the centre seats. Sindh can be its own province. The centre should be strong. NOTICE TWO. The Fourteen Points, 1929. This paper is also about how Indians should govern India. [[Muslims should keep their own separate votes]]. Muslims should have [[one third of the centre seats]]. Sindh must be its own province. [[The provinces should be strong]].',
     need:3,
     decoys:[
-      {t:'Sindh must be its own province',hint:'Both notices talk about Sindh. Look for a real difference.'},
+      {t:'Sindh must be its own province',hint:'Good eye: notice one had rules about money for Sindh. Now find a bigger difference.'},
       {t:'Everyone should vote in one shared box',hint:'That is notice one. Now look at notice two.'},
       {t:'The centre should be strong',hint:'That is notice one. Now look at notice two.'},
       {t:'how Indians should govern India',hint:'Both notices are about that. Look for a clearer difference.'}

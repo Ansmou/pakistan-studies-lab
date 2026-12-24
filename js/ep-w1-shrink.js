@@ -41,7 +41,7 @@ NEXT.episode({
   toy:function(api){
     var S=api.state,YEARS=[1700,1707,1739,1757,1799,1849,1857],GOLD=[12,12,9,6,2,1,0],
       NOTE=['Aurangzeb is the emperor','Aurangzeb dies','Nadir Shah takes Delhi’s treasure','A trading company wins at Plassey','Ranjit Singh takes Lahore','The British take the Punjab','The empire ends'],
-      ORDER=[11,7,3,10,6,2,8,9,4,1,0,5],LP=[],stepEl=null,i;
+      ORDER=[11,7,3,10,1,0,8,9,4,2,6,5],LP=[],stepEl=null,i;
     /* ORDER = the tiles in the order they turn grey; LP[tile] = its place in that list. Tile 5 is Delhi, tile 1 is Lahore. */
     for(i=0;i<12;i++)LP[ORDER[i]]=i;
     S.stop=0;S.sv=1;S.sync=false;S.labels=false;S.play=false;S.pt=0;S.drag=false;S.t=0;S.kx=40;S.ta=[];
@@ -122,10 +122,10 @@ NEXT.episode({
     });
   },
   reveal:[
-    {who:'gul',face:'happy',say:function(E){return E.pred==='shrink'?'You said it slowly got smaller. Yes! At each stop of the toy, more tiles turned grey.':(E.pred==='sudden'?'You said it vanished in one day. Look again at the toy: the gold tiles turned grey a few at a time.':'You said it kept growing. Look at the toy: after 1707 the gold tiles turned grey, a few at a time.');}},
+    {who:'gul',face:'happy',say:function(E){return E.pred==='shrink'?'You said it slowly got smaller. Yes! As the years went by, more tiles turned grey.':(E.pred==='sudden'?'You said it vanished in one day. Look again at the toy: the gold tiles turned grey a few at a time.':'You said it kept growing. Look at the toy: after 1707 the gold tiles turned grey, a few at a time.');}},
     {who:'gul',face:'think',say:'After Aurangzeb died in 1707, many people argued over who should rule next. Far lands began to rule themselves, and the gold tiles faded step by step.'},
     {who:'zoya',face:'smug',say:'In 1739 Nadir Shah came from Persia, which is today’s Iran, with an army. He took the treasure of Delhi, the emperor’s city, and left. That was an {{invasion}}: an army coming into a land to take land or riches.'},
-    {who:'danyal',face:'wow',say:'Next, a British trading company won at Plassey, in Bengal, far to the east, in 1757. Ranjit Singh took Lahore in 1799. The British took the Punjab in 1849.'},
+    {who:'danyal',face:'wow',say:'Next, a British trading company won at Plassey, in Bengal, far to the east, in 1757. By then the Mughals had lost Lahore too. Ranjit Singh took it in 1799, and the British took the Punjab in 1849.'},
     {who:'gul',face:'happy',say:'And in 1857 the empire ended. Quarrels over who should rule, an empire too big to hold, invasions and new rulers all played a part. Historians weigh them differently.'},
     {who:'gul',face:'cheer',say:'So after 1707 the Mughal Empire slowly shrank, until it ended in 1857.'},
     {who:'narrator',say:'Click! The old Year Slider on the map table stops by itself, on 1799. Mithu is perched on it, looking very proud.'},
@@ -154,7 +154,7 @@ NEXT.episode({
   turn:[
     {type:'teach',c:'decline-steps',q:'Mithu squawks: "The empire ended in 1707, the day Aurangzeb died!" What do you tell him?',opts:[{t:'Yes, it all ended on that very same day',m:'decline-1707end'},'No, it shrank slowly and ended in 1857',{t:'No, it kept getting bigger until 1857',m:'decline-grew'}],a:1,why:'Aurangzeb died in 1707, but the empire went on, getting smaller step by step, until 1857.',hint:'Look at the gold tiles at 1707. Were any lost yet?'},
     {type:'num',c:'decline-steps',q:'How many years from 1707 to 1857?',a:150,unit:'years',min:100,max:200,step:10,wrong:{'100':'decline-hundreds'},why:'1857 − 1707 = 150. Hundreds: 8 − 7 = 1; tens: 5 − 0 = 5; ones: 7 − 7 = 0.',hint:'Take 1707 away from 1857.'},
-    {type:'order',c:'decline-steps',q:'Put these in order, earliest first.',items:['1707: Aurangzeb dies','1739: Nadir Shah takes treasure','1799: Ranjit Singh takes Lahore','1857: The empire ends'],why:'The years run 1707, 1739, 1799, 1857. The map shrank at every step.',hint:'Look at the year bar in the toy. It runs from left to right.'},
+    {type:'order',c:'decline-steps',q:'Put these in order, earliest first.',items:['1707: Aurangzeb dies','1739: Nadir Shah takes treasure','1799: Ranjit Singh takes Lahore','1857: The empire ends'],why:'The years run 1707, 1739, 1799, 1857. After 1707 the map kept shrinking.',hint:'Look at the year bar in the toy. It runs from left to right.'},
     {c:'decline-reasons',q:'Why did the Mughal Empire shrink?',opts:[{t:'One person caused all of it',m:'decline-onecause'},'Several reasons added up',{t:'Nadir Shah ended it in 1739',m:'decline-nadirend'}],a:1,why:'Quarrels, a huge empire, invasions and new rulers worked together. Historians weigh them differently.',hint:'Remember Bibi Gul’s list of reasons. How many were there?'},
     {c:'decline-reasons',q:'What is an invasion?',opts:['An army taking land or riches',{t:'A friendly visit by a king',m:'decline-invasionvisit'},'A big trading fair with many shops'],a:0,why:'An invasion is an army coming into a land to take land or riches, like Nadir Shah taking Delhi’s treasure.',hint:'Think of what Nadir Shah took away from Delhi.'},
     {c:'decline-steps',q:'Who was Ranjit Singh?',opts:['A ruler who took Lahore in 1799',{t:'A Mughal emperor in Delhi',m:'decline-ranjit'},'A trader who sailed to Sindh'],a:0,why:'Ranjit Singh was a ruler who took Lahore in 1799. He was not a Mughal emperor.',hint:'Look at what the toy said at 1799.'},

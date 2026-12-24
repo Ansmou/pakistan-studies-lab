@@ -11,7 +11,7 @@ NEXT.concept({id:'relief-north',name:'Huge mountains in the north',world:'w3',ro
   dinner:'Which ranges are in the north? Which peak is Pakistan’s highest, and what is the world’s highest?',
   home:'Stack books on a table to make a tall peak and a shorter one. Which one would be K2? Which one Nanga Parbat?'});
 NEXT.concept({id:'relief-shapes',name:'Plateaux, plains and deserts',world:'w3',room:'3.2',
-  sum:'Lower down are plateaux (high, wide land with a flat top, such as the Potwar and Balochistan plateaux), the wide Indus plain with its farms and cities, and deserts (the Thar and Cholistan) with sand dunes and oases. Overall the land is high in the north and lower in the south, and people live in all of these places.',
+  sum:'Lower down are plateaux (high, wide land with a flat top, such as the Potwar and Balochistan plateaux), the wide Indus plain with its farms and cities, and deserts (the Thar and Cholistan) with sand dunes, wells and rain ponds. Overall the land is high in the north and lower in the south, and people live in all of these places.',
   dinner:'What is a plateau? Which land is high in the north and which is low in the south? Do people live in deserts?',
   home:'Make a plateau from a folded blanket: high, with a flat top. Then make a mountain with a pointy top. How are they different?'});
 
@@ -155,14 +155,14 @@ NEXT.episode({
     {who:'gul',face:'happy',say:'Everest is higher, so K2 is the second highest peak in the world, and the highest in Pakistan. Nanga Parbat, in the Himalaya, is 8,126 metres.'},
     {who:'sherbaz',face:'happy',holds:{sherbaz:'binoculars'},say:'The north has three huge ranges: the Karakoram, the Himalaya and the Hindu Kush. Even a guide needs a rest after looking at them.'},
     {who:'gul',face:'think',say:'Lower down are plateaux, like the Potwar and Balochistan (also spelt Baluchistan). A {{plateau}} is high, wide land with a flat top, like a table.'},
-    {who:'zoya',face:'smug',say:'Then the wide, flat Indus plain, with many farms and cities. And deserts, the Thar and Cholistan, with sand dunes (hills of sand) and oases (green spots with water).'},
+    {who:'zoya',face:'smug',say:'Then the wide, flat Indus plain, with many farms and cities. And deserts, the Thar and Cholistan, with sand dunes (hills of sand), wells and ponds that catch the rain.'},
     {who:'danyal',face:'wow',say:'And people live in all of them, from mountain valleys to desert villages. That is a lot of snack stalls.'},
     {who:'gul',face:'happy',say:'Geographers call this the relief of the land, its height and shape. Mostly it is high in the north and lower in the south.'},
     {who:'gul',face:'smug',say:'So Pakistan has huge mountains in the north, flat plains in the middle and deserts too. K2 is its highest peak.'}
   ],
   why:[
     {q:'But WHY do most people live on the plains?',a:'The land is flat, so building and roads are easier. Rivers bring water, and the soil is good for farms.'},
-    {q:'But WHY can people live in deserts?',a:'They dig wells and live near oases, where water comes up. They keep camels and make crafts, and the Thar has many villages.'},
+    {q:'But WHY can people live in deserts?',a:'They dig deep wells and save rain in ponds called tobas. They keep camels and make crafts, and the Thar has many villages.'},
     {q:'But WHY is a plateau not a mountain?',a:'A mountain rises to a peak. A plateau is high too, but its top is wide and flat, like a table.'}
   ],
   turn:[

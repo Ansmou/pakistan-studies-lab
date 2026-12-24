@@ -6,7 +6,7 @@ PL.word({id:'folklore',w:'folklore',say:'FOKE-lor',room:'3.7',mean:'Old stories,
 PL.word({id:'festival',w:'festival',say:'FES-tih-vul',room:'3.7',mean:'A special time of the year when many people celebrate together.',ex:'Families visit each other and share sweets at a festival.',root:'From the Latin word festivus, which means joyful, like a feast day.',ur:'تہوار',formal:'A festival is a special day or time, often once a year, that a community celebrates together with customs such as visiting, food, music or games.'});
 
 NEXT.concept({id:'mela-folk',name:'Folklore: old stories told aloud',world:'w3',room:'3.7',
-  sum:'Folklore is old stories, songs and sayings passed on aloud for hundreds of years. Tellers tell them a little differently each time. Heer Ranjha and Sohni Mahiwal come from Punjab, Sassi Punnun from Sindh and Balochistan, and Umar Marvi from Sindh and the Thar. They are stories, not news.',
+  sum:'Folklore is old stories, songs and sayings passed on aloud for hundreds of years. Tellers tell them a little differently each time. Heer Ranjha comes from Punjab, Sohni Mahiwal is told in both Punjab and Sindh, Sassi Punnun comes from Sindh and Balochistan, and Umar Marvi from Sindh and the Thar. They are stories, not news.',
   dinner:'Which old story or song does someone in your family know by heart? Who told it to them?',
   home:'Ask an older person for a story or a song they heard when they were small. Tell it to someone else this week.'});
 NEXT.concept({id:'mela-fairs',name:'Fairs and festivals',world:'w3',room:'3.7',

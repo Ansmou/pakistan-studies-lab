@@ -4,7 +4,7 @@
 PL.word({id:'pact',w:'pact',say:'PAKT',room:'4.4',mean:'A deal between two sides, in which each side gives something and gets something.',ex:'At Lucknow, two parties made a pact.',root:'From the Latin word pactum, which means something agreed.',formal:'A pact is a formal agreement between two or more groups or countries.'});
 
 NEXT.concept({id:'pact-give',name:'A pact: give something, get something',world:'w4',room:'4.4',
-  sum:'In a pact each side gives something and gets something. At Lucknow, Congress agreed to separate votes and a third of the centre seats for Muslims. The League agreed to fewer seats in Bengal and Punjab than its numbers there.',
+  sum:'In a pact each side gives something and gets something. At Lucknow, Congress agreed to separate votes and a third of the centre seats for Muslims. The League agreed to a smaller share of seats in Bengal and Punjab than the Muslim share of the people there.',
   dinner:'When two people want different things, what could each of them give?',
   home:'Two people, one snack or one toy: make a small pact. Say what each gives and what each gets.'});
 NEXT.concept({id:'pact-together',name:'1916: two parties ask together',world:'w4',room:'4.4',

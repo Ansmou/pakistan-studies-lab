@@ -36,7 +36,7 @@ NEXT.episode({
   toy:{type:'sort',prompt:'Do we know it, or is it still a mystery? Tap a card, then a box.',
     bins:[{id:'know',label:'We know (from finds)'},{id:'myst',label:'Still a mystery'}],
     items:[
-      {t:'They made same-size bricks',bin:'know',hint:'Archaeologists measured many bricks, and they matched.'},
+      {t:'They made same-shape bricks',bin:'know',hint:'Archaeologists measured many bricks, and they matched.'},
       {t:'What their writing says',bin:'myst',hint:'Nobody can read the signs yet.',m:'seal-readable'},
       {t:'They had covered drains',bin:'know',hint:'We can still see the drains and their brick lids at the ruins.'},
       {t:'What they called themselves',bin:'myst',hint:'Nobody knows the name they used for themselves.'},
@@ -56,7 +56,7 @@ NEXT.episode({
     {who:'zoya',face:'smug',say:'So we learn about the Indus people from things they left, but nobody can read their writing yet.'}
   ],
   why:[
-    {q:'But WHY can we not read the writing?',a:'The signs are short, and no find shows them next to a language we can already read.'},
+    {q:'But WHY can we not read the writing?',a:'Each piece of writing is very short, and no find shows the signs next to a language we can already read.'},
     {q:'Was the unicorn real?',a:'The seal shows a one-horned animal, drawn from the side. Some people think it is a bull seen from the side. Nobody knows for sure.'},
     {q:'What were seals for?',a:'Many people think they were used to stamp goods, a bit like a name stamp on a parcel.'}
   ],
@@ -71,7 +71,7 @@ NEXT.episode({
   more:[
     {c:'seal-evidence',q:'You want to know what children ate at a very old school. What would be good evidence?',opts:['Old lunch tins found at the school',{t:'Nothing, unless a book tells you',m:'seal-books'},'A guess based on your own lunch'],a:0,why:'Lunch tins are things people left behind. They can show us what people did.'},
     {c:'seal-evidence',q:'Diggers in an old Indus house find a lump of dry clay with a picture pressed into it. What most likely made the picture?',opts:[{t:'A flipper of a seal from the sea',m:'seal-animal'},'A page torn out of an old book','A small carved stamp, called a seal'],a:2,why:'An Indus seal is a small carved stamp. Pressed into soft clay, it leaves a picture and signs. The clay is evidence too.'},
-    {c:'seal-mystery',q:'What makes the Indus writing so hard to read?',opts:[{t:'Experts can, but they keep it secret',m:'seal-readable'},'No find pairs it with a known language',{t:'The signs were made up by historians',m:'seal-makeup'}],a:1,why:'The signs are short, and no find shows them next to a language we can already read.'},
+    {c:'seal-mystery',q:'What makes the Indus writing so hard to read?',opts:[{t:'Experts can, but they keep it secret',m:'seal-readable'},'No find pairs it with a known language',{t:'The signs were made up by historians',m:'seal-makeup'}],a:1,why:'Each piece of writing is very short, and no find shows the signs next to a language we can already read.'},
     {c:'seal-mystery',q:'A museum card says an old Indus city emptied “perhaps” because of floods. Why does it say “perhaps”?',opts:['Nobody knows the reason for sure',{t:'Everyone agrees it was the floods',m:'seal-onesure'},{t:'The writer is just making it up',m:'seal-makeup'}],a:0,why:'Historians suggest several reasons and disagree. Good writers say when they are not sure.'}
   ],
   recall:[

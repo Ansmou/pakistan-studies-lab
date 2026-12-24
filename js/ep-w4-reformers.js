@@ -9,7 +9,7 @@ NEXT.concept({id:'reform-why',name:'Why some teachers wanted change',world:'w4',
   dinner:'When a group feels weak, what could help it: a new crown, or people learning and helping each other?',
   home:'Think of a team or club that is struggling. Name one thing its members could learn and one way they could work together.'});
 NEXT.concept({id:'reform-three',name:'Three teachers, three places',world:'w4',room:'4.1',
-  sum:'Shah Waliullah taught in Delhi. Syed Ahmad Barelvi gathered followers in the north-west. Haji Shariatullah worked in Bengal. Each worked in his own place and way.',
+  sum:'Shah Waliullah taught in Delhi. Syed Ahmad Barelvi led his followers to the north-west. Haji Shariatullah worked in Bengal. Each worked in his own place and way.',
   dinner:'Why might three people with the same worry choose three different ways to help?',
   home:'Write three places on three scraps of paper: Delhi, the north-west, Bengal. Put the right teacher on each one.'});
 
@@ -49,7 +49,7 @@ NEXT.episode({
       {t:'Born in Rae Bareli',bin:'sab',hint:'Rae Bareli is in today’s India. Listen: Bareli, then Barelvi.',m:'reform-swap'},
       {t:'Put the Quran into Persian',bin:'sw',hint:'This was done in Delhi by Shah Waliullah, so more readers could understand.'},
       {t:'Stood up for poor farmers',bin:'hs',hint:'These farmers lived in Bengal, where Haji Shariatullah worked.'},
-      {t:'Went to the north-west',bin:'sab',hint:'The north-west is far from Bengal. Syed Ahmad Barelvi gathered followers there.',m:'reform-swap'},
+      {t:'Went to the north-west',bin:'sab',hint:'The north-west is far from Bengal. Syed Ahmad Barelvi led his followers there.',m:'reform-swap'},
       {t:'Asked rival groups to unite',bin:'sw',hint:'In Delhi, Shah Waliullah asked divided Muslims to join together.'},
       {t:'Taught duties called farz',bin:'hs',hint:'Haji Shariatullah’s Bengal movement was named after farz, a duty in Islam.'},
       {t:'Died at Balakot, 1831',bin:'sab',hint:'Balakot is in the north-west. Syed Ahmad Barelvi died there.'}],
@@ -58,14 +58,14 @@ NEXT.episode({
     {who:'gul',face:'happy',say:function(E){return E.pred==='learn'?'You said learning and unity. Yes! Look at your three boxes: these were teachers, and they asked people to learn and join together.':(E.pred==='newking'?'You said a new emperor’s crown. Look at your three boxes: these were teachers, not emperors. They asked for learning and unity.':'You said a brand new religion. Look at your three boxes: these teachers kept their faith. They asked for learning and unity.');}},
     {who:'gul',face:'think',say:'Each one was a {{reformer}}: someone who tries to put things right by changing how people live or learn. Their shared worry was how their community could grow strong again.'},
     {who:'zoya',face:'think',say:'In Delhi, Shah Waliullah lived from 1703 to 1762. He put the Quran, the holy book of Islam, into Persian. He asked divided Muslims to unite.'},
-    {who:'gul',face:'happy',say:'Syed Ahmad Barelvi was born in 1786 in Rae Bareli, in today’s India. He gathered followers in the north-west, and he died at Balakot in 1831.'},
+    {who:'gul',face:'happy',say:'Syed Ahmad Barelvi was born in 1786 in Rae Bareli, in today’s India. He led his followers to the north-west. They fought the Sikh kingdom that ruled there, and he died in battle at Balakot in 1831.'},
     {who:'gul',face:'think',say:'Many remember Syed Ahmad Barelvi as a brave reformer.'},
     {who:'zoya',face:'think',say:'Others, then and now, did not agree with his movement. And he is not Sir Syed of Aligarh, who came later.'},
     {who:'gul',face:'happy',say:'In Bengal, Haji Shariatullah, who lived from 1781 to 1840, started the Faraizi Movement, named after farz, a duty in Islam. He stood up for poor farmers.'},
     {who:'gul',face:'think',say:'They believed that learning, good living and staying together could make people strong again.'},
     {who:'narrator',say:'Zoya turns the LEARNING card to the lamp. One letter is printed in red: L. She writes it in her notebook.'},
     {who:'mithu',face:'cheer',say:'L for lunch!'},
-    {who:'gul',face:'cheer',say:'Three teachers in three places said the same thing: learn, live well and stay together.'}
+    {who:'gul',face:'cheer',say:'Three teachers in three places, each in his own way, wanted people to learn, live well and stay together.'}
   ],
   why:[
     {q:'But WHY put the Quran into Persian?',a:'More readers in India knew Persian than Arabic, the language of the Quran. So more of them could read its meaning.'},
@@ -83,7 +83,7 @@ NEXT.episode({
     {c:'reform-why',q:'A pen friend asks what reformers like Shah Waliullah wanted when the Mughal Empire grew weak. What do you reply?',opts:[{t:'To put a new emperor on the throne',m:'reform-kings'},{t:'To keep learning for a few scholars',m:'reform-scholars'},'To help people learn, live well and unite'],a:2,why:'These teachers asked for learning, good living and unity.'},
     {c:'reform-why',q:'A museum label calls a teacher a reformer. What did he most likely try to do?',opts:['Make people’s lives and learning better',{t:'Start a brand new religion of his own',m:'reform-newfaith'},{t:'Win a crown and then rule as emperor',m:'reform-kings'}],a:0,why:'A reformer tries to put things right by changing how people live or learn.'},
     {c:'reform-three',q:'A school club makes a poster about Shah Waliullah, Syed Ahmad Barelvi and Haji Shariatullah. Which line is true?',opts:[{t:'Haji Shariatullah taught in old Delhi',m:'reform-swap'},'Shah Waliullah taught in Delhi',{t:'All three teachers taught in one town',m:'reform-oneplace'}],a:1,why:'Shah Waliullah taught in Delhi. Haji Shariatullah worked in Bengal.'},
-    {type:'fill',c:'reform-three',q:'A museum label says: Syed Ahmad Barelvi gathered his followers in ___.',bank:[{t:'Bengal',m:'reform-swap'},'the north-west',{t:'Delhi',m:'reform-swap'}],a:'the north-west',why:'Syed Ahmad Barelvi was born in Rae Bareli, then went to the north-west and gathered followers there.'}
+    {type:'fill',c:'reform-three',q:'A museum label says: Syed Ahmad Barelvi led his followers to ___.',bank:[{t:'Bengal',m:'reform-swap'},'the north-west',{t:'Delhi',m:'reform-swap'}],a:'the north-west',why:'Syed Ahmad Barelvi was born in Rae Bareli. Later he led his followers to the north-west.'}
   ],
   recall:[
     {c:'decline-steps',q:'Which picture is most like the way the Mughal Empire ended?',opts:[{t:'A lamp switched off in one second',m:'decline-sudden'},'A candle slowly burning down',{t:'A tree that kept on growing taller',m:'decline-grew'}],a:1,why:'The empire got smaller step by step after 1707, and ended in 1857.',hint:'Did it go all at once, or little by little?'},

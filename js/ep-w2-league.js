@@ -98,7 +98,7 @@ NEXT.episode({
     {c:'syed-education',q:'Sir Syed started a college at Aligarh. Where is Aligarh?',opts:['In today’s India',{t:'In today’s Pakistan',m:'syed-aligarhpak'},'In England'],a:0,why:'Aligarh is a city in today’s India.',hint:'Which country is Aligarh in today?'},
     {c:'syed-bridge',q:'How did people react to Sir Syed’s new ideas?',opts:['Some agreed, some did not',{t:'Everyone agreed with him',m:'syed-everyoneagreed'},'Nobody listened to him at all'],a:0,why:'Many people admired him, but some people at the time disagreed.',hint:'Remember the two views Bibi Gul gave.'},
     {c:'war57-crown',q:'In history, what does "the Crown" mean?',opts:['The British government',{t:'A gold hat',m:'war57-hat'},'The Mughal emperor’s palace'],a:0,why:'From 1858 the British government, the Crown, ruled India through a Viceroy.',hint:'Think of who took over from the Company.'},
-    {c:'company-trade',q:'What did the Company want at first?',opts:['To buy and sell goods',{t:'To rule the land from day one',m:'company-ruler1600'},'To dig for gold'],a:0,why:'The Company came in 1600 to trade. It began to rule only bit by bit, much later.',hint:'Think of the shop in the story’s first chapter.'}
+    {c:'company-trade',q:'What did the Company want at first?',opts:['To buy and sell goods',{t:'To rule the land from day one',m:'company-ruler1600'},'To dig for gold'],a:0,why:'The Company came in the early 1600s to trade. It began to rule only bit by bit, much later.',hint:'Think of the shop in the story’s first chapter.'}
   ],
   gadget:{id:'party-badge',name:'Party Badge',line:'Pin it on to show which ideas you stand for. Danyal pinned it on a pakora.'},
   next:{beats:[

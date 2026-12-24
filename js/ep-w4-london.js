@@ -9,14 +9,14 @@ NEXT.concept({id:'london-chairs',name:'Three meetings in London, and one empty c
   dinner:'If one side does not come to a talk, what can the others still do, and what can they not do?',
   home:'Put four cushions round a table, one for each group. Take one away and try to agree on a plan for all four.'});
 NEXT.concept({id:'london-act',name:'No deal, so Britain decided',world:'w4',room:'4.7',
-  sum:'The meetings ended with no agreement, so Britain decided. A law in 1935 gave the provinces their own elected governments, but not independence.',
+  sum:'The meetings ended with no full plan that all sides accepted, so Britain decided. A law in 1935 gave the provinces their own elected governments, but not independence.',
   dinner:'When people cannot agree and someone else decides, what might each side feel?',
   home:'Think of a time when a grown-up decided because two children could not agree. What did each child think?'});
 
 NEXT.misc({id:'london-everyone',c:'london-chairs',kid:'Three meetings were held, and Congress came to just one of them: the second.',parent:'A child may think every group came to every meeting.',talk:'Ask: at which meetings was the Congress chair empty?'});
 NEXT.misc({id:'london-one',c:'london-chairs',kid:'It can seem like one big meeting. In fact there were three, one after another, from 1930 to 1932.',parent:'A child may fold three meetings into one.',talk:'Ask: how many times did the chairs fill in the picture?'});
 NEXT.misc({id:'london-delhi',c:'london-chairs',kid:'Many people first think talks about India were held in India. These three were held in London, in Britain.',parent:'A child may assume that a talk about a place happens in that place.',talk:'Ask: who ruled India then, and where was that government?'});
-NEXT.misc({id:'london-agreed',c:'london-act',kid:'Picture three friends who cannot agree on a game, so a fourth picks one. Here too there was no shared plan: Britain decided.',parent:'A child may think a new law means everyone agreed to it.',talk:'Ask: what did the toy say after "Agreement" each time?'});
+NEXT.misc({id:'london-agreed',c:'london-act',kid:'Picture three friends who cannot agree on a game, so a fourth picks one. Here too there was no shared plan: Britain decided.',parent:'A child may think a new law means everyone agreed to it.',talk:'Ask: what did the toy say after "Full plan" each time?'});
 NEXT.misc({id:'london-free1935',c:'london-act',kid:'The 1935 law gave the provinces elected governments. The Viceroy kept great power, so it was not independence.',parent:'A child may think any big new law means freedom.',talk:'Ask: who still had great power after 1935?'});
 NEXT.misc({id:'london-emptyok',c:'london-act',kid:'You are not alone if you think fewer people means an easier deal. A side that is not there has not said yes.',parent:'A child may think that fewer voices always makes agreeing simpler.',talk:'Ask: if your friend is away, can you promise what your friend will do?'});
 
@@ -77,7 +77,7 @@ NEXT.episode({
           if(!S.done){
             S.done=true;snd('ding');
             api.ran({meetings:3,congressAt:2,filled:FILLED.slice()});
-            api.say('Congress came only to the second meeting. All three ended with no agreement.','gul');
+            api.say('Congress came only to the second meeting. All three ended with no full plan that all sides accepted.','gul');
           }
         }
       }
@@ -113,7 +113,7 @@ NEXT.episode({
       }else{
         filled=n;
         txt('Chairs filled: '+filled+' of 4',140,313,19,'#17395c','center','800');
-        if(S.t>=1.5)txt('Agreement: no',390,313,19,'#b0362c','center','800');
+        if(S.t>=1.5)txt('Full plan: no',390,313,19,'#b0362c','center','800');
       }
       if(S.next){
         panel(10,34,500,292,'#fffdf6','#b99a63');
@@ -155,7 +155,7 @@ NEXT.episode({
     {c:'london-chairs',q:'In 1931 Mohandas Gandhi went to the second Round Table Conference. Where did he go?',opts:[{t:'To Delhi, in British India',m:'london-delhi'},'To London, across the sea',{t:'To Lahore, in the Punjab',m:'london-delhi'}],a:1,why:'The talks were about India, but all three conferences were held in London, in Britain.'},
     {c:'london-chairs',q:'A pen friend writes that Congress went to every Round Table Conference. What is right?',opts:[{t:'Yes: it went to all three of those meetings',m:'london-everyone'},{t:'Yes: there was one meeting and it was there',m:'london-one'},'No: it went to one of the three, which was the second'],a:2,why:'There were three conferences, and Congress came only to the second, in 1931.'},
     {c:'london-act',q:'A club reads about the 1935 law. One child says India was now free. What is true?',opts:['No: the Viceroy still kept very great power over India',{t:'Yes: British rule ended in that same year',m:'london-free1935'},{t:'Yes: all sides had agreed it should be free',m:'london-agreed'}],a:0,why:'The law gave provinces elected governments, but the Viceroy kept great power. It was not independence.'},
-    {c:'london-act',q:'The London talks brought no agreement. How were things settled?',opts:[{t:'All the groups signed one shared plan',m:'london-agreed'},'Britain decided, and later made a law',{t:'India became a free country in 1935',m:'london-free1935'}],a:1,why:'Britain still ruled India. It decided about votes in 1932, and in 1935 it made a law.'}
+    {c:'london-act',q:'The London talks brought no agreed plan. How were things settled?',opts:[{t:'All the groups signed one shared plan',m:'london-agreed'},'Britain decided, and later made a law',{t:'India became a free country in 1935',m:'london-free1935'}],a:1,why:'Britain still ruled India. It decided about votes in 1932, and in 1935 it made a law.'}
   ],
   recall:[
     {c:'points-papers',q:'What did the Nehru Report of 1928 and the Fourteen Points of 1929 say about votes?',opts:['One wanted shared votes, one separate ones',{t:'Both of them wanted one shared vote for all',m:'points-same'},{t:'Both of them wanted all separate votes to stay',m:'points-same'}],a:0,why:'The Nehru Report wanted one shared vote. The Fourteen Points wanted separate votes for Muslims to stay.',hint:'The two papers did not agree about this.'},

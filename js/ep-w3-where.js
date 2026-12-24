@@ -14,7 +14,7 @@ NEXT.concept({id:'loc-place',name:'Pakistan in South Asia, with the sea to its s
 NEXT.concept({id:'loc-neighbours',name:'The neighbours and the compass',world:'w3',room:'3.1',
   sum:'Pakistan has four land neighbours: China to the north-east, India to the east, Afghanistan to the north-west and west, and Iran to the south-west. On most maps north is at the top and east is on the right; a compass shows the directions.',
   dinner:'Name the four neighbours and say where each one is. Where is east on most maps?',
-  home:'Stand in your garden or on your roof with a compass or a phone. Which way is north? Which of your windows face east?'});
+  home:'Stand in your garden or by a window with a compass or a phone. Which way is north? Which of your windows face east?'});
 
 NEXT.misc({id:'loc-seanorth',c:'loc-place',kid:'The Arabian Sea is to the south of Pakistan, not the north. The high mountains are in the north.',parent:'A child may link the sea with the top of a page or mix up the mountains and the coast.',talk:'Ask: which direction did the sea card go in the game? Which way are the mountains?'});
 NEXT.misc({id:'loc-island',c:'loc-place',kid:'Pakistan is not an island. It has the sea on one side only, and land neighbours on the other sides.',parent:'A child hears sea and imagines water all round.',talk:'Ask: which neighbours did we place on land? Is there a neighbour on every side?'});
@@ -94,7 +94,7 @@ NEXT.episode({
           else{
             S.wrong++;S.wc++;snd('boing');
             if(S.wc>=2){S.glow=1;note('Try the glowing slot.');}
-            else note('Not there. N is up, E is right.');
+            else note('Try another slot. N is up, E is right.');
           }
           return;
         }

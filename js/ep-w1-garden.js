@@ -148,9 +148,9 @@ NEXT.episode({
     {who:'gul',face:'happy',say:'So the Mughals ruled a big empire and built gardens like Shalimar in Lahore, the same on both sides.'}
   ],
   why:[
-    {q:'But WHY make both sides the same?',a:'It looks calm and balanced, and the water runs evenly down both sides of the channel.'},
+    {q:'But WHY make both sides the same?',a:'It looks calm and balanced, with the water running down the middle.'},
     {q:'But WHY say empire, not just country?',a:'An empire joins many lands and many peoples under one emperor.'},
-    {q:'But WHY were there so many emperors?',a:'No one rules for ever. When an emperor died, the next one took over, one after another, from the same family.'}
+    {q:'But WHY were there so many emperors?',a:'No one rules for ever. One emperor followed another, mostly from the same family.'}
   ],
   turn:[
     {type:'teach',c:'mughal-garden',q:'Mithu squawks: "A Mughal garden is planned, so both sides match!" Danyal says it is just wild. Who is right?',opts:[{t:'Danyal: it was wild, with no plan at all',m:'mughal-random'},'Mithu: both sides match, as planned','Neither: there was no water in it'],a:1,why:'Mughal gardens were planned. The left side matches the right, like a mirror.',hint:'Think of the toy. What appeared on the right when the Mirror was on?'},
@@ -163,7 +163,7 @@ NEXT.episode({
   ],
   more:[
     {c:'mughal-empire',q:'One ruler has a single town. Another ruler has many lands, with many different peoples. Who has an empire?',opts:['The ruler of the many lands',{t:'The ruler of the single town',m:'mughal-small'},'Neither one of the two rulers'],a:0,why:'An empire is many lands and peoples under one ruler.'},
-    {c:'mughal-empire',q:'Which of these could happen in a big empire like the Mughal Empire?',opts:[{t:'The first emperor rules for ever',m:'mughal-oneruler'},'Emperors change and the empire goes on',{t:'It is just one city with a wall',m:'mughal-small'}],a:1,why:'When one emperor died, the next one took over. The empire joined many lands.'},
+    {c:'mughal-empire',q:'Which of these could happen in a big empire like the Mughal Empire?',opts:[{t:'The first emperor rules for ever',m:'mughal-oneruler'},'Emperors change and the empire goes on',{t:'It is just one city with a wall',m:'mughal-small'}],a:1,why:'One emperor followed another, and the empire went on. It joined many lands.'},
     {type:'num',c:'mughal-garden',q:'A balanced garden has 18 rose bushes in all, the same number on each side of the water channel. How many are on the left side?',a:9,unit:'bushes',min:0,max:40,step:1,why:'Both sides match, so share 18 into two equal parts. 9 + 9 = 18, so there are 9 on the left.'},
     {c:'mughal-garden',q:'There is a fountain on the left of a garden’s middle line. What would make it balanced, like a Mughal garden?',opts:[{t:'A wild, thorny bush on the right',m:'mughal-random'},'Nothing at all on the right side','A matching fountain on the right'],a:2,why:'Mughal gardens are the same on both sides, like a mirror. So the right needs a matching fountain.'}
   ],

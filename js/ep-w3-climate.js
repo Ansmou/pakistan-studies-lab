@@ -7,7 +7,7 @@ PL.word({id:'climate',w:'climate',say:'KLY-mut',room:'3.4',mean:'The usual weath
 NEXT.concept({id:'clim-height',name:'Higher means colder',world:'w3',room:'3.4',
   sum:'The higher you go, the colder the air. A rounded rule is about 6.5 °C colder for every 1,000 m you climb, though real days vary. Thin air holds less warmth, so mountain tops are cold even though they are a little nearer the sun.',
   dinner:'Why is the top of a mountain colder than the plain below? How much colder is it for every 1,000 m?',
-  home:'Next time you climb a hill or go up a tall building, notice the air. Is it cooler or warmer than at the bottom?'});
+  home:'Next time you travel up into high hills, notice the air. Is it cooler or warmer than at the bottom?'});
 NEXT.concept({id:'clim-zones',name:'Four kinds of climate',world:'w3',room:'3.4',
   sum:'Climate is the usual weather of a place over many years. Pakistan has four main kinds: highland (the cold northern mountains), arid (very dry deserts and Balochistan), semi-arid lowland (the hot plains with some rain) and humid coastal (damp air by the sea, as in Karachi). Height, distance from the sea and how far north a place is all change its temperature.',
   dinner:'Name two of the four kinds of climate. What is the difference between weather and climate?',

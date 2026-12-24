@@ -17,7 +17,7 @@ NEXT.concept({id:'war57-crown',name:'1858: the Crown takes over',world:'w2',room
 NEXT.misc({id:'war57-onename',c:'war57-causes',kid:'Different people call 1857 by different names: the War of Independence, the Mutiny, the Rebellion or Uprising of 1857.',parent:'A child may think history always has one agreed name.',talk:'Ask: why might two people name the same event differently?'});
 NEXT.misc({id:'war57-onereason',c:'war57-causes',kid:'People had many reasons together: lands taken, high taxes, and worries about customs and faiths. Historians weigh them differently.',parent:'Children like one clear cause. Most big events have several.',talk:'Ask: can you name two different reasons people might have had?'});
 NEXT.misc({id:'war57-companystill',c:'war57-crown',kid:'After 1858 the Company did not rule any more. The British government, the Crown, ruled India itself.',parent:'A child may think nothing changed after the rising.',talk:'Ask: look at the Who rules panel before and after. What changed?'});
-NEXT.misc({id:'war57-mughalwon',c:'war57-crown',kid:'The Mughal emperor did not get his empire back. He was sent away to Rangoon in 1858, and the Mughal Empire was over.',parent:'A child may think the rising was won by the people it was about.',talk:'Ask: what happened to the emperor panel in the viewer?'});
+NEXT.misc({id:'war57-mughalwon',c:'war57-crown',kid:'The Mughal emperor did not get his empire back. It ended in 1857, and in 1858 he was sent away to Rangoon.',parent:'A child may think the rising was won by the people it was about.',talk:'Ask: what happened to the emperor panel in the viewer?'});
 NEXT.misc({id:'war57-crownyear',c:'war57-crown',kid:'The Crown took over in 1858, not 1857. 1857 was the year of the rising. So from 1757 to the end of Company rule is 101 years, not 100.',parent:'A child may mix up the year of the rising with the year Crown rule began.',talk:'Ask: which year did the rising begin, and which year did the Company lose its power?'});
 NEXT.misc({id:'war57-hat',c:'war57-crown',kid:'Here, the Crown means the British queen and her government, not a gold hat.',parent:'Crown has an everyday meaning, a king’s hat, and a second meaning, the rule of a king or queen.',talk:'Ask: can a word mean a thing and also an idea? Can you think of another one?'});
 NEXT.misc({id:'war57-viceroyking',c:'war57-crown',kid:'The Viceroy was a British official who ruled India for the Queen. He was not a Mughal emperor or an Indian king.',parent:'A child may take any grand title for a king.',talk:'Ask: vice means in place of. Who was the Viceroy in place of?'});
@@ -95,7 +95,7 @@ NEXT.episode({
             api.ran({from:1857,to:1858,panels:5});
             api.say('All five panels flipped. Who rules? Now it reads The British Crown.','gul');
           }else{
-            api.say('Back to 1857: the Company rules in every panel.','gul');
+            api.say('Back to 1857: the Company rules again.','gul');
           }
         }
       }
@@ -187,7 +187,7 @@ NEXT.episode({
     {who:'gul',face:'think',say:'In 1858 a British law ended the Company’s rule. The Crown, meaning the British queen and her government, ruled India itself. The Company lost its power.'},
     {who:'gul',face:'happy',say:'Before, the Company’s top official was the Governor-General. Now a {{viceroy|Viceroy}} ruled India for the Queen. See the desk with a crown badge in the viewer.'},
     {who:'narrator',say:'A name card lies on the table: Queen Victoria. On 1 November 1858 her promise was read out. In plain words, it said she would respect people’s religions and customs.'},
-    {who:'gul',face:'happy',say:'And the last Mughal emperor, Bahadur Shah Zafar, was sent away to Rangoon, today’s Yangon in Myanmar. The throne panel is empty now.'},
+    {who:'gul',face:'happy',say:'The last Mughal emperor, Bahadur Shah Zafar, lost his throne in 1857. In 1858 he was sent away to Rangoon, today’s Yangon in Myanmar. The throne panel is empty now.'},
     {who:'zoya',face:'wow',say:'So the Mughal {{empire}} had ended, just as the shrinking map showed.'},
     {who:'gul',face:'cheer',say:'So: in 1857 many people rose up against the Company, and afterwards the British government ruled India itself.'}
   ],
@@ -223,7 +223,7 @@ NEXT.episode({
   ],
   recall:[
     {c:'company-rule',q:'How did the Company become a ruler?',opts:['Bit by bit, over many years',{t:'All at once, in one single day',m:'company-oneday'},{t:'It never became a ruler',m:'company-onlytrade'}],a:0,why:'It won at Plassey in 1757, then took more lands, step by step, until the 1850s.',hint:'Think of the years 1757, 1843 and 1849.'},
-    {c:'company-trade',q:'What was the Company at first?',opts:['A trading business',{t:'A country with a king',m:'company-country'},'A big Mughal army'],a:0,why:'It was a business. In the early 1600s it came to buy and sell goods, such as cloth, spices and tea.',hint:'Think of the cards in the trader box.'},
+    {c:'company-trade',q:'What was the Company at first?',opts:['A trading business',{t:'A country with a king',m:'company-country'},'A big Mughal army'],a:0,why:'It was a business. In the early 1600s it came to buy and sell goods, such as spices and cloth.',hint:'Think of the cards in the trader box.'},
     {c:'mughal-empire',q:'What is an empire?',opts:['Many lands, one ruler',{t:'One big city and its walls',m:'mughal-small'},'A palace and its gardens'],a:0,why:'An empire is many lands ruled together by one ruler, like the Mughal Empire.',hint:'Think of the Mughal map.'}
   ],
   gadget:{id:'before-after-viewer',name:'Before-After Viewer',line:'Flip it: 1857, then 1858. Mithu flips it until he is dizzy.'},

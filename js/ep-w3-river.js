@@ -7,13 +7,13 @@ PL.word({id:'tributary',w:'tributary',say:'TRIB-yoo-tair-ee',room:'3.3',mean:'A 
 PL.word({id:'delta',w:'delta',say:'DEL-tuh',room:'3.3',mean:'The place where a river splits into many small channels and meets the sea.',ex:'The Indus splits into many channels in its delta, close to the Arabian Sea.',root:'The Greek letter delta looks like a triangle, and a river mouth can spread out in a fan of that shape.',ur:'ڈیلٹا',formal:'A delta is low land built up from mud and sand where a river slows and splits into several channels as it enters the sea.'});
 
 NEXT.concept({id:'river-journey',name:'The Indus: from mountains to the sea',world:'w3',room:'3.3',
-  sum:'The Indus (old name Sindhu) starts high in the mountains of Tibet in China and flows south through the northern mountains and across the country to the Arabian Sea. It has waterfalls in the mountains, meanders and floodplains on the plain, and a delta at the sea.',
+  sum:'The Indus (old name Sindhu) starts high in the mountains of Tibet in China. It runs north-west through the mountains, then turns south and crosses the country to the Arabian Sea. It has fast water and deep gorges in the mountains, meanders and floodplains on the plain, and a delta at the sea.',
   dinner:'Where does the Indus start, and where does it end? What does it look like in the mountains, on the plain and at the sea?',
   home:'Pour a little water on a tilted tray. Which way does it run? Where does it spread out at the bottom?'});
 NEXT.concept({id:'river-tributaries',name:'Rivers that join the Indus',world:'w3',room:'3.3',
   sum:'Other rivers join the Indus: the Kabul River from the west near Attock, and the Jhelum, Ravi, Chenab and Sutlej, which gather into the Panjnad before it joins the Indus. Canals carry river water to farms.',
   dinner:'Name two rivers that join the Indus. What is a tributary? How does river water get to a farm?',
-  home:'Next time it rains, watch small streams of water run along a street and join. Which ones are tributaries?'});
+  home:'Next time it rains, watch from a window or doorway as small streams of water run along and join. Which ones are tributaries?'});
 
 NEXT.misc({id:'river-uphill',c:'river-journey',kid:'Rivers flow downhill, from the mountains to the sea. They never run uphill on their own.',parent:'A child may think water can run from the sea up to the mountains.',talk:'Ask: if you spill water on a table, which way does it go? Why?'});
 NEXT.misc({id:'river-startsea',c:'river-journey',kid:'A river starts high up, often in the mountains, and runs downhill. The Indus ends its journey at the sea.',parent:'The sea is the biggest water, so children often think rivers start there.',talk:'Ask: where did the drop start in the toy? Where did it end?'});
@@ -222,7 +222,7 @@ NEXT.episode({
   ],
   recall:[
     {c:'relief-north',q:'Which is the highest mountain in the world?',opts:['Everest',{t:'K2',m:'relief-everest'},'Nanga Parbat'],a:0,why:'Everest is the highest mountain in the world. K2 is Pakistan’s highest, and the second highest in the world.',hint:'Think of the Height Stick in the mountains.'},
-    {c:'relief-shapes',q:'Do people live in Pakistan’s deserts?',opts:['Yes, in villages',{t:'No, nobody lives there',m:'relief-desertempty'},'Only in winter'],a:0,why:'People live in all the landforms, including deserts, in villages around wells and oases.',hint:'Think of the desert village in the story.'},
+    {c:'relief-shapes',q:'Do people live in Pakistan’s deserts?',opts:['Yes, in villages',{t:'No, nobody lives there',m:'relief-desertempty'},'Only in winter'],a:0,why:'People live in all the landforms, including deserts, in villages around wells and ponds.',hint:'Think of the desert village in the story.'},
     {c:'loc-neighbours',q:'Where is Afghanistan?',opts:['North-west and west',{t:'In the east, beside India',m:'loc-afghaneast'},'In the far south, by the sea'],a:0,why:'Afghanistan is to the north-west and west of Pakistan. India is to the east.',hint:'Think of the Compass Rose.'}
   ],
   gadget:{id:'river-map',name:'River Map',line:'A long river picture. Danyal’s paper boat is still sailing on it.'},

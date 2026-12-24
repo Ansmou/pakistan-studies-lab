@@ -93,7 +93,7 @@ NEXT.episode({
         if(S.bt>=1.2&&!S.ranSent){
           S.ranSent=true;
           api.ran({bricks:4,first:Y[0],last:Y[3],wrongTaps:S.wrong});
-          api.say('Four bricks went in, from 1859 up to 1875. The college opens with the last one.','gul');
+          api.say('Four bricks went in, from 1859 up to 1875. The last one opens the school that became the college.','gul');
         }
       }
     });
@@ -185,7 +185,7 @@ NEXT.episode({
           else trayBrick(k);
         }
       }else{
-        txt('The college opens!',397,92,24,'#17395c','center','800');
+        txt('The school opens!',397,92,24,'#17395c','center','800');
         ctx.font='700 19px Quicksand, sans-serif';ctx.fillStyle='#17395c';ctx.textAlign='left';
         wrap('Four bricks went in, with the earliest year at the bottom.',296,134,204,25);
         wrap('The students are pretend.',296,244,204,25);
@@ -194,7 +194,7 @@ NEXT.episode({
     });
   },
   reveal:[
-    {who:'gul',face:'happy',say:function(E){return E.pred==='learn'?'You said learning new subjects. Yes! Look at the toy: four things Sir Syed did, brick by brick, and the last one opened a college.':(E.pred==='fight'?'You said fighting the British again. Look again at the toy: every brick is about learning, writing or speaking up. None is about fighting.':'You said waiting and doing nothing. Look at the toy: Sir Syed did a lot, one brick at a time.');}},
+    {who:'gul',face:'happy',say:function(E){return E.pred==='learn'?'You said learning new subjects. Yes! Look at the toy: four things Sir Syed did, brick by brick, and the last one opened a school that became a college.':(E.pred==='fight'?'You said fighting the British again. Look again at the toy: every brick is about learning, writing or speaking up. None is about fighting.':'You said waiting and doing nothing. Look at the toy: Sir Syed did a lot, one brick at a time.');}},
     {who:'gul',face:'think',say:'After 1857, many British officials blamed Muslims for what had happened, and many Muslims had lost jobs and hope. Sir Syed Ahmed Khan, who lived from 1817 to 1898, thought hard about a better future.'},
     {who:'gul',face:'happy',say:'He believed Muslims needed modern subjects, like science and English, as well as their own learning and faith. Then they could get good jobs and have a voice.'},
     {who:'zoya',face:'smug',say:'Brick one, 1859: he wrote a booklet explaining why 1857 had happened, to build trust between Muslims and the British. Brick two, 1864: a society he started put science books into Urdu.'},
@@ -213,9 +213,9 @@ NEXT.episode({
   turn:[
     {type:'teach',c:'syed-education',q:'Mithu squawks: "Mithu heard that Sir Syed wanted Muslims to fight the British again!" Is that true?',opts:[{t:'Yes: he wanted them to fight again',m:'syed-fight'},'No: he built a college for learning',{t:'No: he wanted English and nothing else',m:'syed-englishonly'}],a:1,why:'Sir Syed started a college so Muslims could learn modern subjects and English, and keep their own learning too.',hint:'Think of the four bricks. Was one of them a fight?'},
     {c:'syed-education',q:'Where is Aligarh?',opts:['In today’s India',{t:'In today’s Pakistan',m:'syed-aligarhpak'},'In Rangoon'],a:0,why:'Aligarh is a city in today’s India.',hint:'Aligarh is not in Pakistan.'},
-    {c:'syed-education',uses:['college'],q:'Who studies at a college?',opts:['Older students',{t:'Babies and toddlers',m:'syed-collegekids'},'Only the teachers'],a:0,why:'A college is a place where older students study more advanced subjects.',hint:'Think of the cousin in the letter. Was he small?'},
+    {c:'syed-education',uses:['college'],q:'Who studies at a college?',opts:['Older students',{t:'Babies and toddlers',m:'syed-collegekids'},'Only the teachers'],a:0,why:'A college is a place where older students study more advanced subjects.',hint:'Think of the word card: more advanced subjects.'},
     {type:'order',c:'syed-bridge',q:'Put Sir Syed’s four bricks in order, earliest first.',items:['1859: A booklet on 1857','1864: Science books in Urdu','1867: Speaks up for Urdu','1875: Starts the college'],why:'The years run 1859, 1864, 1867, 1875. The college came last.',hint:'Which brick went in first, at the bottom of the wall?'},
-    {type:'fill',c:'syed-education',q:'Sir Syed started what became the college at Aligarh in ___.',bank:['1875',{t:'1857',m:'syed-yearswap'},{t:'1947',m:'syed-pakistan'}],a:'1875',why:'The college began in 1875. The year 1857 has its last digits swapped, and 1947 came long after Sir Syed died.',hint:'It was the last brick, at the top of the wall.'},
+    {type:'fill',c:'syed-education',q:'Sir Syed started what became the college at Aligarh in ___.',bank:['1875',{t:'1857',m:'syed-yearswap'},{t:'1947',m:'syed-pakistan'}],a:'1875',why:'It opened as a school in 1875 and became a college in 1877. The year 1857 has its last digits swapped, and 1947 came long after Sir Syed died.',hint:'It was the last brick, at the top of the wall.'},
     {c:'syed-bridge',q:'Did everyone agree with Sir Syed?',opts:['No, some people disagreed',{t:'Yes, every single person',m:'syed-everyoneagreed'},'Nobody listened to him at all'],a:0,why:'Many people admired him, but some people at the time disagreed with his ideas.',hint:'Remember the two views Bibi Gul gave.'},
     {c:'syed-education',transfer:true,q:'A village wants its children to get jobs in new kinds of work. Which plan is most like Sir Syed’s idea?',opts:['A school for new and old skills',{t:'Learn only the new, forget the old',m:'syed-englishonly'},'Stop all learning'],a:0,why:'Sir Syed wanted modern subjects as well as people’s own learning, so a plan for new skills and old ones fits.',hint:'Sir Syed wanted new subjects and the old learning too.'}
   ],

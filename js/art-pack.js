@@ -535,4 +535,27 @@ ART.props['meeting-bell']='<g transform="rotate(-14 50 50)"><rect x="44.5" y="4"
   +'<circle cx="50" cy="86" r="6.5" fill="#8a6a1a"/><path d="M50 35 Q27 39 25 67 L17 79 H83 L75 67 Q73 39 50 35Z" fill="#ecbc3e" stroke="#a8801a" stroke-width="3" stroke-linejoin="round"/>'
   +'<path d="M34 54 Q35 45 44 42" fill="none" stroke="#fff3b0" stroke-width="3.6" stroke-linecap="round"/><path d="M17 79 H83" stroke="#a8801a" stroke-width="5" stroke-linecap="round"/></g>'
   +'<g fill="none" stroke="#d9533c" stroke-width="3.2" stroke-linecap="round"><path d="M9 44 q-6 10 0 20 M91 34 q7 10 1 21"/></g>';
+/* ---------- The Quiet Room (world w11): one lamp, a window at dusk, the old map chest and a long low bench. No flags, no maps, no people ---------- */
+ART.scenes.quietRoom=function(o){
+  var h='<rect width="800" height="266" fill="#cdb796"/><rect y="180" width="800" height="86" fill="#bda482"/><path d="M0 180 H800" stroke="#a78d6a" stroke-width="3"/>',r,c;
+  h+='<g transform="translate(-74 0)"><rect x="322" y="34" width="156" height="118" rx="8" fill="#7a5a3c"/><rect x="332" y="44" width="136" height="98" rx="4" fill="#8fa3bd"/><rect x="332" y="104" width="136" height="38" fill="#d9b48c"/><path d="M400 44 V142 M332 92 H468" stroke="#7a5a3c" stroke-width="6"/><rect x="314" y="150" width="172" height="10" rx="3" fill="#6b4a30"/></g>'
+    +'<g><rect x="34" y="96" width="196" height="172" rx="5" fill="#7a4a28" stroke="#4a2e1a" stroke-width="4"/>';
+  for(r=0;r<5;r++)for(c=0;c<4;c++)h+='<rect x="'+(44+c*45)+'" y="'+(106+r*31)+'" width="40" height="26" rx="2" fill="'+(r===2&&c===2?'#4a2e1a':'#96623a')+'" stroke="#5a3620" stroke-width="2"/>'+(r===2&&c===2?'':'<circle cx="'+(64+c*45)+'" cy="'+(119+r*31)+'" r="3" fill="#e0bd78"/>');
+  h+='</g><g transform="translate(-152 -42)"><circle cx="664" cy="120" r="96" fill="#ffe2a0" opacity=".34"/><circle cx="664" cy="120" r="58" fill="#ffe8b8" opacity=".5"/>'
+    +'<g><rect x="606" y="196" width="116" height="10" rx="3" fill="#7a4a28"/><path d="M618 206 V220 L634 206Z M710 206 V220 L694 206Z" fill="#5a3620"/>'
+    +'<rect x="644" y="184" width="40" height="12" rx="4" fill="#a8803a"/><path d="M650 184 Q640 150 654 126 H674 Q688 150 678 184Z" fill="#fff3cf" stroke="#c9962a" stroke-width="3"/><path d="M664 176 Q655 164 664 148 Q673 164 664 176Z" fill="#f2a63c"/></g></g>'
+    +'<rect y="266" width="800" height="74" fill="#9a7a58"/><g stroke="#866848" stroke-width="2"><path d="M0 292 H800 M0 318 H800"/></g><rect x="222" y="296" width="356" height="36" rx="4" fill="#6f7f8c"/><rect x="232" y="303" width="336" height="22" rx="2" fill="none" stroke="#c7d0d6" stroke-width="2"/>';
+  return h+(o.inner||'');
+};
+/* The Quiet Room tells a sad, true story, so nobody cheers, no confetti falls and no emoji bubbles pop up while its world is on the stage. (The engine cheers after every right answer
+   and at the end of every chapter.) The style sits inside the stage picture, so it goes away with it. The sounds are softened at the end of ep-w11-carried.js. */
+(function(){
+  var quiet=function(){return !!(ART.ctx&&ART.ctx.world==='w11');},hush='<style>.fxb,.sbub{display:none!important}.pl.cheering .hop{animation:none!important}</style>';
+  ['gul','danyal','zoya','mithu','barkat'].forEach(function(k){
+    var c=ART.cast[k],f0=c.fn;c.fn=function(f,h){return f0(quiet()&&(f==='cheer'||f==='smug')?'happy':f,h);};});
+  ['quietRoom','station'].forEach(function(k){
+    var s0=ART.scenes[k];ART.scenes[k]=function(o){return (o&&o.world==='w11'?hush:'')+s0(o);};});
+})();
+ART.props['quiet-lamp']='<circle cx="50" cy="42" r="38" fill="#ffe8b8" opacity=".7"/><path d="M38 66 Q28 40 42 18 H58 Q72 40 62 66Z" fill="#fff3cf" stroke="#c9962a" stroke-width="3.4" stroke-linejoin="round"/><path d="M50 58 Q40 46 50 28 Q60 46 50 58Z" fill="#f2a63c"/><rect x="34" y="66" width="32" height="10" rx="3" fill="#a8803a"/><rect x="24" y="76" width="52" height="14" rx="4" fill="#7a4a28" stroke="#4a2e1a" stroke-width="2.4"/>';
+ART.props['kept-key']='<path d="M14 14 H86 V74 L74 86 H14Z" fill="#dfe5ea" stroke="#a9b5bf" stroke-width="3" stroke-linejoin="round"/><g fill="none" stroke="#6b5a3a" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="34" cy="46" r="12"/><path d="M46 46 H78 M66 46 V58 M76 46 V56"/></g><path d="M31 34 Q26 22 38 20" fill="none" stroke="#b4623c" stroke-width="2.6" stroke-linecap="round"/>';
 })();

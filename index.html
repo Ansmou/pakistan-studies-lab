@@ -42,7 +42,7 @@
 <script data-shell>/* The opening screen: it is painted before the styles and scripts below arrive, so a slow phone never shows an empty page. The bar grows with
 each script. If a file does not arrive, it says so and offers another try. The app replaces it when it starts (engine.js). */
 (function(){
-  var d=document,n=0,bad=0,all=39;
+  var d=document,n=0,bad=0,all=40;
   function isJs(e){var t=e.target;return !!(t&&t.tagName==='SCRIPT'&&t.src);}
   d.addEventListener('load',function(e){if(!isJs(e))return;n++;var b=d.getElementById('opBar');if(b)b.style.width=Math.min(100,Math.max(4,Math.round(100*n/all)))+'%';},true);
   d.addEventListener('error',function(e){if(isJs(e))bad++;},true);
@@ -54,50 +54,51 @@ each script. If a file does not arrive, it says so and offers another try. The a
     var b=o.querySelectorAll('button');b[0].onclick=function(){location.reload();};if(b[1])b[1].onclick=function(){o.parentNode.removeChild(o);};
   });
 })();</script>
-<link rel="stylesheet" data-shell href="fonts/quicksand.css?v=20261224171754">
-<link rel="stylesheet" data-shell href="css/story.css?v=20261224171754">
+<link rel="stylesheet" data-shell href="fonts/quicksand.css?v=20261225145253">
+<link rel="stylesheet" data-shell href="css/story.css?v=20261225145253">
 <!-- engine: order matters. pack first; art-pack after art; toykit after brain; episodes after engine, in story order; start last -->
-<script src="js/pack.js?v=20261224171754"></script>
-<script src="js/core.js?v=20261224171754"></script>
-<script src="js/simlib.js?v=20261224171754"></script>
-<script src="js/art.js?v=20261224171754"></script>
-<script src="js/art-pack.js?v=20261224171754"></script>
-<script src="js/sfx.js?v=20261224171754"></script>
-<script src="js/brain.js?v=20261224171754"></script>
-<script src="js/toykit.js?v=20261224171754"></script>
-<script src="js/engine.js?v=20261224171754"></script>
+<script src="js/pack.js?v=20261225145253"></script>
+<script src="js/core.js?v=20261225145253"></script>
+<script src="js/simlib.js?v=20261225145253"></script>
+<script src="js/art.js?v=20261225145253"></script>
+<script src="js/art-pack.js?v=20261225145253"></script>
+<script src="js/sfx.js?v=20261225145253"></script>
+<script src="js/brain.js?v=20261225145253"></script>
+<script src="js/toykit.js?v=20261225145253"></script>
+<script src="js/engine.js?v=20261225145253"></script>
 <!-- EPISODES:START (one tag per chapter, in story order; every tag needs ?v=) -->
-<script src="js/ep-w1-bricks.js?v=20261224171754"></script>
-<script src="js/ep-w1-seals.js?v=20261224171754"></script>
-<script src="js/ep-w1-dhow.js?v=20261224171754"></script>
-<script src="js/ep-w1-sufi.js?v=20261224171754"></script>
-<script src="js/ep-w1-garden.js?v=20261224171754"></script>
-<script src="js/ep-w1-shrink.js?v=20261224171754"></script>
-<script src="js/ep-w2-company.js?v=20261224171754"></script>
-<script src="js/ep-w2-1857.js?v=20261224171754"></script>
-<script src="js/ep-w2-aligarh.js?v=20261224171754"></script>
-<script src="js/ep-w2-league.js?v=20261224171754"></script>
-<script src="js/ep-w2-name.js?v=20261224171754"></script>
-<script src="js/ep-w2-lahore.js?v=20261224171754"></script>
-<script src="js/ep-w2-freedom.js?v=20261224171754"></script>
-<script src="js/ep-w3-where.js?v=20261224171754"></script>
-<script src="js/ep-w3-land.js?v=20261224171754"></script>
-<script src="js/ep-w3-river.js?v=20261224171754"></script>
-<script src="js/ep-w3-climate.js?v=20261224171754"></script>
-<script src="js/ep-w3-cities.js?v=20261224171754"></script>
-<script src="js/ep-w3-tongues.js?v=20261224171754"></script>
-<script src="js/ep-w3-mela.js?v=20261224171754"></script>
-<script src="js/ep-w4-reformers.js?v=20261224171754"></script>
-<script src="js/ep-w4-causes.js?v=20261224171754"></script>
-<script src="js/ep-w4-ballot.js?v=20261224171754"></script>
-<script src="js/ep-w4-lucknow.js?v=20261224171754"></script>
-<script src="js/ep-w4-khilafat.js?v=20261224171754"></script>
-<script src="js/ep-w4-papers.js?v=20261224171754"></script>
-<script src="js/ep-w4-london.js?v=20261224171754"></script>
-<script src="js/ep-w4-views.js?v=20261224171754"></script>
-<script src="js/ep-w4-talks.js?v=20261224171754"></script>
+<script src="js/ep-w1-bricks.js?v=20261225145253"></script>
+<script src="js/ep-w1-seals.js?v=20261225145253"></script>
+<script src="js/ep-w1-dhow.js?v=20261225145253"></script>
+<script src="js/ep-w1-sufi.js?v=20261225145253"></script>
+<script src="js/ep-w1-garden.js?v=20261225145253"></script>
+<script src="js/ep-w1-shrink.js?v=20261225145253"></script>
+<script src="js/ep-w2-company.js?v=20261225145253"></script>
+<script src="js/ep-w2-1857.js?v=20261225145253"></script>
+<script src="js/ep-w2-aligarh.js?v=20261225145253"></script>
+<script src="js/ep-w2-league.js?v=20261225145253"></script>
+<script src="js/ep-w2-name.js?v=20261225145253"></script>
+<script src="js/ep-w2-lahore.js?v=20261225145253"></script>
+<script src="js/ep-w2-freedom.js?v=20261225145253"></script>
+<script src="js/ep-w3-where.js?v=20261225145253"></script>
+<script src="js/ep-w3-land.js?v=20261225145253"></script>
+<script src="js/ep-w3-river.js?v=20261225145253"></script>
+<script src="js/ep-w3-climate.js?v=20261225145253"></script>
+<script src="js/ep-w3-cities.js?v=20261225145253"></script>
+<script src="js/ep-w3-tongues.js?v=20261225145253"></script>
+<script src="js/ep-w3-mela.js?v=20261225145253"></script>
+<script src="js/ep-w4-reformers.js?v=20261225145253"></script>
+<script src="js/ep-w4-causes.js?v=20261225145253"></script>
+<script src="js/ep-w4-ballot.js?v=20261225145253"></script>
+<script src="js/ep-w4-lucknow.js?v=20261225145253"></script>
+<script src="js/ep-w4-khilafat.js?v=20261225145253"></script>
+<script src="js/ep-w4-papers.js?v=20261225145253"></script>
+<script src="js/ep-w4-london.js?v=20261225145253"></script>
+<script src="js/ep-w4-views.js?v=20261225145253"></script>
+<script src="js/ep-w4-talks.js?v=20261225145253"></script>
+<script src="js/ep-w11-carried.js?v=20261225145253"></script>
 <!-- EPISODES:END -->
-<script src="js/start.js?v=20261224171754"></script>
+<script src="js/start.js?v=20261225145253"></script>
 <script data-shell>/* Offline copy (sw.js). The app never depends on this: any failure here is ignored.
 On localhost it stays off unless the address has ?offline=1, so edited files always show while working on a lab. */
 try{(function(){

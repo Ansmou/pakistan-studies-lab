@@ -175,7 +175,7 @@ NEXT.episode({
     {who:'zoya',face:'think',say:'But India celebrates 15 August. Why are there two days?'},
     {who:'gul',face:'happy',say:'The law named 15 August. Pakistan held its ceremonies, its special events, on 14 August, and Pakistan celebrates 14 August. Each country keeps its own day.'},
     {who:'gul',face:'think',say:'On 17 August the boundary was announced: the line that shows where one country ends and the other begins. People still discuss how it was drawn.'},
-    {who:'gul',face:'think',say:'It was a very hard time too. Millions of people had to leave their homes, and very many people lost their lives. A later world will tell this part, with care.'},
+    {who:'gul',face:'think',say:'It was a very hard time too. Millions of people had to leave their homes, and very many people lost their lives. The crate called The Quiet Room tells this part, with care.'},
     {who:'narrator',say:'The room is quiet for a moment. Then Danyal lifts the trunk lid to put the 1947 bundle away. SQUEAK! A last torn strip is caught in the hinge, the joint that lets the lid swing. It has a little calendar page and a 14 in its margin.'},
     {who:'zoya',face:'wow',say:'The hinge itself! Evidence. One: the lid snapped shut and cut Danyal’s samosa neatly in two. Two: the torn edge of the 1857 strip has tiny rust-brown dots. Three: the trunk was opened and shut a thousand times.'},
     {who:'zoya',face:'smug',say:'Four: Mithu’s nibble on a train ticket was jagged, with uneven edges, but the strips are straight. Five: the lid snapped on Danyal’s Question Book and tore it straight, with rust dots.'},

@@ -135,7 +135,7 @@ NEXT.episode({
     {who:'gul',face:'think',say:'Why did it fail? Some say Congress would not keep to the groups.'},
     {who:'zoya',face:'think',say:'Some say the League left too soon.'},
     {who:'feroze',face:'think',say:'And some say Britain rushed. Historians still discuss it.'},
-    {who:'gul',face:'think',say:'The months after that were very hard for many people. A later world tells that part, with care.'},
+    {who:'gul',face:'think',say:'The months after that were very hard for many people. The crate called The Quiet Room tells what came in 1947, with care.'},
     {who:'gul',face:'happy',say:'You already know what came next: a plan, a law, and a day in August.'},
     {who:'zoya',face:'wow',say:'Now the red letter: G, in GROUPS. I lay all nine in a row. L, I, S, T, E, N, I, N, G. LISTENING!'},
     {who:'narrator',say:'Everyone goes quiet. Even Danyal stops chewing.'},

@@ -39,7 +39,9 @@ window.PACK={
     {id:'w1',name:'Bricks and Gardens',prop:'unicorn-seal',serial:'The Case of the Unicorn Seal'},
     {id:'w2',name:'Letters on the Long Road',prop:'torn-letters',serial:'The Case of the Torn Letters'},
     {id:'w3',name:'Peaks, Rivers and People',prop:'postcards',serial:'The Case of the Washed-Out Postcards'},
-    {id:'w4',name:'The Long Table',prop:'index-cards',serial:'The Case of the Missing Index Card'}
+    {id:'w4',name:'The Long Table',prop:'index-cards',serial:'The Case of the Missing Index Card'},
+    /* The Quiet Room keeps the number it has in PLAN.md (w11): worlds 5 to 10 go in above it. Its chapters are 10+ and sad: no toy scores, no cheering */
+    {id:'w11',name:'The Quiet Room',prop:'quiet-lamp',serial:'The Drawer Marked 1947'}
   ],
 
   /* ---- words the engine says (in the cast's voice) ---- */
@@ -52,7 +54,7 @@ window.PACK={
     riddleDone:'Zoya bows like a museum guide. “Thank you, thank you.”',
     riddleStep:'Zoya steps aside. The story can begin!',
     confHint:'Good detectives always say how sure they are.',
-    turnIntro:'Your Turn to Play! Choose, then tell me how sure you are.',
+    turnIntro:'Your turn! Choose, then tell me how sure you are.',
     gadgetTitle:'A new find for the museum shelf!',
     gadgetBtn:'Put it on the shelf ➤',
     askWho:'a grown-up'
@@ -63,7 +65,7 @@ window.PACK={
   helper:null,
 
   /* ---- the grown-ups page ---- */
-  grownups:{note:'Pakistan Studies Lab is a story-led first look at the ideas behind Cambridge IGCSE Pakistan Studies (0448) and O Level (2059): history first, then the land and its people. It is an overview to build understanding and curiosity, not full exam coverage and not exam practice, and it does not replace the syllabus, past papers or a teacher. The first worlds stay with the earlier history, the road to 1947 and the land; the harder and more sensitive topics (partition violence, Kashmir, 1971, the wars) are kept for later, with more than one account shown where accounts differ.',links:[]},
+  grownups:{note:'Pakistan Studies Lab is a story-led first look at the ideas behind Cambridge IGCSE Pakistan Studies (0448) and O Level (2059): history first, then the land and its people. It is an overview to build understanding and curiosity, not full exam coverage and not exam practice, and it does not replace the syllabus, past papers or a teacher. The first worlds stay with the earlier history, the road to 1947 and the land; the harder topics (Kashmir, 1971, the wars) are kept for later, with more than one account shown where accounts differ. The Quiet Room is different: its chapter, “What They Carried” (10+), is about the families who had to leave home in 1947, and it is sad. It says that many people died and many were killed, and it gives estimates, but it describes no violence. A boy of seven is lost, and then found. Please read it together. One question to talk about: “What would you want a neighbour to do for us, and what would we do for them?” If your own family lived through 1947, you will know best what to share.',links:[]},
 
   /* ---- the ready check before a 12+ chapter (optional; a chapter can set its own `ready`, or ready:false). Stage 1 has no 12+ chapter.
         World 4 has two (w4-khilafat, w4-london): both set ready:false, because they need no sums. Never saved ---- */
